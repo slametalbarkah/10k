@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4</title>
+    <meta name="description" content="Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual. It has a faster ZJIT, a garbage collector that runs separately in ea">
+    <meta name="keywords" content="newly, introduced, ruby, compared">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4">
+    <meta property="og:description" content="Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual. It has a faster ZJIT, a garbage collector that runs separately in ea">
+    <meta property="og:image" content="https://og.furvur.com/api/render/47f7e7630418af94cb22a1fac073796a957af62c1374d3ad20f077ae9840f204?description=Ruby+4.1+changes+explained+with+before+and+after+code%3A+ZJIT%2C+per-Ractor+GC%2C+AbstractMethodError%2C+Module%23descendants%2C+frozen+Symbol%23to_s%2C+and&title=What%27s+New+in+Ruby+4.1%2C+Compared+with+Ruby+4.0+and+3.4&sig=508602cf02489b29">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T21:43:16+07:00">
+    <meta name="pubdate" content="2026-12-25T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4", "image": ["https://og.furvur.com/api/render/47f7e7630418af94cb22a1fac073796a957af62c1374d3ad20f077ae9840f204?description=Ruby+4.1+changes+explained+with+before+and+after+code%3A+ZJIT%2C+per-Ractor+GC%2C+AbstractMethodError%2C+Module%23descendants%2C+frozen+Symbol%23to_s%2C+and&title=What%27s+New+in+Ruby+4.1%2C+Compared+with+Ruby+4.0+and+3.4&sig=508602cf02489b29"], "datePublished": "2026-12-25T07:00:00+07:00", "dateModified": "2026-12-25T21:43:16+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4", "item": "https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual. It has a faster ZJIT, a garbage collector that runs separately in each Ractor, lower memory usage, and a good number of new core methods."}}, {"@type": "Question", "name": "What are the key details about Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3?", "acceptedAnswer": {"@type": "Answer", "text": "In this article, I’m going to go over the changes that I think matter most for people who write Ruby and Rails applications. For each one, we will look at how it worked in older versions of Ruby, what is different now, and the commit or discussion where the change was made."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-25T07:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-25T21:43:16+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4">
+    <meta name="twitter:description" content="Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual. It has a faster ZJIT, a garbage collector that runs separately in ea">
+    <meta name="twitter:image" content="https://og.furvur.com/api/render/47f7e7630418af94cb22a1fac073796a957af62c1374d3ad20f077ae9840f204?description=Ruby+4.1+changes+explained+with+before+and+after+code%3A+ZJIT%2C+per-Ractor+GC%2C+AbstractMethodError%2C+Module%23descendants%2C+frozen+Symbol%23to_s%2C+and&title=What%27s+New+in+Ruby+4.1%2C+Compared+with+Ruby+4.0+and+3.4&sig=508602cf02489b29">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4</h1>
+        <div class="meta-line">🌐 Source: <strong>Codewithrails</strong> &bull; 📅 <time datetime="2026-12-25T07:00:00+07:00">25 Dec 2026, 07:00 (14 hours ago)</time> &bull; ⏱️ 14 min read (2783 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4%20https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4&url=https://slametalbarkah.github.io/10k/artikel/latest-update-whats-newly-introduced-in-ruby-41-compared-with-rub-816.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual.</li><li style='margin-bottom:6px;'>In this article, I’m going to go over the changes that I think matter most for people who write Ruby and Rails applications.</li><li style='margin-bottom:6px;'>In a recent development, I built Ruby 4.1.0 from the release tarball and ran the examples on it.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-816"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-816"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-816"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: What's Newly introduced in Ruby 4.1, Compared with Ruby 4.0 and 3.4" loading="lazy" src="https://og.furvur.com/api/render/47f7e7630418af94cb22a1fac073796a957af62c1374d3ad20f077ae9840f204?description=Ruby+4.1+changes+explained+with+before+and+after+code%3A+ZJIT%2C+per-Ractor+GC%2C+AbstractMethodError%2C+Module%23descendants%2C+frozen+Symbol%23to_s%2C+and&amp;title=What%27s+New+in+Ruby+4.1%2C+Compared+with+Ruby+4.0+and+3.4&amp;sig=508602cf02489b29" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-816">Recent findings suggest that ruby 4.1.0 was released today, on Christmas Day as usual. It has a faster ZJIT, a garbage collector that runs separately in each Ractor, lower memory usage, and a good number of new core methods.</p>
+<p>In this article, I’m going to go over the changes that I think matter most for people who write Ruby and Rails applications. For each one, we will look at how it worked in older versions of Ruby, what is different now, and the commit or discussion where the change was made.</p>
+<p>In a recent development, I built Ruby 4.1.0 from the release tarball and ran the examples on it. I also ran the older behavior on Ruby 4.0.10 and 3.4.5. The output you see in the comments comes from those runs, unless I say otherwise.</p>
+<p>Ruby has allowed a trailing comma in arrays, hashes and method calls for a long time, but not in method definitions:.</p>
+<p>Sources indicate that on Ruby 4.0, this is a syntax error (unexpected `,` in parameters). On Ruby 4.1, it works. When you add another parameter later, the diff only highlights the one line you added.</p>
+<p>The comma is not allowed everywhere:.</p>
+<p>Industry observers note that the first two exceptions are on purpose. Jean Boussier proposed the feature in 2022 and Matz was not sure that it was useful. He changed his mind in February 2026: “I’ve been persuaded. I’ll accept it. It’s better not to allow commas to appear after certain points (like after █ and ...).”.</p>
+<p>There were two implementations to write, one for each parser: 731b6092e9 for Prism and ae9b60f189 for parse.y. The discussion is in Feature #19107.</p>
+<p>If you pass a block to a Ruby method that does not use one, Ruby ignores the block. Since Ruby 3.4 you get a warning about it, but only in verbose mode (-w):.</p>
+<p>In Ruby 4.1, a method can reject blocks:.</p>
+<p>This is the same idea as **nil, which has rejected keyword arguments since Ruby 2.7.</p>
+<p>Sources indicate that the commits for this one were written in February 2024 (116d402067 and 071c6d149b), but the feature was put on hold for almost two years. Matz’s first reaction was: “Honestly, ‘&amp;nil’ isn’t very appealing looking, but I’m willing to accept this suggestion”. He then suspended it because of a pause on fresh syntax, and accepted it again in December 2025, too late for Ruby 4.0. See Feature #19979.</p>
+<p>It is common to see this in Ruby code:.</p>
+<p>According to recent reports, notImplementedError was not made for this. According to its documentation, it is for features that the current platform does not support, such as fork on Windows. Ruby 4.1 adds an exception for abstract methods:.</p>
+<p>AbstractMethodError inherits from ScriptError, not from StandardError, so a bare rescue does not catch it.</p>
+<p>NotImplementedError is also a ScriptError, so existing rescue clauses behave the same way after you switch, as long as they rescue ScriptError or a parent of it. If you have rescue NotImplementedError somewhere, you will need to update it.</p>
+<p>Sources indicate that several people asked for StandardError instead. Matz kept his decision: “A missing implementation of an abstract method is a defect in the class definition, not a runtime condition to recover from. I don’t want a bare rescue to catch it silently.”.</p>
+<p>According to recent reports, if your application already defines its own top-level AbstractMethodError with a different parent class, Ruby 4.1 raises superclass mismatch for class AbstractMethodError (TypeError) when the file loads. You can remove your own version or put it in a namespace.</p>
+<p>The commit is 225a6e747a and the discussion is Feature #18915.</p>
+<p>This one was proposed in 2014 and accepted in August 2026.</p>
+<p>It has been revealed that class#subclasses was added in Ruby 3.1, but it only returns direct subclasses. For the full tree, you had to write the recursion yourself:.</p>
+<p>For modules there was nothing like subclasses, so you had to go through every module in the process:.</p>
+<p>Recent findings suggest that class#subclasses returns the direct subclasses of a class. Module#descendants returns every class and module that has the receiver in its ancestors, at any depth. The receiver, singleton classes and refinements are left out. An object that was extended with obj.extend(Payable) does not appear in the list.</p>
+<p>Industry observers note that if you use Rails, you may know that Active Support already has a descendants method. It is defined on Class, and Ruby’s version is defined on Module. A method on Class is found first, so ApplicationRecord.descendants still calls the Active Support version, which also filters out classes that were reloaded. Payable.descendants calls the new one from Ruby.</p>
+<p>Sources indicate that as in older versions, a class only appears after its file is loaded. In development, where Rails loads classes when they are first used, the list can be incomplete.</p>
+<p>See 9658933451 and Feature #9779.</p>
+<p>Recent findings suggest that autoload loads a file the first time a constant is used. It searches $LOAD_PATH, so if the file was next to the current one, you had to build the path yourself:.</p>
+<p>It also works inside a module, where it is relative to the file and not to the namespace:.</p>
+<p>According to recent reports, matz rejected this in 2018 because he did not want to make autoload more convenient. He accepted it in February 2026. See f0ff0df584 and Feature #15330.</p>
+<p>If you parse numbers with a regular expression, you usually write match[1].to_i. That creates a string and then throws it away. The new method reads the integer directly:.</p>
+<p>I ran both forms 1,000 times and counted allocated objects. match[1].to_i allocated 1,000 strings, and integer_at(1) allocated none.</p>
+<p>It has been revealed that there is one difference to be aware of. For a group that did not match, match[n].to_i returns 0, and integer_at(n) returns nil.</p>
+<p>It also takes a base as the second argument, so "ff".match(/(\w+)/).integer_at(1, 16) returns 255.</p>
+<p>The method was first called get_int (72eb59d0b2). The return value for a group without digits was settled on December 17, about a week before the release (86e40fc881). See Feature #21932.</p>
+<p>It has been revealed that string#tr replaces characters with other characters, one for one. If a replacement had to be longer than one character, you needed gsub:.</p>
+<p>Sources indicate that each key has to be a single character. A longer key raises ArgumentError: keys must be of size 1. The value can have any length, including zero.</p>
+<p>The main use case is fast escaping in libraries. (For HTML, keep using ERB::Util.html_escape in your own code.) See 522f6ea227 and Feature #22238.</p>
+<p>To print the values that go through a lazy enumerator, you had to use map and remember to return the value:.</p>
+<p>It was going to be called tee, after the Unix command. It was renamed because itertools.tee in Python does something different (3903419dee, Feature #21520).</p>
+<p>String#index has always accepted a starting position. Array#index did not. Now index, find_index and rindex take an offset: keyword:.</p>
+<p>For rindex, the search starts at the offset and goes backwards, the same as String#rindex. It is a keyword here because Array#index also has a block form, where a positional offset would be ambiguous. See Feature #17056.</p>
+<p>The equivalents of mkdir -p and rm -r used to need FileUtils:.</p>
+<p>With parents: true, Dir.mkdir does not raise if the directory already exists. File.unlink with recursive: true still raises Errno::ENOENT if the path does not exist, so it behaves like rm_r and not like rm_rf. By default, it also does not cross into another mounted file system.</p>
+<p>According to recent reports, both options are marked as experimental in the NEWS file, so I would keep using FileUtils in application code for now. See ea058c7b3f, dc543d5d69 and Feature #22312.</p>
+<p>Industry observers note that ENV.values_at already existed, but it returns nil for a missing variable. fetch_values raises, which is usually what you want for configuration.</p>
+<p>The commits are a2db2d429f, 513875464f, 23c056c83c and fad4751ae2.</p>
+<p id="sec-mid-816">There is also Proc#refined, which returns a copy of a proc with refinements active inside it (cce7041630), and a set of bit operations on String (2461caebba).</p>
+<p>Sources indicate that this is for people who write developer tools. Method#source_location gives you a file and a starting line. Ruby 4.1 adds the full range, and the parsed code:.</p>
+<p>The nodes come from Ruby::Prism, a copy of the Prism parser that is built into the interpreter and separate from the prism gem. Its API can change between minor versions of Ruby. See d677c4f1df, 6e65742a9f and 9b23d39c44.</p>
+<p>ZJIT was added in Ruby 4.0 as an experiment, and YJIT was still the one to use in production. In 4.1, the Ruby team says that ZJIT is ready for production.</p>
+<p>In Ruby 4.1, ZJIT is usually faster than YJIT on small benchmarks, about even on large applications, and slower to warm up. The release announcement and a post by Takashi Kokubun on the Rails at Scale blog have these numbers:.</p>
+<p>If you deploy several times a day, the last row could matter more than the others.</p>
+<p>Industry observers note that much of the improvement comes from inlining. Take this method:.</p>
+<p>In a recent development, ZJIT can now compile each and its block into a single loop, without any method or block calls. Kevin Menard added the method inliner in PR #16966, and block inlining arrived in November in PR #20137.</p>
+<p>According to recent reports, new Rails applications enable YJIT in production by default, and only one JIT can be enabled in a process. On Rails 8.1, the release announcement recommends turning YJIT off and starting ZJIT from an initializer:.</p>
+<p>Industry observers note that you could also start Ruby with --zjit, but then ZJIT compiles a lot of code that only runs during boot. The main branch of Rails has a config.zjit = true setting that takes care of this (rails/rails#59183). It is not in a release yet.</p>
+<p>Industry observers note that both JITs also have a compilation time budget now, RubyVM::YJIT.max_compile_time_ns= and RubyVM::ZJIT.max_compile_time_ns=. When the budget is used up, compilation stops until you raise it. This lets a web server spread the cost of warming up over a longer period (c29739cb3e, 3602a8b828, Feature #22236).</p>
+<p>Ractors were added in Ruby 3.0 to run Ruby code in parallel within one process. The problem was that all Ractors shared one heap. When any of them needed a garbage collection, all of them had to stop. With more Ractors, there were more collections, and each one had more to scan.</p>
+<p>In Ruby 4.1, each Ractor has its own heap and collects it on its own thread, without stopping the other Ractors. Ruby still does a collection that stops everything, but only when it has to, for example to clean up objects that are shared between Ractors.</p>
+<p>According to recent reports, this is the benchmark from the release announcement, where N workers parse 20,000 JSON documents each. The numbers are seconds, and lower is better:.</p>
+<p>The work was done by Koichi Sasada, who also created Ractors. The proposal in Feature #22227 explains the design, and 85e3df9eaa is the main commit.</p>
+<p>A Ractor block can now read local variables from outside, if the variable is never reassigned and refers to a shareable object:.</p>
+<p>Industry observers note that if the string is not frozen, you get a Ractor::IsolationError that names the variable. See 1f3e810694 and Feature #22444.</p>
+<p>It has been revealed that receiving a message can also time out, and there is a latest alive? method:.</p>
+<p>It has been revealed that on the other hand, some things are stricter. A class can only be modified by the Ractor that created it:.</p>
+<p>Ractor#value also returns its value only once now. A second call raises Ractor::Error.</p>
+<p>According to recent reports, ractor.new no longer prints a warning (668e50d305), but the API is still experimental. If you want to see how far Rails is from running on Ractors, have a look at Bringing Rails into the Ractor-age.</p>
+<p>Recent findings suggest that on railsbench, Ruby 4.1 uses 96 MB, 16% less than Ruby 4.0. This was measured by Peter Zhu with the second preview release, and his post breaks down where the savings come from. Of the 18.4 MB saved, 13 MB comes from storing compiled Ruby code more compactly.</p>
+<p>You can see two of the other changes from plain Ruby. I measured these with ObjectSpace.memsize_of on a 64-bit Mac, using hash literals with symbol keys:.</p>
+<p>Older versions always reserved space for eight entries. Ruby 4.1 reserves what the hash needs when it is created (PR #18345, by Jean Boussier).</p>
+<p>This does have a cost. A hash that starts empty and then grows to eight keys takes up more memory than before:.</p>
+<p>The second change is that the garbage collector now has 12 slot sizes instead of 5, so an object wastes less space in its slot (PR #16282). A 16-character string went from 80 bytes to 64.</p>
+<p>Industry observers note that ruby has three gems that improve error messages: did_you_mean, error_highlight and syntax_suggest. They were loaded every time Ruby started, even if there was never an error to show. Ruby 4.1 loads them when the first error is displayed.</p>
+<p>Recent findings suggest that with no extra gems installed, ruby -e 1 loaded 56 files on Ruby 4.0.10, and 22 of them were from these three gems. On Ruby 4.1.0, it loaded 36 files, and none were from these gems.</p>
+<p>You may see the number “3.8x faster” for this change. It is correct, but it depends on what you have installed. These are the measurements from the original proposal, on an M1 Pro:.</p>
+<p>In a recent development, this is the time to start Ruby itself. A Rails application spends most of its boot time in other places, so it will not boot 3.8 times faster.</p>
+<p>If you use a preforking server, Process.warmup loads the three gems before forking so that the workers can share the memory. See cadf8e7933 and Feature #21951.</p>
+<p>I found these by reading the NEWS file and trying them on 4.0 and 4.1.</p>
+<p>To fix it, make a copy with +:user.to_s or :user.to_s.dup, or use "#{:user}_id".</p>
+<p>According to recent reports, the benefit is that to_s does not allocate anymore. Calling it 1,000 times on the same symbol created 1,000 strings on Ruby 4.0 and none on 4.1. It returns the same object as Symbol#name, which has been available since Ruby 3.0.</p>
+<p>To find these before upgrading, run your test suite on Ruby 3.4 or 4.0 with RUBYOPT="-W:deprecated". See 2c574ca7e2 and Feature #22137.</p>
+<p>Industry observers note that regexp literals have been frozen since Ruby 3.0. Now the ones from Regexp.newly introduced and Regexp.union are frozen too:.</p>
+<p>Industry observers note that this only affects code that sets instance variables or defines singleton methods on a Regexp. Instances of a subclass of Regexp are not frozen, because some gems depend on that. The request is from 2013: see Feature #8948 and cb03bf43eb.</p>
+<p>Recent findings suggest that tsort, prism and win32-registry are now bundled gems. They still come with Ruby, but under Bundler you have to add them to your Gemfile to require them. net-ftp and net-pop do not come with Ruby anymore, so you have to install them.</p>
+<p>require "net/http" also no longer loads resolv. If you use Resolv without requiring it, add require "resolv" (ruby/net-http#355).</p>
+<p>This one is easy to miss, because Ruby does not tell you about it. If you tune the garbage collector in your Dockerfile or Procfile, check for these names:.</p>
+<p>Ruby 4.1 ignores the old names. When I set RUBY_GC_HEAP_INIT_SLOTS with all warnings on, there was no message and the heap size did not change. The latest values are in bytes, so you cannot copy the old numbers over.</p>
+<p>In a recent development, the ruby2_keywords deprecation is only in the documentation for now. Ruby 4.1 does not warn about it, even with -w. According to the schedule in Feature #22205, warnings start in 4.2.</p>
+<p>The alias warnings only appear when deprecation warnings are on, so run your tests with -W:deprecated to see them.</p>
+<p>One more thing to check is sorting. sort, sort_by, min and max have a new implementation that was merged on December 23, two days before the release (de71ec2ea5). It fixes a memory leak and a crash (PR #21038). Ruby has never guaranteed the order of elements that compare as equal, but if a test depends on it, that test could start to fail.</p>
+<p>For most applications, I expect the upgrade from 4.0 to be a small one. I would do it in this order:.</p>
+<p id="sec-end-816">Ruby 4.1 lets a Ractor-based program collect garbage in parallel, brings ZJIT close to YJIT on real applications, and uses less memory without any changes to your code. The new methods are small, but Module#descendants and AbstractMethodError replace workarounds that many of us have written by hand.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-niq-q3-google-partnership-and-a-newly-introduced-buyback-659.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: NIQ Q3: Google Partnership and a Newly introduced Buyback</a></li><li><a href="newly-introduced-york-writes-its-data-centre-freeze-into-law-and--801.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Newly introduced York writes its data centre freeze into law and wants $1M per megawatt</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://codewithrails.com/blog/ruby-4-1-whats-new/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-to-watch-harry-potter-and-the-philosophers-stone-tv-show-onli-770.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #770. How to Watch ‘Harry Potter and the Philosopher’s Stone’</a></div>
+        <div><a href="whats-new-in-ruby-41-810.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #810. What&#x27;s New in Ruby 4.1 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-brand-newly-introduced-android-handhelds-ship-with--2762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2762. Latest Update: Brand-newly introduced Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices
+        </a>
+        
+        <a href="emily-in-paris-boss-darren-star-breaks-down-season-6s-difficult-n-835.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #835. ‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” Newly introduced Romance & Bids Adieu To French Soap Series
+        </a>
+        
+        <a href="newly-introduced-york-writes-its-data-centre-freeze-into-law-and--801.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #801. Newly introduced York writes its data centre freeze into law and wants $1M per megawatt
+        </a>
+        
+        <a href="breaking-niq-q3-google-partnership-and-a-newly-introduced-buyback-659.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #659. Breaking: NIQ Q3: Google Partnership and a Newly introduced Buyback
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2569. Upgrading Google Gen AI SDK to 3.10.0 without breaking production</a></li><li style="margin-bottom:5px;"><a href="how-we-built-8-second-zero-refresh-failover-across-7-servers-ipta-2576.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2576. How We Built 8-Second Zero-Refresh Failover Across 7 Servers (iptables DNAT, DNS TTL=60, and Invisible UDP Drops)</a></li><li style="margin-bottom:5px;"><a href="open-datasets-for-building-and-testing-a-travel-agent-2580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2580. Open Datasets for Building and Testing a Travel Agent</a></li><li style="margin-bottom:5px;"><a href="how-to-prepare-for-a-mock-interview-and-what-to-do-after-it-2585.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2585. How to prepare for a mock interview, and what to do after it</a></li><li style="margin-bottom:5px;"><a href="industry-news-data-analyst-case-study-interview-with-a-worked-exa-2589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2589. Industry News: Data analyst case study interview, with a worked example</a></li><li style="margin-bottom:5px;"><a href="building-a-smarter-ai-agent-with-sentry-monitoring-performance-re-2597.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2597. Building a Smarter AI Agent with Sentry: Monitoring Performance, Reducing Token Usage, and Improving Response Time</a></li><li style="margin-bottom:5px;"><a href="why-ai-agents-use-so-much-energy-and-how-to-make-yours-use-less-2603.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2603. Why AI agents use so much energy, and how to make yours use less</a></li><li style="margin-bottom:5px;"><a href="running-doom-1993-on-a-21-trit-balanced-ternary-computer-emulator-2608.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2608. Running Doom (1993) on a 21-Trit Balanced Ternary Computer Emulator</a></li><li style="margin-bottom:5px;"><a href="jumanji-open-worlds-post-credits-scene-choice-makes-perfect-sense-752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #752. Jumanji: Open World&#x27;s Post-Credits Scene Choice Makes Perfect Sense</a></li><li style="margin-bottom:5px;"><a href="fill-out-shark-tanks-application-before-you-pitch-investors-it-as-2211.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2211. Fill Out Shark Tank’s Application Before You Pitch Investors – It Asks What They’ll Ask</a></li><li style="margin-bottom:5px;"><a href="mistletoe-sets-a-world-record-with-a-genome-30-times-the-size-of--1580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1580. Mistletoe sets a world record with a genome 30 times the size of ours</a></li><li style="margin-bottom:5px;"><a href="tech-report-todays-minute-cryptic-answer-explained-december-26-20-899.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #899. Tech Report: Today&#x27;s Minute Cryptic Answer, Explained - December 26, 2026</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

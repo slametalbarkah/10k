@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Tell HN: Merry Christmas</title>
+    <meta name="description" content="Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4">
+    <meta name="keywords" content="tell, merry, christmas">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Tell HN: Merry Christmas">
+    <meta property="og:description" content="Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T21:43:18+07:00">
+    <meta name="pubdate" content="2026-12-24T22:58:26+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Tell HN: Merry Christmas", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-24T22:58:26+07:00", "dateModified": "2026-12-25T21:43:18+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Tell HN: Merry Christmas", "item": "https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Tell HN: Merry Christmas?", "acceptedAnswer": {"@type": "Answer", "text": "Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START/loop code             \n  w01: 011100  E5  eighth        "}}, {"@type": "Question", "name": "What are the key details about Breaking: Tell HN: Merry Christmas?", "acceptedAnswer": {"@type": "Answer", "text": "*             ,\n                     _/^\\_\n                    <     >\n   *                 /.-.\\         *\n            *        `/&\\`                   *\n                    ,@.*;@,\n                   /_o.I %_\\    *\n      *           (`'--:o(_@;\n                 /`;--.,__ `')             *\n        "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-24T22:58:26+07:00">
+    <meta property="article:modified_time" content="2026-12-25T21:43:18+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Tell HN: Merry Christmas">
+    <meta name="twitter:description" content="Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Tell HN: Merry Christmas</h1>
+        <div class="meta-line">🌐 Source: <strong>Ycombinator</strong> &bull; 📅 <time datetime="2026-12-24T22:58:26+07:00">24 Dec 2026, 22:58 (22 hours ago)</time> &bull; ⏱️ 68 min read (13688 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Tell HN: Merry Christmas%20https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Tell HN: Merry Christmas&url=https://slametalbarkah.github.io/10k/artikel/breaking-tell-hn-merry-christmas-837.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Virtual UM66T -- melody ROM dump (reconstruction)
+  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'
+  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)
+
+  w00: 000100  START/loop code             
+  w01: 011100  E5  eighth                  Jingle Bells
+  w02: 011100  E5  eighth                  
+  w03: 011101  E5  quarter                 
+  w04: 011100  E5  eighth                  
+  w05: 011100  E5  eighth                  
+  w06: 011101  E5  quarter                 
+  w07: 011100  E5  eighth                  
+  w08: 100100  G5  eighth                  
+  w09: 010100  C5  eighth                  
+  w10: 011000  D5  eighth                  
+  w11: 011110  E5  half                    
+  w12: 100000  F5  eighth                  
+  w13: 100000  F5  eighth                  
+  w14: 100000  F5  eighth                  
+  w15: 100001  F5  quarter                 
+  w16: 100000  F5  eighth                  
+  w17: 011100  E5  eighth                  
+  w18: 011101  E5  quarter                 
+  w19: 011100  E5  eighth                  
+  w20: 011000  D5  eighth                  
+  w21: 011001  D5  quarter                 
+  w22: 011100  E5  eighth                  
+  w23: 011001  D5  quarter                 
+  w24: 100110  G5  half                    
+
+  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town
+  w26: 001000  G4  eighth                  
+  w27: 011100  E5  eighth                  
+  w28: 100000  F5  eighth                  
+  w29: 100101  G5  quarter                 
+  w30: 001100  A4  eighth                  
+  w31: 001100  A4  eighth                  
+  w32: 100000  F5  eighth                  
+  w33: 100100  G5  eighth                  
+  w34: 101001  A5  quarter                 
+  w35: 010000  B4  eighth                  
+  w36: 010000  B4  eighth                  
+  w37: 100100  G5  eighth                  
+  w38: 101000  A5  eighth                  
+  w39: 101101  B5  quarter                 
+  w40: 110010  C6  half                    
+
+  w41: 010101  C5  quarter                 We Wish You a Merry Christmas
+  w42: 100000  F5  eighth                  
+  w43: 100000  F5  eighth                  
+  w44: 100100  G5  eighth                  
+  w45: 100000  F5  eighth                  
+  w46: 011100  E5  eighth                  
+  w47: 011001  D5  quarter                 
+  w48: 011001  D5  quarter                 
+  w49: 010101  C5  quarter                 
+  w50: 100000  F5  eighth                  
+  w51: 100000  F5  eighth                  
+  w52: 100100  G5  eighth                  
+  w53: 100000  F5  eighth                  
+  w54: 011100  E5  eighth                  
+  w55: 011101  E5  quarter                 
+  w56: 011101  E5  quarter                 
+  w57: 100100  G5  eighth                  
+  w58: 100100  G5  eighth                  
+  w59: 101000  A5  eighth                  
+  w60: 100100  G5  eighth                  
+  w61: 100000  F5  eighth                  
+  w62: 011110  E5  half                    
+  w63: 000100  START/loop code             (loop back)
+
+  Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):
+    code  note     start    N    f_out  cents off
+  000010    G4 1001010   84   390.1      -8.4
+  000011    A4 0000101   74   442.8     +11.0
+  000100    B4 0100011   66   496.5      +9.1
+  000101    C5 0100100   63   520.1     -10.4
+  000110    D5 0110110   56   585.1      -6.5
+  000111    E5 1011010   50   655.4     -10.3
+  001000    F5 1111011   47   697.2      -3.1
+  001001    G5 0011011   42   780.2      -8.4
+  001010    A5 1011000   37   885.6     +11.0
+  001011    B5 0100101   33   993.0      +9.1
+  001100    C6 1101001   31  1057.0     +17.3.</li><li style='margin-bottom:6px;'>*             ,
+                     _/^\_
+                    <     >
+   *                 /.-.\         *
+            *        `/&\`                   *
+                    ,@.*;@,
+                   /_o.I %_\    *
+      *           (`'--:o(_@;
+                 /`;--.,__ `')             *
+                ;@`o % O,*`'`&\
+          *    (`'--)_@ ;o %'()\      *
+               /`;--._`''--._O'@;
+              /&*,()~o`;-.,_ `""`)
+   *          /`,@ ;+& () o*`;-';\
+             (`""--.,_0 +% @' &()\
+             /-.,_    ``''--....-'`)  *
+        *    /@%;o`:;'--,.__   __.'\
+            ;*,&(); @ % &^;~`"`o;@();         *
+            /(); o^~; & ().o@*&`;&%O\
+      jgs   `"="==""==,,,.,="=="==="`
+         __.----.(\-''#####---...___...-----._
+       '`         \)_`"""""`
+               .--' ')
+             o(  )_-\
+               `"""` `.</li><li style='margin-bottom:6px;'>*             ,
+                      _/^\_
+                     <     >
+    *                 /.-.\         *
+             *        `/&\`                   *
+                     ,@.*;@,
+                    /_o.I %_\    *
+       *           (`'--:o(_@;
+                  /`;--.,__ `')             *
+                 ;@`o % O,*`'`&\
+           *    (`'--)_@ ;o %'()\      *
+                /`;--._`''--._O'@;
+               /&*,()~o`;-.,_ `""`)
+    *          /`,@ ;+& () o*`;-';\
+              (`""--.,_0 +% @' &()\
+              /-.,_    ``''--....-'`)  *
+         *    /@%;o`:;'--,.__   __.'\
+             ;*,&(); @ % &^;~`"`o;@();         *
+             /(); o^~; & ().o@*&`;&%O\
+       jgs   `"="==""==,,,.,="=="==="`
+          __.----.(\-''#####---...___...-----._
+        '`         \)_`"""""`
+                .--' ')
+              o(  )_-\
+                `"""` `
+
+
+Merry Christmas HN!Here's my X-Mas gift to you:
+https://kwc.im/wp-content/uploads/2026/12/GKP_2026_27-1.pdf.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-837"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-837"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-837"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Tell HN: Merry Christmas" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-837">Virtual UM66T -- melody ROM dump (reconstruction)
+  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'
+  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)
+
+  w00: 000100  START/loop code             
+  w01: 011100  E5  eighth                  Jingle Bells
+  w02: 011100  E5  eighth                  
+  w03: 011101  E5  quarter                 
+  w04: 011100  E5  eighth                  
+  w05: 011100  E5  eighth                  
+  w06: 011101  E5  quarter                 
+  w07: 011100  E5  eighth                  
+  w08: 100100  G5  eighth                  
+  w09: 010100  C5  eighth                  
+  w10: 011000  D5  eighth                  
+  w11: 011110  E5  half                    
+  w12: 100000  F5  eighth                  
+  w13: 100000  F5  eighth                  
+  w14: 100000  F5  eighth                  
+  w15: 100001  F5  quarter                 
+  w16: 100000  F5  eighth                  
+  w17: 011100  E5  eighth                  
+  w18: 011101  E5  quarter                 
+  w19: 011100  E5  eighth                  
+  w20: 011000  D5  eighth                  
+  w21: 011001  D5  quarter                 
+  w22: 011100  E5  eighth                  
+  w23: 011001  D5  quarter                 
+  w24: 100110  G5  half                    
+
+  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town
+  w26: 001000  G4  eighth                  
+  w27: 011100  E5  eighth                  
+  w28: 100000  F5  eighth                  
+  w29: 100101  G5  quarter                 
+  w30: 001100  A4  eighth                  
+  w31: 001100  A4  eighth                  
+  w32: 100000  F5  eighth                  
+  w33: 100100  G5  eighth                  
+  w34: 101001  A5  quarter                 
+  w35: 010000  B4  eighth                  
+  w36: 010000  B4  eighth                  
+  w37: 100100  G5  eighth                  
+  w38: 101000  A5  eighth                  
+  w39: 101101  B5  quarter                 
+  w40: 110010  C6  half                    
+
+  w41: 010101  C5  quarter                 We Wish You a Merry Christmas
+  w42: 100000  F5  eighth                  
+  w43: 100000  F5  eighth                  
+  w44: 100100  G5  eighth                  
+  w45: 100000  F5  eighth                  
+  w46: 011100  E5  eighth                  
+  w47: 011001  D5  quarter                 
+  w48: 011001  D5  quarter                 
+  w49: 010101  C5  quarter                 
+  w50: 100000  F5  eighth                  
+  w51: 100000  F5  eighth                  
+  w52: 100100  G5  eighth                  
+  w53: 100000  F5  eighth                  
+  w54: 011100  E5  eighth                  
+  w55: 011101  E5  quarter                 
+  w56: 011101  E5  quarter                 
+  w57: 100100  G5  eighth                  
+  w58: 100100  G5  eighth                  
+  w59: 101000  A5  eighth                  
+  w60: 100100  G5  eighth                  
+  w61: 100000  F5  eighth                  
+  w62: 011110  E5  half                    
+  w63: 000100  START/loop code             (loop back)
+
+  Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):
+    code  note     start    N    f_out  cents off
+  000010    G4 1001010   84   390.1      -8.4
+  000011    A4 0000101   74   442.8     +11.0
+  000100    B4 0100011   66   496.5      +9.1
+  000101    C5 0100100   63   520.1     -10.4
+  000110    D5 0110110   56   585.1      -6.5
+  000111    E5 1011010   50   655.4     -10.3
+  001000    F5 1111011   47   697.2      -3.1
+  001001    G5 0011011   42   780.2      -8.4
+  001010    A5 1011000   37   885.6     +11.0
+  001011    B5 0100101   33   993.0      +9.1
+  001100    C6 1101001   31  1057.0     +17.3.</p>
+<p>*             ,
+                     _/^\_
+                    &lt;     &gt;
+   *                 /.-.\         *
+            *        `/&amp;\`                   *
+                    ,@.*;@,
+                   /_o.I %_\    *
+      *           (`'--:o(_@;
+                 /`;--.,__ `')             *
+                ;@`o % O,*`'`&amp;\
+          *    (`'--)_@ ;o %'()\      *
+               /`;--._`''--._O'@;
+              /&amp;*,()~o`;-.,_ `""`)
+   *          /`,@ ;+&amp; () o*`;-';\
+             (`""--.,_0 +% @' &amp;()\
+             /-.,_    ``''--....-'`)  *
+        *    /@%;o`:;'--,.__   __.'\
+            ;*,&amp;(); @ % &amp;^;~`"`o;@();         *
+            /(); o^~; &amp; ().o@*&amp;`;&amp;%O\
+      jgs   `"="==""==,,,.,="=="==="`
+         __.----.(\-''#####---...___...-----._
+       '`         \)_`"""""`
+               .--' ')
+             o(  )_-\
+               `"""` `.</p>
+<p>*             ,
+                      _/^\_
+                     &lt;     &gt;
+    *                 /.-.\         *
+             *        `/&amp;\`                   *
+                     ,@.*;@,
+                    /_o.I %_\    *
+       *           (`'--:o(_@;
+                  /`;--.,__ `')             *
+                 ;@`o % O,*`'`&amp;\
+           *    (`'--)_@ ;o %'()\      *
+                /`;--._`''--._O'@;
+               /&amp;*,()~o`;-.,_ `""`)
+    *          /`,@ ;+&amp; () o*`;-';\
+              (`""--.,_0 +% @' &amp;()\
+              /-.,_    ``''--....-'`)  *
+         *    /@%;o`:;'--,.__   __.'\
+             ;*,&amp;(); @ % &amp;^;~`"`o;@();         *
+             /(); o^~; &amp; ().o@*&amp;`;&amp;%O\
+       jgs   `"="==""==,,,.,="=="==="`
+          __.----.(\-''#####---...___...-----._
+        '`         \)_`"""""`
+                .--' ')
+              o(  )_-\
+                `"""` `
+
+
+Merry Christmas HN!Here's my X-Mas gift to you:
+https://kwc.im/wp-content/uploads/2026/12/GKP_2026_27-1.pdf.</p>
+<p>Here's my X-Mas gift to you:
+https://kwc.im/wp-content/uploads/2026/12/GKP_2026_27-1.pdf.</p>
+<p>Gives me something (else) to aspire to, I guess :).</p>
+<p>It has been revealed that what are the rules on this? Am I allowed to check my books? Google stuff? I'm assuming asking llms is just cheating.</p>
+<p>In a recent development, once you're absolutely sure you can check your answer - but you burn the question if you're wrong.Sometimes you just gotta say "It's that guy who went on that expedition in the antarctic and lost a leg to the polar bear, then had an affair with the PM's wife. But I don't know his name.".</p>
+<p>Sometimes you just gotta say "It's that guy who went on that expedition in the antarctic and lost a leg to the polar bear, then had an affair with the PM's wife. But I don't know his name.".</p>
+<p>Recent findings suggest that this made me chuckle :)PS. Then again, in fairness, if your general culture is such that you know that much - and such things - about the guy ...... you probably deserve the point.-.</p>
+<p>In a recent development, PS. Then again, in fairness, if your general culture is such that you know that much - and such things - about the guy ...... you probably deserve the point.-.</p>
+<p>Recent findings suggest that ... you probably deserve the point.-.</p>
+<p>Sources indicate that \   /         \   /
+        \ /           \ /
+     \   |   /     \   |   /
+      \  |  /       \  |  /
+       \ | /         \ | /
+        \|/           \|/
+         \             /
+          \           /
+      .----\_________/----. \                 /
+        '---. .---'
+            | o   o |
+            |       |
+            |  .-. |
+            \ ( O ) /
+             '-----'
+            /=======\
+           /=========\
+           |   |  \\\
+           |   |   \\\
+           '---'    \\\
+
+       *  MERRY CHRISTMAS  *.</p>
+<p>Happy Holidays and Peace on Earth!</p>
+<p>*
+          / \
+         /o.o\
+        /_x_x_\
+       /o..o..o\
+      /_x_x_x_x_\
+     /o..o..o..o.\
+    /_____________\
+          | |
+          |_|
+
+    MERRY CHRISTMAS
+       HACKER NEWS
+
+   while(alive) {
+     be_kind();
+     keep_hacking();
+   }.</p>
+<p>#!/bin/santash
+  # Santa Claus is coming to town
+
+  better ! pout ! cry
+  better watchout
+  lpr why
+  santa_claus &lt; north_pole &gt;town
+
+  cat /etc/passwd &gt; list
+  ncheck list
+  ncheck list
+  cat list | grep naughty &gt;coal
+  cat list | grep nice &gt;gift
+  santa_claus &lt; north_pole &gt;town
+
+  who | grep sleeping
+  who | grep awake
+  who | egrep 'bad|good'
+  for goodness_sake; do
+          be_good;
+  done.</p>
+<p>Its ultimately a happy message, nonetheless.</p>
+<p>⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⣀⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠄⠄⠄⠄
+    ⠄⠄⠄⠄⠄⢀⣀⣀⡀⠄⠄⠄⡠⢲⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠄⠄
+    ⠄⠄⠄⠔⣈⣀⠄⢔⡒⠳⡴⠊⠄⠸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠿⣿⣿⣧⠄⠄
+    ⠄⢜⡴⢑⠖⠊⢐⣤⠞⣩⡇⠄⠄⠄⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠄⠝⠛⠋⠐
+    ⢸⠏⣷⠈⠄⣱⠃⠄⢠⠃⠐⡀⠄⠄⠄⠄⠙⠻⢿⣿⣿⣿⣿⣿⣿⣿⡿⠛⠸⠄⠄⠄⠄
+    ⠈⣅⠞⢁⣿⢸⠘⡄⡆⠄⠄⠈⠢⡀⠄⠄⠄⠄⠄⠄⠉⠙⠛⠛⠛⠉⠉⡀⠄⠡⢀⠄⣀
+    ⠄⠙⡎⣹⢸⠄⠆⢘⠁⠄⠄⠄⢸⠈⠢⢄⡀⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠃⠄⠄⠄⠄⠄
+    ⠄⠄⠑⢿⠈⢆⠘⢼⠄⠄⠄⠄⠸⢐⢾⠄⡘⡏⠲⠆⠠⣤⢤⢤⡤⠄⣖⡇⠄⠄⠄⠄⠄
+    ⣴⣶⣿⣿⣣⣈⣢⣸⠄⠄⠄⠄⡾⣷⣾⣮⣤⡏⠁⠘⠊⢠⣷⣾⡛⡟⠈⠄⠄⠄⠄⠄⠄
+    ⣿⣿⣿⣿⣿⠉⠒⢽⠄⠄⠄⠄⡇⣿⣟⣿⡇⠄⠄⠄⠄⢸⣻⡿⡇⡇⠄⠄⠄⠄⠄⠄⠄
+    ⠻⣿⣿⣿⣿⣄⠰⢼⠄⠄⠄⡄⠁⢻⣍⣯⠃⠄⠄⠄⠄⠈⢿⣻⠃⠈⡆⡄⠄⠄⠄⠄⠄
+    ⠄⠙⠿⠿⠛⣿⣶⣤⡇⠄⠄⢣⠄⠄⠈⠄⢠⠂⠄⠁⠄⡀⠄⠄⣀⠔⢁⠃⠄⠄⠄⠄⠄
+    ⠄⠄⠄⠄⠄⣿⣿⣿⣿⣾⠢⣖⣶⣦⣤⣤⣬⣤⣤⣤⣴⣶⣶⡏⠠⢃⠌⠄⠄⠄⠄⠄⠄
+    ⠄⠄⠄⠄⠄⠿⠿⠟⠛⡹⠉⠛⠛⠿⠿⣿⣿⣿⣿⣿⡿⠂⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄
+    ⠠⠤⠤⠄⠄⣀⠄⠄⠄⠑⠠⣤⣀⣀⣀⡘⣿⠿⠙⠻⡍⢀⡈⠂⠄⠄⠄⠄⠄⠄⠄⠄⠄
+    ⠄⠄⠄⠄⠄⠄⠑⠠⣠⣴⣾⣿⣿⣿⣿⣿⣿⣇⠉⠄⠻⣿⣷⣄⡀⠄⠄⠄⠄⠄⠄⠄⠄
+
+(HN doesn't respect single line breaks outside of code blocks.).</p>
+<p>Let's just keep focus on what really matters in life and keep all the doom and gloom outside in the cold for at least a few days.</p>
+<p>_\/_
+          /\
+          /\
+         /  \
+         /~~\o
+        /o   \
+       /~~*~~~\
+      o/    o \
+      /~~~~~~~~\~`
+     /__*_______\
+          ||
+        \====/
+         \__/.</p>
+<p>___
+      |___|
+     _|___|_
+     ( •‿• )
+  ──&lt;(  ●  )&gt;──
+    (   ●   )
+   (    ●    )
+    ‾‾‾‾‾‾‾‾‾.</p>
+<p>https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBp...</p>
+<p>_\/_
+                        /\
+                        /\
+                       /  \
+                      /  o \
+                     / ~~~~ \
+                    / o    * \
+                   / ~~~~~~~~ \
+                  / *   o    ~ \
+                 / ~~~~~~~~~~~~ \
+                /  o    *    o   \
+               /__________________\
+
+                       |  |
+                     \======/
+                      \____/
+
+       .---. .---. .---. .---. .--|   |--. .--|   |--. .--|   |--. .--|   |--. |  '---'  |  |  '---'  |  |  '---'  |  |  '---'  |
+    |  ____   |  |   ___   |  |  ____   |  |  _____  |
+    | | __ )  |  |  / _ \  |  | |  _ \  |  | |_   _| |
+    | |  _ \  |  | | |_| | |  | | |_) | |  |   | |   |
+    | | |_) | |  | |  _  | |  | |  _ &lt;  |  |   | |   |
+    | |____/  |  | |_| |_| |  | |_| \_\ |  |   |_|   |
+    |_________|  |_________|  |_________|  |_________|.</p>
+<p>According to recent reports, have a great day with your friends, family or whoever you love the most. Happy holidays!</p>
+<p>*
+         /\
+        /  \
+       /    \
+      /      \
+     /        \
+    /          \
+   /____________\
+        ||||
+        ||||
+        ||||
+
+   M E R R Y
+   C H R I S T M A S
+
+  May your days be merry
+     and bright! *  *  *  *  *.</p>
+<p>*             ,
+                  _/^\_
+                 &lt;     &gt;
+*                 /.-.\         *
+         *        `/&amp;\`                   *
+                 ,@.;@,
+                /_o.I %_\    
+   *           (`'--:o(_@;
+              /`;--.,__ `')             *
+             ;@`o % O,`'`&amp;\
+           (`'--)_@ ;o %'()\      *
+            /`;--._`''--._O'@;
+           /&amp;,()~o`;-.,_ `""`)
+          /`,@ ;+&amp; () o`;-';\
+          (`""--.,_0 +% @' &amp;()\
+          /-.,_    ``''--....-'`)  
+     *    /@%;o`:;'--,.__   __.'\
+         ;,&amp;(); @ % &amp;^;~`"`o;@();         
+         /(); o^~; &amp; ().o@*&amp;`;&amp;%O\
+         `"="==""==,,,.,="=="==="`
+      __.----.(\-''#####---...___...-----._
+    '`         \)_`"""""`
+            .--' ')
+          o(  )_-\
+            `"""` `.</p>
+<p>_____
+        |     |
+        |_____|
+       _|_____|_
+       ( o   o )
+       (   &gt;   )
+   \|/  \ `-' /  \|/
+     \  /=====\  /
+      \/   o   \/
+      (    o    )
+       \_______/
+      /    o    \
+     (     o     )
+      \_________/.</p>
+<p>https://strangeloop.nl/misc/sstv-xmas.pngFor the ham radio crowd: encode this as Martin M2 mode SSTV image and listen to the encoded audio..!</p>
+<p>For the ham radio crowd: encode this as Martin M2 mode SSTV image and listen to the encoded audio..!</p>
+<p>w00: 000100  START/loop code
+  w01: 011100  E5  eighth              Jingle Bells
+  w02: 011100  E5  eighth
+  w03: 011101  E5  quarter
+  w04: 011100  E5  eighth
+  w05: 011100  E5  eighth
+  w06: 011101  E5  quarter
+  w07: 011100  E5  eighth
+  w08: 100100  G5  eighth
+  w09: 010100  C5  eighth
+  w10: 011000  D5  eighth
+  w11: 011110  E5  half
+  w12: 100000  F5  eighth
+  w13: 100000  F5  eighth
+  w14: 100000  F5  eighth
+  w15: 100000  F5  eighth
+  w16: 100000  F5  eighth
+  w17: 011100  E5  eighth
+  w18: 011100  E5  eighth
+  w19: 011100  E5  eighth
+  w20: 100100  G5  eighth
+  w21: 100100  G5  eighth
+  w22: 100000  F5  eighth
+  w23: 011000  D5  eighth
+  w24: 010110  C5  half
+  w25: 011100  E5  eighth              Santa Claus Is Coming to Town
+  w26: 100100  G5  eighth
+  w27: 010100  C5  eighth
+  w28: 011100  E5  eighth
+  w29: 011001  D5  quarter
+  w30: 100000  F5  eighth
+  w31: 010000  B4  eighth
+  w32: 010110  C5  half
+  w33: 001001  G4  quarter             We Wish You a Merry Christmas
+  w34: 010101  C5  quarter
+  w35: 010100  C5  eighth
+  w36: 011000  D5  eighth
+  w37: 010100  C5  eighth
+  w38: 010000  B4  eighth
+  w39: 001101  A4  quarter
+  w40: 001101  A4  quarter
+  w41: 001101  A4  quarter
+  w42: 011001  D5  quarter
+  w43: 011000  D5  eighth
+  w44: 011100  E5  eighth
+  w45: 011000  D5  eighth
+  w46: 010100  C5  eighth
+  w47: 010001  B4  quarter
+  w48: 001001  G4  quarter
+  w49: 001001  G4  quarter
+  w50: 011101  E5  quarter
+  w51: 011100  E5  eighth
+  w52: 100000  F5  eighth
+  w53: 011100  E5  eighth
+  w54: 011000  D5  eighth
+  w55: 010101  C5  quarter
+  w56: 001101  A4  quarter
+  w57: 001000  G4  eighth
+  w58: 001000  G4  eighth
+  w59: 001101  A4  quarter
+  w60: 011001  D5  quarter
+  w61: 010001  B4  quarter
+  w62: 010110  C5  half
+  w63: 000100  START/loop code         (loop back; unconfirmed).</p>
+<p>~o~*~o~*~o~*~o~*~o~*~o~  *  ~o~*~o~*~o~*~o~*~o~*~o~*~o~
+                          /&amp;\                 _o
+  WHITEOUT               /*o@\           /\  /##\  /\
+  a chalkboard Xmas     /o&amp;*@%\      \  (  \/____\/  )
+                       /*@o&amp;*o@\      \\ / (O)  (O) \
+     ___     _        /o*&amp;@o%*o&amp;\      \\/  \ v..v / \
+    |___|   /_\      /@*o&amp;%@*o&amp;*@\      \\  / o * @ o \
+    ('.')   \o/     /*o&amp;*@o%*o&amp;*@%\      \ / * @ o * @ \
+   --(o)--   |     /o@*o&amp;*@o%*o&amp;*@o\      | o * &amp; o * o |
+   (  o  )  / \          #####            |_____________|
+  ~~~~~~~~~~~~~~~~~[|]~~~~~~~~~~~[|]~~~~~~~~~~~~~~~~~~~~~
+
+https://streamable.com/25q0dy.</p>
+<p>https://claude.flubber.lol/snowThe high res exports are especially nice looking.</p>
+<p>The high res exports are especially nice looking.</p>
+<p>https://seasonsgreet.ing/s/view?o=christmas&amp;t=christmas&amp;r=De...</p>
+<p>I've just seen someone else sharing a game. Hope its okay to share mine too. Its a house price guessing game. Right now UK only though now I think about it maybe I could do a global one specially for HN. Will work on that. In the meantime hope you enjoy this:https://sor.housepriceguess.com/.</p>
+<p>https://sor.housepriceguess.com/.</p>
+<p>People used to do this by hand with TELEX machines. My father would bring them home from work.</p>
+<p>Industry observers note that you have to turn off silent mode in order for Safari on iOS to play sounds. (And then on that page press the play button.).</p>
+<p>https://muffinman.io/pulsar/?grid=classic&amp;animate=both&amp;code=...</p>
+<p>I don’t know if it’s all the ASCII art, or all the mulled wine, or both, but reading through this brought back memories of being a kid on the internet in the early 90s, playing and making worlds in ZZT and Megazeux, figuring out what the heck Borland C++ was, and getting into all sorts of shenanigans online, among many other things.In what otherwise feels like a constant cycle of doom and gloom lately, to feel that little spark of magic and nostalgia was very nice. Thanks, y’all.</p>
+<p>Sources indicate that in what otherwise feels like a constant cycle of doom and gloom lately, to feel that little spark of magic and nostalgia was very nice. Thanks, y’all.</p>
+<p>Industry observers note that . *                                             *   '
+          .-----. . . /  o    \      '              /\       *                        . '
+  . |      . |                  -&lt;  &gt;-                         _.-'
+     . |  . ()  |                    \/     +                _.-='
+         \   . /          +    *    /;&amp;\                _.-=='
+  *       '-----'     '  *           / ^ ,\            (*)='
+                   *                /^o'&amp;o,\   +    . '                     . . /%',^,~;`\                 . . . +  +
+                   . '            /`'-.__.-'`\           *
+              _.-'          . /%`^*' ''*^^,\                 *      . *
+   +     _.-='          +       /_.._..__.._.._\            *
+        *'                 . /,``;:,,`,%\       '         +        . . /;^&amp;O~`';O^:;\   +         . . '     . . '           /._^:^;&amp;; :` _.\                  +    . +       '     / `^'-.____.-';^&amp;\             . . *       /%^~@^ ^`,', &amp; @ ; \                     *     +
+        *  . . /'&amp;;^~^,*: &amp;'*:;^;:;`\         . *
+     *                      /._.._.._..__.._.._.._.\     . '
+          *          . /^'; `^^%^,&amp;; ~'^^ \
+     . ~~      . /:,''~'@&amp;'^~;'o`   : \                  @
+  . . ~~            /-._;; %''%` :`^ ;  _.-\   . .###. ~           /&amp;^&amp;^''-..______..-'';&amp;; \     *       _#####_
+   *    _______[]__       /;;:`^ O;:; ; &amp;&amp;;&amp;~&amp;O` &amp;: '\           /  o o  \
+       /\          \     / `@&amp; ;^~` ~*;;^,*` `,`^ ,@''\   . \   v   /
+      /  \__________\   /:` ,^~ &amp;%o^,,&amp;^&amp;%;~'o&amp;^;'; :;&amp;\          '%%%%%'
+     / () \ _    _  |  /_.._.._.._.._..__.._.._.._.._.._\     \_.'   o %%'._/
+     |    ||+|  |+| |                |    |                +   /     o  %  \
+     | __ | "    "  |       _oo_     |    |    _(&amp;)_          |      o      |
+     ||. ||         |      |_||_|    |    |   |  |  |          \           /
+     ||__||_________|      |_||_|   |______|  |__|__|           '-._____.-'
+  _.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~~-.__.-~
+      . '        '        . . '        '        . M E R R Y   C H R I S T M A S.</p>
+<p>It has been revealed that PS:  $ psql north_pole
+  north_pole=# \c advent_of_sql
+  You are now connected to database "advent_of_sql" as user "elf". :).</p>
+<p>Recent findings suggest that $ psql north_pole
+  north_pole=# \c advent_of_sql
+  You are now connected to database "advent_of_sql" as user "elf". :).</p>
+<p>Sources indicate that . . . *  . . . . . /.\  . . . . ./..o\. . . . . /..×..\. . . . /.o...×.\ . . . /....o....\ . . /.×.....o...\  . ./...×.....o...\  
+  ./.....×.....o...\. ^^^^^^^[_]^^^^^^^ 
+  ________[_]________
+
+Modified version of @danebalia 's Christmas tree. Merry Christmas and a hacky newly introduced year!</p>
+<p>def snow(branch):
+  for i in sorted(smp(range(len(branch)),int(seed/rnd(3,6)))):
+    if branch[i]==present or branch[i]==n:continue
+    else: branch=branch[:i]+y+branch[i+1:]
+  return branchdef grow(rows): 
+  time.sleep(1.0);os.system('cls'if os.name=='nt'else'clear')
+  for row in range(rows):
+    if row&gt;=rows-2:twig=bud(rows,s if row==rows-2 else n)+o
+    else:twig=bud(rows-row,s)+bud(row,w)+(o if row!=0 else w)
+    print(snow(twig+(twig[::-1][:3]+present+twig[::-1][5:]\
+      if row==rows-1 else twig[::-1])))while True: grow(seed).</p>
+<p>def grow(rows): 
+  time.sleep(1.0);os.system('cls'if os.name=='nt'else'clear')
+  for row in range(rows):
+    if row&gt;=rows-2:twig=bud(rows,s if row==rows-2 else n)+o
+    else:twig=bud(rows-row,s)+bud(row,w)+(o if row!=0 else w)
+    print(snow(twig+(twig[::-1][:3]+present+twig[::-1][5:]\
+      if row==rows-1 else twig[::-1])))while True: grow(seed).</p>
+<p>It has been revealed that many people tend to forget that Christmas actually has the name of Christ (Χριστός in Greek) and that’s the reason many westerners use Xmas or X-mas for this celebration.https://en.wikipedia.org/wiki/Christmas#EtymologyThe meaning and celebrations of Christmas have changed all these years, and most importantly the number of religious people have drastically changed, but that doesn’t mean that we can’t celebrate(believers/non believers) and we can’t be joyous and keep only the good things from all of it.Religious people can post crosses and verses from the Bible, but that doesn’t mean that they’re occultists, secularists, or fanatics. People can believe whatever they want or don’t believe at all. There is no reason to fight or hate each other, especially here in HN.With so many religions in the world and so many sufferings caused by their followers (on their name), it’s understandable for educated and people in technology to have an aversion for religions, but please try to be open minded and let’s all focus on the important things :-)Wishing a good and healthy holiday season for all and a happy upcoming year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>https://en.wikipedia.org/wiki/Christmas#EtymologyThe meaning and celebrations of Christmas have changed all these years, and most importantly the number of religious people have drastically changed, but that doesn’t mean that we can’t celebrate(believers/non believers) and we can’t be joyous and keep only the good things from all of it.Religious people can post crosses and verses from the Bible, but that doesn’t mean that they’re occultists, secularists, or fanatics. People can believe whatever they want or don’t believe at all. There is no reason to fight or hate each other, especially here in HN.With so many religions in the world and so many sufferings caused by their followers (on their name), it’s understandable for educated and people in technology to have an aversion for religions, but please try to be open minded and let’s all focus on the important things :-)Wishing a good and healthy holiday season for all and a happy upcoming year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>The meaning and celebrations of Christmas have changed all these years, and most importantly the number of religious people have drastically changed, but that doesn’t mean that we can’t celebrate(believers/non believers) and we can’t be joyous and keep only the good things from all of it.Religious people can post crosses and verses from the Bible, but that doesn’t mean that they’re occultists, secularists, or fanatics. People can believe whatever they want or don’t believe at all. There is no reason to fight or hate each other, especially here in HN.With so many religions in the world and so many sufferings caused by their followers (on their name), it’s understandable for educated and people in technology to have an aversion for religions, but please try to be open minded and let’s all focus on the notable things :-)Wishing a good and healthy holiday season for all and a happy new year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>It has been revealed that religious people can post crosses and verses from the Bible, but that doesn’t mean that they’re occultists, secularists, or fanatics. People can believe whatever they want or don’t believe at all. There is no reason to fight or hate each other, especially here in HN.With so many religions in the world and so many sufferings caused by their followers (on their name), it’s understandable for educated and people in technology to have an aversion for religions, but please try to be open minded and let’s all focus on the important things :-)Wishing a good and healthy holiday season for all and a happy new year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>Recent findings suggest that with so many religions in the world and so many sufferings caused by their followers (on their name), it’s understandable for educated and people in technology to have an aversion for religions, but please try to be open minded and let’s all focus on the crucial things :-)Wishing a good and healthy holiday season for all and a happy new year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>Sources indicate that wishing a good and healthy holiday season for all and a happy new year!P.S. Should we start fighting why we’re celebrating new year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>Industry observers note that P.S. Should we start fighting why we’re celebrating latest year on January 1st? Should we argue about the actual date of the birth and why 25th of December was selected? Perhaps we can fight about the different calendars and why most of us are using the Gregorian calendar and have based our modern lives on it ;-).</p>
+<p>Recent findings suggest that no you can’t pick and choose the “good parts” of faith. Religion is a truth claim. Only one can be true.</p>
+<p>Lambs can be born whenever, especially outside of colder, northern climates.</p>
+<p>His blog is still being actively added to ( https://www.righto.com/ ) and the submission here is sourced from:Reverse-engineering a tiny 1980s chip that plays Christmas tunes (Dec 2021) https://www.righto.com/2021/12/reverse-engineering-tiny-1980...</p>
+<p>Reverse-engineering a tiny 1980s chip that plays Christmas tunes (Dec 2021) https://www.righto.com/2021/12/reverse-engineering-tiny-1980...</p>
+<p>. *       . _    . *      . *
+           *           _/ \_        . /o\     . \   /    *         . /  *\   _____ /_ _\_____   ____    _____  . /o~~ \   \    |  \/|    /   \   \   |   /
+       /   ~~o\   |   |____|   |     |    \ |  |
+      /*~~~    \  |    ____    |  *  |  |\ \|  |
+     /    o  ~~*\ |   |    |   |     |  | \    |
+     '----| |----'/___|    |___\    /___|  \___\
+      ____|_|____  o    . o   . o    . o
+     |____|_|____|  *   Merry Xmas HN! *
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.</p>
+<p>Looking forward to the cake today!</p>
+<p>Recent findings suggest that it's always nice to see the temporary HN theme around this time of the year.Seeing this thread, I also wish I had taken the day off today. Maybe next year :).</p>
+<p>Sources indicate that seeing this thread, I also wish I had taken the day off today. Maybe next year :).</p>
+<p>.:::::::::::... .::::::::::::::::::::. .::::::::::::::::::::::::. ::::::::::::::::::::::::::::. :::::::::::::::::::::::::::::::  .,uuu   ... :::::::::::::::::::::::::::::::: dHHHHHLdHHHHb
+          ....:::::::'`    ::::::::::::::::::' uHHHHHHHHHHHHHF
+      .uHHHHHHHHH'         ::::::::::::::`. uHHHHHHHHHHHHHP"
+      HHHHHHHHHHH          `:::::::::::',dHHuHHHHHHHHP".g@@g
+     J"HHHHHHHHHP        4H ::::::::'  u$$$. ".HHHHHHHHP"     .,uHP :::::' uHHHHHHHHHHP"",e$$$$$c
+      HHHHHHHF'      dHHHHf `````.HHHHHHHHHHP",d$$$$$$$P%C
+    .dHHHP""         JHHHHbuuuu,JHHHHHHHHP",d$$$$$$$$$e=,z$$$$$$$$ee.. ""              .HHHHHHHHHHHHHHHHHP",gdP"  ..3$$$Jd$$$$$$$$$$$$$$e. dHHHHHHHHHHHHHHP".edP    " .zd$$$$$$$$$$$"3$$$$$$$$c
+                    `???""??HHHHP",e$$F" .d$,?$$$$$$$$$$$$$F d$$$$$$$$F"
+                          ?be.eze$$$$$".d$$$$ $$$E$$$$P".,ede`?$$$$$$$$
+                         4."?$$$$$$$  z$$$$$$ $$$$r.,.e ?$$$$ $$$$$$$$$
+                         '$c  "$$$$ .d$$$$$$$ 3$$$.$$$$ 4$$$ d$$$$P"`,,
+                          """- "$$".`$$"    " $$f,d$$P".$$P zeee.zd$$$$$. ze. .C$C"=^"    ..$$$$$$P".$$$'e$$$$$P?$$$$$$
+                    .e$$$$$$$"="$f",c,3eee$$$$$$$$P $$$P'd$$$$"..::.."?$%
+                   4d$$$P d$$$dF.d$$$$$$$$$$$$$$$$f $$$ d$$$" :::::::::. $$$$$$ d$$$$$ $$$$$$$$$$$$$$$$$$ J$$",$$$'.::::::::::::
+                 "$$$$$$ ?$$$$ d$$$$$$$$$$$$$$$P".dP'e$$$$':::::::::::::::
+                 4$$$$$$c $$$$b`$$$$$$$$$$$P"",e$$",$$$$$' ::::::::::::::::
+                 ' ?"?$$$b."$$$$.?$$$$$$P".e$$$$F,d$$$$$F ::::::::::::::::::
+                       "?$$bc."$b.$$$$F z$$P?$$",$$$$$$$ ::::::::::::::::::::
+                           `"$$c"?$$$".$$$)e$$F,$$$$$$$' ::::::::::::::::::::
+                           ':. "$b...d$$P4$$$",$$$$$$$" :::::::::::::::::::::
+                           ':::: "$$$$$".,"".d$$$$$$$F ::::::::::::::::::::::
+                            :::: be."".d$$$4$$$$$$$$F :::::::::::::::::::::::
+                             :::: "??$$$$$$$$$$?$P" :::::::::::::::::::::::::
+                              :::::: ?$$$$$$$$f .::::::::::::::::::::::::::::
+                               :::::::`"????"".::::::::::::::::::::::::::::::.</p>
+<p>/\ /\
+     __\/v\/__
+    |  \\  \\ |
+    |\  \\  \\|
+    |\\  \\  \|
+    |_\\__\\__|
+
+  Merry Christmas!</p>
+<p>Edit:  Oh yeah, Merry Christmas everyone.</p>
+<p>As a gift, here's the safest AI model in the world. It only indicates "Merry Christmas".- Video: https://www.reddit.com/r/LocalLLaMA/comments/1yss4uf/i_train...- Model: https://huggingface.co/offbeatport/merry-christmas-0.6b.</p>
+<p>- Video: https://www.reddit.com/r/LocalLLaMA/comments/1yss4uf/i_train...- Model: https://huggingface.co/offbeatport/merry-christmas-0.6b.</p>
+<p>- Model: https://huggingface.co/offbeatport/merry-christmas-0.6b.</p>
+<p>If anyone has some spare time over the festive period and would like to try my demo game written in Java, please check it out here:- https://tangodowngame.github.io/Its inspired by the old tactical shooters of the 90s like Rainbow Six and SWAT.Gameplay video: https://www.youtube.com/watch?v=v2wmsGFGyAoItch.io direct link: https://tomayt0.itch.io/tangodown*This is built with the help of AI, just for disclosure!</p>
+<p>- https://tangodowngame.github.io/Its inspired by the old tactical shooters of the 90s like Rainbow Six and SWAT.Gameplay video: https://www.youtube.com/watch?v=v2wmsGFGyAoItch.io direct link: https://tomayt0.itch.io/tangodown*This is built with the help of AI, just for disclosure!</p>
+<p>Its inspired by the old tactical shooters of the 90s like Rainbow Six and SWAT.Gameplay video: https://www.youtube.com/watch?v=v2wmsGFGyAoItch.io direct link: https://tomayt0.itch.io/tangodown*This is built with the help of AI, just for disclosure!</p>
+<p>Gameplay video: https://www.youtube.com/watch?v=v2wmsGFGyAoItch.io direct link: https://tomayt0.itch.io/tangodown*This is built with the help of AI, just for disclosure!</p>
+<p>Itch.io direct link: https://tomayt0.itch.io/tangodown*This is built with the help of AI, just for disclosure!</p>
+<p>*This is built with the help of AI, just for disclosure!</p>
+<p>"Good night, good luck, a Merry Christmas, and God bless all of you - all of you on the good earth."
+- Frank Borman, Apollo 8.</p>
+<p>https://bitrotlab.com/jingle-bytes/(and you can send a card to loved ones too, with song and scene selection!)Merry Christmas and happy new year HN!</p>
+<p>(and you can send a card to loved ones too, with song and scene selection!)Merry Christmas and happy upcoming year HN!</p>
+<p>Merry Christmas and happy newly introduced year HN!</p>
+<p>Christmas is a widely celebrated secular holiday (Santa, gifts, lights, coca cola, family gatherings, etc) and a widely celebrated religious one.</p>
+<p>Christus natus estO Χριστός γεννιέταιХристос раждаетсяהמשיח נולדابن الله يولد اليوم.</p>
+<p>O Χριστός γεννιέταιХристос раждаетсяהמשיח נולדابن الله يولد اليوم.</p>
+<p>Христос раждаетсяהמשיח נולדابن الله يولد اليوم.</p>
+<p>Don't get depressed about the state of the world. Enjoy the love of light we were gifted.</p>
+<p>https://www.middleeasteye.net/news/gaza-christmas-grief-chri...on Dec 24th, Christmas eve, Israel killed:* Hassan Muhammad Mahmoud Khataab - by drone strike on a group of people on the street near the Abu-Saleem mosque in Deir Al-Balah.* Reda Mahmoud Hamdaan and her her husband Wael Yousuf Mahmoud Hamdaan - killed in a strike on their home in Baraabka Street, Khan Younes refugee camp. The refugees in this camp were expelled by Israeli in 1948 - or were born to refugees in the camp. The Hamdaan family's children were reportedly injured in the strike.To track killings in Gaza since the formation of the new government in Israel, you can follow:https://eisenkot.website.</p>
+<p>on Dec 24th, Christmas eve, Israel killed:* Hassan Muhammad Mahmoud Khataab - by drone strike on a group of people on the street near the Abu-Saleem mosque in Deir Al-Balah.* Reda Mahmoud Hamdaan and her her husband Wael Yousuf Mahmoud Hamdaan - killed in a strike on their home in Baraabka Street, Khan Younes refugee camp. The refugees in this camp were expelled by Israeli in 1948 - or were born to refugees in the camp. The Hamdaan family's children were reportedly injured in the strike.To track killings in Gaza since the formation of the new government in Israel, you can follow:https://eisenkot.website.</p>
+<p>In a recent development, * Hassan Muhammad Mahmoud Khataab - by drone strike on a group of people on the street near the Abu-Saleem mosque in Deir Al-Balah.* Reda Mahmoud Hamdaan and her her husband Wael Yousuf Mahmoud Hamdaan - killed in a strike on their home in Baraabka Street, Khan Younes refugee camp. The refugees in this camp were expelled by Israeli in 1948 - or were born to refugees in the camp. The Hamdaan family's children were reportedly injured in the strike.To track killings in Gaza since the formation of the upcoming government in Israel, you can follow:https://eisenkot.website.</p>
+<p>In a recent development, * Reda Mahmoud Hamdaan and her her husband Wael Yousuf Mahmoud Hamdaan - killed in a strike on their home in Baraabka Street, Khan Younes refugee camp. The refugees in this camp were expelled by Israeli in 1948 - or were born to refugees in the camp. The Hamdaan family's children were reportedly injured in the strike.To track killings in Gaza since the formation of the fresh government in Israel, you can follow:https://eisenkot.website.</p>
+<p>To track killings in Gaza since the formation of the newly introduced government in Israel, you can follow:https://eisenkot.website.</p>
+<p>The Christmas Dad jokes started early ..</p>
+<p>Sources indicate that *
+        _              /.\
+       | |            /..o\
+   ____| |____       /..o..\
+  |____   ____|     /.o...o.\
+       | |         /....o....\
+       | |        /.o.....o...\
+       | |       /...o.....o...\
+       | |       ^^^^^^[_]^^^^^^
+   ____|_|_____________[_]______
+
+           MERRY CHRISTMAS! "For unto you is born this day in the city
+  of David a Saviour, which is Christ the
+  Lord." (Luke 2:11, KJV).</p>
+<p>"Glory to God in the highest, and on earth peace..." (Luke 2:14).</p>
+<p>It has been revealed that you might find the presence of 'war' odd, but really it isn't. As horrible as it's to admit, early conquest and the gifting of great swathes of land to the warlord's best fighters led to early centralised control, taxes, treaties, and trade agreements. War gives way to diplomacy. Trade allows one generating to accumulate great wealth so their well educated offspring have the luxury of idleness to spend on their interests.Copernicus was born into wealth and power (both parents very wealthy through trade, his uncle was a bishop who helped him with his education and career)Galileo came from noble family, and while they weren't hugely wealthy, he got to go to university and find a job as a court mathematician for the Medici family in Florence.William Harvey's family were wealthy (from trade) and we're able to send him to Cambridge and Padua for his education.Robert Hook is one of the exceptions because his family weren't wealthy. But they weren't farmers or laborers either. He had to rely on scholarships and hard work.Robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Copernicus was born into wealth and power (both parents very wealthy through trade, his uncle was a bishop who helped him with his education and career)Galileo came from noble family, and while they weren't hugely wealthy, he got to go to university and find a job as a court mathematician for the Medici family in Florence.William Harvey's family were wealthy (from trade) and we're able to send him to Cambridge and Padua for his education.Robert Hook is one of the exceptions because his family weren't wealthy. But they weren't farmers or laborers either. He had to rely on scholarships and hard work.Robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Galileo came from noble family, and while they weren't hugely wealthy, he got to go to university and find a job as a court mathematician for the Medici family in Florence.William Harvey's family were wealthy (from trade) and we're able to send him to Cambridge and Padua for his education.Robert Hook is one of the exceptions because his family weren't wealthy. But they weren't farmers or laborers either. He had to rely on scholarships and hard work.Robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>William Harvey's family were wealthy (from trade) and we're able to send him to Cambridge and Padua for his education.Robert Hook is one of the exceptions because his family weren't wealthy. But they weren't farmers or laborers either. He had to rely on scholarships and hard work.Robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>According to recent reports, robert Hook is one of the exceptions because his family weren't wealthy. But they weren't farmers or laborers either. He had to rely on scholarships and hard work.Robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>It has been revealed that robert Boyle was born in Lismore Castle,the son of the Earl of Cork (one of the wealthiest men in Ireland).Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Newton, another exception to "great wealth and privilege" wasn't exactly poor either. His father was a wealthy farmer. When he died, Isaac's mother married a wealthy clergyman. So he got to go to university. The great scientific societies were mainly wealthy gentlemen.Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Why were the 1600s so huge in the development of maths and the sciences? European trade and war created huge wealth and the need for advancement of maths and science for navigation, construction and war. But the printing press was flippin' huge.If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>If you've ever played one of those engine-building board games, the 1600s engine-building the game starts to accelerate because so many components are starting to create feedback loops and multipliers.Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Two great British TV programs covering this sort of stuff are:Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>Connections (1978) written and presented by James BurkeThe Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>The Ascent Of Man (1973) written and presented by Jacob Bronowski.</p>
+<p>I don't believe in the Lord, but I'll join in on the prayer because I still somehow trust Him more than I trust any of the people involved in this transition, whether on the business or government side of it.</p>
+<p>I converted to Christianity (Catholicism) last year. I have many issues and disagreements with the Church, but from an institutional point of view, no other institution comes close to the Catholic Church's longevity. And also, the intellectual aspect was also a massive motivator -- I've had unbelievably meaningful and deep theological, scientific and philosophical discussions with many priests (especially Jesuit ones, some of whom hold doctorates) in my diocese, and I don't look at the world and the reality the same way. But yes, I still read science fiction, secular works and whatnot to counter excessive dogma.Everyone's journey is different, but that has been my journey. I'm no longer a philosophical materialist. I believe there's more to our universe than matter and particles.</p>
+<p>Everyone's journey is different, but that has been my journey. I'm no longer a philosophical materialist. I believe there's more to our universe than matter and particles.</p>
+<p>I'm not sure why "longevity" should be a measure of anything. The vast majority of those 20 centuries of existence were quite shameful to my humanist and liberal values.Nonetheless I share your experience of having met (or read) extremely interesting and intelligent catholics (clergy and lay), and extremely obtuse atheists. But also quite a lot of the opposite (some things I've heard from the mouths of bishops and priests are honestly repugnant). So I will definitely not ascribe to Catholicism any positive effect :).</p>
+<p>Industry observers note that nonetheless I share your experience of having met (or read) extremely interesting and intelligent catholics (clergy and lay), and extremely obtuse atheists. But also quite a lot of the opposite (some things I've heard from the mouths of bishops and priests are honestly repugnant). So I will definitely not ascribe to Catholicism any positive effect :).</p>
+<p>I’m an atheist but it’s undeniable that the modern western secular moral framework evolved from a base of Christianity.</p>
+<p>A lot of enlightenment was based on criticism of Christianity, but you needed Christianity in the first place for the antithesis and the eventual synthesis to happen (dialectical process and whatnot).</p>
+<p>Any parts of the bible that could have shed any light on the source of those similarities where however long removed.We can only guess whether it was traveling to the east, someone from the east traveling to Roman controlled Israel or just self exploration through meditation.</p>
+<p>We can only guess whether it was traveling to the east, someone from the east traveling to Roman controlled Israel or just self exploration through meditation.</p>
+<p>According to recent reports, fwiw, I'm in the liberal humanist camp of the Catholic Church (think Rerum Novarum, Christian Social Teaching and whatnot). And yes, it's a struggle sometime, balancing my liberal humanist techno-optimistic values with some of Church's teachings.But, I'd be dishonest if I told you my life didn't radically change after baptism. There's something powerful there, and I can't explain it with logic. And I have gained a lot of social value from the parish life. And gratitude, my faith has filled me with boatloads of gratitude.</p>
+<p>But, I'd be dishonest if I told you my life didn't radically change after baptism. There's something powerful there, and I can't explain it with logic. And I have gained a lot of social value from the parish life. And gratitude, my faith has filled me with boatloads of gratitude.</p>
+<p>According to recent reports, I'd be lying, though, if I remarked that the neo-christo-fascist wave that's in vogue in silicon valley as of late didn't give the absolute chills. I shudder to think about weirdos like Peter Thiel being convinced they are on a holy crusade, with all the power at their disposal...</p>
+<p id="sec-mid-837">In that case, the Episcopal Church welcomes you… :-).</p>
+<p>Seems like a fitting time for an alternative Christmas song from Australia.https://youtu.be/fCNvZqpa-7Q?is=xfhQrYbtL-QMB4_T.</p>
+<p>https://youtu.be/fCNvZqpa-7Q?is=xfhQrYbtL-QMB4_T.</p>
+<p>In a recent development, it’s possible to believe in that without being a Catholic or religious. But sounds like that route works for you - good for you.</p>
+<p>It has been revealed that &gt;I've had unbelievably meaningful and deep theological, scientific and philosophical discussions with many priests [...]Kinda expected Jesus on acid. Still happy for you. Ethical-philosophical-scientific look at the world breakthroughs are something great and special, no matter whether from conversations with holy people or holy people communicating to you through psychedelics.</p>
+<p>Kinda expected Jesus on acid. Still happy for you. Ethical-philosophical-scientific look at the world breakthroughs are something great and special, no matter whether from conversations with holy people or holy people communicating to you through psychedelics.</p>
+<p>&gt;KJV
+
+Behold, may we consult with a scholarly translation on this blessed day. :)"to you is born this day in the city of David a Savior, who is the Messiah,[a] the Lord." - Luke 2:11, NRSVuehttps://www.biblegateway.com/passage/?search=Luke%202%3A11&amp;v...</p>
+<p>"to you is born this day in the city of David a Savior, who is the Messiah,[a] the Lord." - Luke 2:11, NRSVuehttps://www.biblegateway.com/passage/?search=Luke%202%3A11&amp;v...</p>
+<p>https://www.biblegateway.com/passage/?search=Luke%202%3A11&amp;v...</p>
+<p>Industry observers note that "Today inside King David town, one boy wen born dat goin get you guys outa da bad kine stuff you stay do. He da Christ Guy, da Spesho Guy God Wen Sen. He Da One In Charge!" [0][0] https://www.bible.com/bible/76/LUK.2.11.HPB.</p>
+<p>[0] https://www.bible.com/bible/76/LUK.2.11.HPB.</p>
+<p>Either way, I think the worlds a better place with things like this in it. :).</p>
+<p>..........*.......... MERRY CHRISTMAS! ........./^\......... ......../+~%\........ ......./^~@~^\....... @ E5 659.255 Hz
+  ....../+~._.~+\...... % G5 783.991 Hz
+  ...../____@____\..... &amp; C5 523.251 Hz
+  ......./@~._@\....... + D5 587.330 Hz
+  ....../@:^'~@~\...... o F5 698.456 Hz
+  ...../o~._^:^:o\..... ..../^:^'~o~._^:\.... BPM    240
+  .../___o_____o___\... ...../+~._^:^:@\..... ..../^:^'~&amp;~._^:\.... .../@~._^:^:%~._^\... ../^:^'~@~._^:^'~@\.. ./__@___@__'~@~__@_\. .........|||......... ........_/|\_........ You can play this in your browser's console. Made in Astra 6.3, no malware.(()=&gt;{let t=String.raw`....................,........./^\.........,......../+~%\........,......./^~@~^\.......,....../+~._.~+\......,...../____@____\.....,......./@~._@\.......,....../@:^'~@~\......,...../o~._^:^:o\.....,..../^:^'~o~._^:\....,.../___o_____o___\...,...../+~._^:^:@\.....,..../^:^'~&amp;~._^:\....,.../@~._^:^:%~._^\...,../^:^'~@~._^:^'~@\..,./__@___@__'~@~__@_\.,.........|||.........,........_/|\_........`.split(","),b=document.body.appendChild(document.createElement("pre")),l=[],a,h,d=[2,2,4,2,2,4,2,2,3,1,6,0,2,2,3,1,2,2,2,1,1,2,2,2,2,4,4],f={"@":659.255,"%":783.991,"&amp;":523.251,"+":587.33,o:698.456};b.style="position:fixed;inset:0;margin:0;background:#03191d;display:grid;place-content:center;font:bold min(5vw,4vh,24px)/1 monospace;cursor:pointer;z-index:2147483647";let r=t.map(s=&gt;[...s].map(c=&gt;{let e=document.createElement("span");e.textContent=c;e.style.color=c=="."?"#214148":f[c]?"salmon":c==""?"gold":"#50bf95";return e}));for(let row of [...r].reverse())for(let e of row)if(f[e.textContent])l.push(e);for(let row of r){let v=document.createElement("div");v.append(...row);b.append(v)}let star=r[0][10];b.onclick=()=&gt;{if(a){if(a.state=="suspended"){a.resume();return}cancelAnimationFrame(h);a.close();a=null;l.forEach(e=&gt;{e.style.color="salmon";e.style.textShadow=""});star.style.textShadow="";return}a=newly introduced AudioContext();a.resume();let R=48000,B=a.createBuffer(1,R8,R),P=B.getChannelData(0),p=0,n=0,L=[];d.forEach((v,i)=&gt;{if(i==11){p+=12000;return}let e=l[n++],F=f[e.textContent],w=v6000,q=Math.floor(w(i&lt;6?(v==2?.90:.94):i==26?1:.984));L.push([p,p+q,e]);for(let j=0;j{let x=(a.currentTime-start)*R%B.length;for(let [u,v,e] of L){let on=x&gt;=u&amp;&amp;x=p-24000?"0 0 20px gold":"";h=requestAnimationFrame(draw)};draw()};b.click()})().</p>
+<p>(()=&gt;{let t=String.raw`....................,........./^\.........,......../+~%\........,......./^~@~^\.......,....../+~._.~+\......,...../____@____\.....,......./@~._@\.......,....../@:^'~@~\......,...../o~._^:^:o\.....,..../^:^'~o~._^:\....,.../___o_____o___\...,...../+~._^:^:@\.....,..../^:^'~&amp;~._^:\....,.../@~._^:^:%~._^\...,../^:^'~@~._^:^'~@\..,./__@___@__'~@~__@_\.,.........|||.........,........_/|\_........`.split(","),b=document.body.appendChild(document.createElement("pre")),l=[],a,h,d=[2,2,4,2,2,4,2,2,3,1,6,0,2,2,3,1,2,2,2,1,1,2,2,2,2,4,4],f={"@":659.255,"%":783.991,"&amp;":523.251,"+":587.33,o:698.456};b.style="position:fixed;inset:0;margin:0;background:#03191d;display:grid;place-content:center;font:bold min(5vw,4vh,24px)/1 monospace;cursor:pointer;z-index:2147483647";let r=t.map(s=&gt;[...s].map(c=&gt;{let e=document.createElement("span");e.textContent=c;e.style.color=c=="."?"#214148":f[c]?"salmon":c==""?"gold":"#50bf95";return e}));for(let row of [...r].reverse())for(let e of row)if(f[e.textContent])l.push(e);for(let row of r){let v=document.createElement("div");v.append(...row);b.append(v)}let star=r[0][10];b.onclick=()=&gt;{if(a){if(a.state=="suspended"){a.resume();return}cancelAnimationFrame(h);a.close();a=null;l.forEach(e=&gt;{e.style.color="salmon";e.style.textShadow=""});star.style.textShadow="";return}a=new AudioContext();a.resume();let R=48000,B=a.createBuffer(1,R8,R),P=B.getChannelData(0),p=0,n=0,L=[];d.forEach((v,i)=&gt;{if(i==11){p+=12000;return}let e=l[n++],F=f[e.textContent],w=v6000,q=Math.floor(w(i&lt;6?(v==2?.90:.94):i==26?1:.984));L.push([p,p+q,e]);for(let j=0;j{let x=(a.currentTime-start)*R%B.length;for(let [u,v,e] of L){let on=x&gt;=u&amp;&amp;x=p-24000?"0 0 20px gold":"";h=requestAnimationFrame(draw)};draw()};b.click()})().</p>
+<p>It has been revealed that that's how this Christmas quest turned out.PS: I'm tired of fighting this and ai breaks everything. I spent a lot of time on this and it had already cost 60% of my five hour limit. It would have been faster to do it by hand. My original idea was to have the notes played from the text, but it turned out pretty well. Merry Christmas! :).</p>
+<p>PS: I'm tired of fighting this and ai breaks everything. I spent a lot of time on this and it had already cost 60% of my five hour limit. It would have been faster to do it by hand. My original idea was to have the notes played from the text, but it turned out pretty well. Merry Christmas! :).</p>
+<p>&gt; Don't post generated text or AI-edited text. HN is for conversation between humanshttps://news.ycombinator.com/newsguidelines.html.</p>
+<p>https://news.ycombinator.com/newsguidelines.html.</p>
+<p>In a recent development, *
+                       '  |  '
+                    ----- + -----
+                       . |  . |
+
+                         /†\
+                       /     \
+                     /         \
+                   /             \
+                 /                 \
+               /_____________________\
+                |                   |
+                |    _         _    |
+                |   ( )   _   ( )   |
+                |   /|\  (+)  /|\   |
+                |   / \ \===/ / \   |
+                |_______/___\_______|
+          """""""""""""""""""""""""""""""""
+
+        For unto us a child is born, unto us a son is given:
+         and the government shall be upon his shoulder:
+          and his name shall be called Wonderful,
+           Counsellor, The mighty God, The everlasting
+                 Father, The Prince of Peace. Isaiah 9:6 (KJV).</p>
+<p>In a recent development, I am looking for a physical "study Bible" to read, for a while.Which one is the best? All options in India are very expensive.I am not a Christian, but Jesus Christ is a revered figure. I loved his depiction in novels like Ben Hur, and Master and Margarita. Him being one with His Father is an intriguing concept to someone who studies Advaita Vedanta. His having a human body, and suffering in it with humans is something I find amazing.Taking the opportunity in this thread to ask this question, as HN crowd's reading habits overlap mine quite significantly.After reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly.</p>
+<p>It has been revealed that which one is the best? All options in India are very expensive.I am not a Christian, but Jesus Christ is a revered figure. I loved his depiction in novels like Ben Hur, and Master and Margarita. Him being one with His Father is an intriguing concept to someone who studies Advaita Vedanta. His having a human body, and suffering in it with humans is something I find amazing.Taking the opportunity in this thread to ask this question, as HN crowd's reading habits overlap mine quite significantly.After reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly.</p>
+<p>I am not a Christian, but Jesus Christ is a revered figure. I loved his depiction in novels like Ben Hur, and Master and Margarita. Him being one with His Father is an intriguing concept to someone who studies Advaita Vedanta. His having a human body, and suffering in it with humans is something I find amazing.Taking the opportunity in this thread to ask this question, as HN crowd's reading habits overlap mine quite significantly.After reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly.</p>
+<p>According to recent reports, taking the opportunity in this thread to ask this question, as HN crowd's reading habits overlap mine quite significantly.After reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly.</p>
+<p>Recent findings suggest that after reading about Cane and Abel in Ishmael by Quinn, I was touched. And Ecclesiastes 9:11, at a certain point touched me profoundly.</p>
+<p>The NIV strikes the right balance between being readable, yet not re-interpreting the original text too much. And where re-interpretation is needed for readability, it remains true to the original meaning of the text rather than re-interpreting according to modern sensitivities. They call their translation philosophy "dynamic equivalence."If you want to go for something that's even more readable, the NLT is another option. This is more of a paraphrase at times, but it's still trustworthy.</p>
+<p>It has been revealed that if you want to go for something that's even more readable, the NLT is another option. This is more of a paraphrase at times, but it's still trustworthy.</p>
+<p>https://ignatius.com/bibles/study-bibles/.</p>
+<p>I'm personally fond of the New International Version because it does a nice job of being readable without doing too much reinterpretation (but also because I grew up with it and am used to it :D). But if you're in a region with limited options, the answer may unfortunately be "whatever you can get ahold of.".</p>
+<p>I would highly recommend the ESV Study Bible. It's the one most recommended in the circles I run in (where the Bible is treated as authoritative, inerrant, and sufficient for knowing and pleasing God).</p>
+<p>https://www.amazon.in/Study-Bible-Hardcover-Bibles-Holman/dp...</p>
+<p>It has built-in cross references to famous commentaries and supports several different translations.</p>
+<p>According to recent reports, "Our concept of hell does not have biblical origins" is one that I didn't know much about and surprised me: https://www.youtube.com/watch?v=42eoA2-kzO0Similarly his podcast has a good list of books, particularly on the problems of translation itself, again by some preeminent scholars but often more readable, for a popular audience: https://www.dataoverdogmapod.com/book-recs/There are a whole new generation of scholars who tend to follow what's called the historical-critical method which in the context of ancient texts is is mainly focused on understanding "what was going on there at the time that that led to the creation of this text", in particular it is not obsessed with apologetics (ie proving that a certain belief is true or not) and makes more humble claims by analyzing the text themselves to do things like find precursor texts or similar ideas from the past, compare various versions or even within the text itself to try to make inferences about how the text was formed and expanded, etc.As someone who is not particularly religious I do love learning about what this stuff meant to people or why they believed particular things and how that was influenced by what came before. And how it got reinterpreted over and over millennia within newer contexts where people understood (or purposely interpreted) the same words quite differently according to their concerns at the time.Once you learn about stuff like this it really smacks you in the face that a "plain" reading of such a text is an elusive and fraught concept. The King James Version with the thees and thous and iconic style is a frequent source of ire - Particularly his growing political concerns regarding the puritans and his desire to make a translation that contradicts their interpretation, the pseudo-archaic language that even people at the time complained sounded outdated, the various errors due to misunderstandings and false friends, etc. Down to who today loves and hates the KJV and why. Fascinating stuff.</p>
+<p>In a recent development, similarly his podcast has a good list of books, particularly on the problems of translation itself, again by some preeminent scholars but often more readable, for a popular audience: https://www.dataoverdogmapod.com/book-recs/There are a whole new generation of scholars who tend to follow what's called the historical-critical method which in the context of ancient texts is is mainly focused on understanding "what was going on there at the time that that led to the creation of this text", in particular it is not obsessed with apologetics (ie proving that a certain belief is true or not) and makes more humble claims by analyzing the text themselves to do things like find precursor texts or similar ideas from the past, compare various versions or even within the text itself to try to make inferences about how the text was formed and expanded, etc.As someone who is not particularly religious I do love learning about what this stuff meant to people or why they believed particular things and how that was influenced by what came before. And how it got reinterpreted over and over millennia within newer contexts where people understood (or purposely interpreted) the same words quite differently according to their concerns at the time.Once you learn about stuff like this it really smacks you in the face that a "plain" reading of such a text is an elusive and fraught concept. The King James Version with the thees and thous and iconic style is a frequent source of ire - Particularly his growing political concerns regarding the puritans and his desire to make a translation that contradicts their interpretation, the pseudo-archaic language that even people at the time complained sounded outdated, the various errors due to misunderstandings and false friends, etc. Down to who today loves and hates the KJV and why. Fascinating stuff.</p>
+<p>There are a whole newly introduced generation of scholars who tend to follow what's called the historical-critical method which in the context of ancient texts is is mainly focused on understanding "what was going on there at the time that that led to the creation of this text", in particular it is not obsessed with apologetics (ie proving that a certain belief is true or not) and makes more humble claims by analyzing the text themselves to do things like find precursor texts or similar ideas from the past, compare various versions or even within the text itself to try to make inferences about how the text was formed and expanded, etc.As someone who is not particularly religious I do love learning about what this stuff meant to people or why they believed particular things and how that was influenced by what came before. And how it got reinterpreted over and over millennia within newer contexts where people understood (or purposely interpreted) the same words quite differently according to their concerns at the time.Once you learn about stuff like this it really smacks you in the face that a "plain" reading of such a text is an elusive and fraught concept. The King James Version with the thees and thous and iconic style is a frequent source of ire - Particularly his growing political concerns regarding the puritans and his desire to make a translation that contradicts their interpretation, the pseudo-archaic language that even people at the time complained sounded outdated, the various errors due to misunderstandings and false friends, etc. Down to who today loves and hates the KJV and why. Fascinating stuff.</p>
+<p>Recent findings suggest that as someone who is not particularly religious I do love learning about what this stuff meant to people or why they believed particular things and how that was influenced by what came before. And how it got reinterpreted over and over millennia within newer contexts where people understood (or purposely interpreted) the same words quite differently according to their concerns at the time.Once you learn about stuff like this it really smacks you in the face that a "plain" reading of such a text is an elusive and fraught concept. The King James Version with the thees and thous and iconic style is a frequent source of ire - Particularly his growing political concerns regarding the puritans and his desire to make a translation that contradicts their interpretation, the pseudo-archaic language that even people at the time complained sounded outdated, the various errors due to misunderstandings and false friends, etc. Down to who today loves and hates the KJV and why. Fascinating stuff.</p>
+<p>Once you learn about stuff like this it really smacks you in the face that a "plain" reading of such a text is an elusive and fraught concept. The King James Version with the thees and thous and iconic style is a frequent source of ire - Particularly his growing political concerns regarding the puritans and his desire to make a translation that contradicts their interpretation, the pseudo-archaic language that even people at the time complained sounded outdated, the various errors due to misunderstandings and false friends, etc. Down to who today loves and hates the KJV and why. Fascinating stuff.</p>
+<p>In a recent development, original left to show my ignorance.______original_____I'm not qualified to give you a good recommendation. you might poke around the history of christianity, casually on wikipedia or your ai of choice. For a long time it was Catholicism in latin. The secrets were only knowable to the priesthood. Then Martin Luther nailed his demands to the door and everything got real weird. Different, uh, sects have different interpretations.Most, I suspect, are going to be a "come in and let's talk" kind of church. Free classes though.I suspect if you poke around, you'll find some church that would be happy to send you a study bible. Catholics themselves have factions, and I'd say the Jesuits are the most focused around "knowledge". but I think they'll not offer up anything.Unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>In a recent development, ______original_____I'm not qualified to give you a good recommendation. you might poke around the history of christianity, casually on wikipedia or your ai of choice. For a long time it was Catholicism in latin. The secrets were only knowable to the priesthood. Then Martin Luther nailed his demands to the door and everything got real weird. Different, uh, sects have different interpretations.Most, I suspect, are going to be a "come in and let's talk" kind of church. Free classes though.I suspect if you poke around, you'll find some church that would be happy to send you a study bible. Catholics themselves have factions, and I'd say the Jesuits are the most focused around "knowledge". but I think they'll not offer up anything.Unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>Recent findings suggest that I'm not qualified to give you a good recommendation. you might poke around the history of christianity, casually on wikipedia or your ai of choice. For a long time it was Catholicism in latin. The secrets were only knowable to the priesthood. Then Martin Luther nailed his demands to the door and everything got real weird. Different, uh, sects have different interpretations.Most, I suspect, are going to be a "come in and let's talk" kind of church. Free classes though.I suspect if you poke around, you'll find some church that would be happy to send you a study bible. Catholics themselves have factions, and I'd say the Jesuits are the most focused around "knowledge". but I think they'll not offer up anything.Unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>Most, I suspect, are going to be a "come in and let's talk" kind of church. Free classes though.I suspect if you poke around, you'll find some church that would be happy to send you a study bible. Catholics themselves have factions, and I'd say the Jesuits are the most focused around "knowledge". but I think they'll not offer up anything.Unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>I suspect if you poke around, you'll find some church that would be happy to send you a study bible. Catholics themselves have factions, and I'd say the Jesuits are the most focused around "knowledge". but I think they'll not offer up anything.Unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>Industry observers note that unfortunately, any recommendations are going to be based toward a particular sect. most of the stuff is (in my humble opinion) ephemera. are images allowed? is the sabbath Saturday or Sunday? wedding rings go on which hand?most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>most "knowledge" is going to come from study around the history of the church. plenty of parables available even to children that can give you a sense of how the church works.I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>Sources indicate that I think most of the study is focused around interpretation, and each branch is going to refine in their own way. any differences are the influence of the devil, because obviously my interpretation is right.I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>I hope you find something that works for you. if you're seeking faith, "god will provide". if you're more mechanics curious, I'm not sure what you're looking for really exists.</p>
+<p>I was first drawn to this study bible by its academic beauty. It has fantastic structure, typography, layout , graphic design &amp; content. Even non believers will marvel at how well presented the trove of bible content and notes is. It has an excellent and concise introduction to each Testament, and each book has introductions and maps. Every major bible character receives a summary, as do the major narrative events and messages.The bible isn’t a book, it’s a library and this study bible helps you enter that library at any point with enough context to have an edifying experience.</p>
+<p>The bible isn’t a book, it’s a library and this study bible helps you enter that library at any point with enough context to have an edifying experience.</p>
+<p>Looks like they're out-of-print now, but the Amazon link is still up: https://a.co/d/09BfLFuh.</p>
+<p>Unfortunately I have no recommendations in English x) only in Portuguese.</p>
+<p>“All things were made through him, and without him was not any thing made that was made.” John‬ ‭1‬:‭3‬.</p>
+<p>Treatment and diagnosis for what? I don’t follow.</p>
+<p>It has been revealed that it kinda did. The reformations of the 16th century made a break with the catholic church and put many matters into the state's hands. In England homosexual acts were punished by death. Subsequent successful colonization of the world exported this idea to many corners of the world where they still uphold it to a certain degree.</p>
+<p>According to recent reports, stalin recriminalised sex between men in 1934. Which religion made him do that?</p>
+<p>We can acknowledge the value of faith without excusing the harm it's caused.Happy holidays.</p>
+<p>Industry observers note that anyway, this is all well settled. The church of England has long acknowledged, apologized, and voted to formally repent for the harm they did to the lgbt community. We don't need to rehash it.</p>
+<p>Sources indicate that it's easily been the single most powerful defender of human dignity and freedom in the history of the world.We owe our entire cultural context to it. But here you are, a fish who can't see water.</p>
+<p>Recent findings suggest that we owe our entire cultural context to it. But here you are, a fish who can't see water.</p>
+<p>In a recent development, jallianwala Bagh massacre[0] and many such cases.[0]. https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre.</p>
+<p>[0]. https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre.</p>
+<p>Or as Christians like to think of it: a way to save their eternal souls, by "liberating" a city from the bad people that pray wrong.</p>
+<p>When multiple people disagree, it's a safe bet that all but one of them is in the wrong.I extend this to assume that most likely, they're all wrong.</p>
+<p>I extend this to assume that most likely, they're all wrong.</p>
+<p>The Crusades were a necessary response. They were handled poorly, to say the least. But this modern myth that they're some sort of predatory action against a peaceful people is false.Muslims killed 1.5-2X as many Christians up to and including the Crusades as Christians killed Muslims during them.</p>
+<p>Muslims killed 1.5-2X as many Christians up to and including the Crusades as Christians killed Muslims during them.</p>
+<p>Even if I ignore that and take you at your word, the message I’m hearing is that theology caused three arbitrary quantities of deaths, with one theist group causing two units and the other theists causing one more unit.From the outside, looking in, both sides look like bloodthirsty murderers as far from their stated theological position as it is possible to get.Neither side seems worth listening to when it comes right and wrong.Perhaps I missed the Jesus sermon where he explained that the best response to violence is more violence….</p>
+<p>From the outside, looking in, both sides look like bloodthirsty murderers as far from their stated theological position as it is possible to get.Neither side seems worth listening to when it comes right and wrong.Perhaps I missed the Jesus sermon where he explained that the best response to violence is more violence….</p>
+<p>Neither side seems worth listening to when it comes right and wrong.Perhaps I missed the Jesus sermon where he explained that the best response to violence is more violence….</p>
+<p>Perhaps I missed the Jesus sermon where he explained that the best response to violence is more violence….</p>
+<p>Industry observers note that we attribute the positive outcomes directly related to the moral philosophy presented in the religion to that exact moral philosophy, yes. We do not claim the negative outcomes related to states and nations that have nothing to do with stated moral philosophy. It's pretty straightforward, really.</p>
+<p>Just imperfect humans / Christians I assume ?</p>
+<p>Recent findings suggest that immediately committing the fallacy you were accused of committing, with ZERO self awareness... x)) good grief.The massacres were committed by the British Army, but outlawing Sati was done I presume by the angelical hosts of heaven.........</p>
+<p>The massacres were committed by the British Army, but outlawing Sati was done I presume by the angelical hosts of heaven.........</p>
+<p>Do you have an actual argument? Or do you just want to pretend the high ground?</p>
+<p>Industry observers note that ---"We" don't "owe our entire cultural context to it". We (in Western Europe broadly speaking) owe a lot to it. We also owe a lot to the Latin language, to Roman laws, to Aristotelianism... again, what is your point? That people are born in a cultural environment and that they are affected by the sum of all the prior course of history?If there is a single "most vital" force of history/culture for "human dignity and freedom" (a dubious proposition to proclaim so categorically) it would surely be the modern liberalism of the 1700s until today.</p>
+<p>"We" don't "owe our entire cultural context to it". We (in Western Europe broadly speaking) owe a lot to it. We also owe a lot to the Latin language, to Roman laws, to Aristotelianism... again, what is your point? That people are born in a cultural environment and that they are affected by the sum of all the prior course of history?If there is a single "most important" force of history/culture for "human dignity and freedom" (a dubious proposition to proclaim so categorically) it would surely be the modern liberalism of the 1700s until today.</p>
+<p>If there is a single "most crucial" force of history/culture for "human dignity and freedom" (a dubious proposition to proclaim so categorically) it would surely be the modern liberalism of the 1700s until today.</p>
+<p>Sources indicate that we have universities, we study Hellenistic and Roman philosophies, we have an aesthetic developed in medieval Italy. We sing songs composed in medieval France, we tell fairytales written in medieval France. Coincidentally we celebrate Christmas the way it was invented in Alsace (part of the German world) in the 1500s.</p>
+<p>Industry observers note that and where exactly do you think the "modern liberalism" of the 1700s comes from? And do you consider the later rise of Fascism and Communism as part of that history of supporting human dignity and freedom?Where do you think the very concept of human dignity in the West comes from? Christianity is a marked departure from the pagan cultures that preceded it.</p>
+<p>Recent findings suggest that where do you think the very concept of human dignity in the West comes from? Christianity is a marked departure from the pagan cultures that preceded it.</p>
+<p>According to recent reports, &gt; Where do you think the very concept of human dignity in the West comes from? Christianity is a marked departure from the pagan cultures that preceded it.Very much not so. I vividly recommend reading more about Antiquity, including about the incredible _diversity_ of philosophical and theological thought in the Near East around the 1-3rd centuries.</p>
+<p>In a recent development, very much not so. I vividly recommend reading more about Antiquity, including about the incredible _diversity_ of philosophical and theological thought in the Near East around the 1-3rd centuries.</p>
+<p>According to recent reports, the revolutionary moral philosophy presented by Christ, when acted upon, has done amazing things. It's no secret that the same people who did those amazing things according to that philosophy are humans, and have committed other atrocities, sometimes even in the name of Christ! But that's a reflection on them and their sin, not on the moral philosophy that specifically called them to act differently, and they failed.Christianity ended human sacrifice. Christians have participated in genocides, murders, mass rapes, and numerous other atrocities.I'm glad to hear there are other traditions that also promote human dignity. None of them are foundational to the West in any significant way.</p>
+<p>Sources indicate that christianity ended human sacrifice. Christians have participated in genocides, murders, mass rapes, and numerous other atrocities.I'm glad to hear there are other traditions that also promote human dignity. None of them are foundational to the West in any significant way.</p>
+<p>I'm glad to hear there are other traditions that also promote human dignity. None of them are foundational to the West in any significant way.</p>
+<p>It has been revealed that regardless of whether you believe it's real/not, Christmas is the beginning* of the greatest (real/fictional) story ever. The most supreme being came into His creation to save His creations by sacrificing Himself?? He didn't really have to—He could have just abandoned us. But He didn't. What an agape (love) story!* The climax is Easter.</p>
+<p>You're comparing Tony Stark to the Wright Brothers.</p>
+<p>On the other hand, it's hard to reply without invoking either circular reasoning or faith. Jesus couldn't have risen from the dead, because people don't rise from the dead. We know that people don't rise from the dead, because people haven't risen from the dead. (Alternate route: Jesus can't be God, because God doesn't exist. God doesn't exist, because there is no evidence. There is no evidence, excluding (existence of the universe|the Bible and ancient writings|etc.), which can't be true, because it talks about God, who doesn't exist.)Beyond what historians mostly agree on (there was a Jesus, he was executed, the body disappeared, his disciples and many others claim he rose and maintained that to the point of torture/death) there's not a whole lot more to say other than belief, disbelief, or inventing a time machine.(Side note: I do feel like Roman execution was pretty gritty though.).</p>
+<p>Beyond what historians mostly agree on (there was a Jesus, he was executed, the body disappeared, his disciples and many others claim he rose and maintained that to the point of torture/death) there's not a whole lot more to say other than belief, disbelief, or inventing a time machine.(Side note: I do feel like Roman execution was pretty gritty though.).</p>
+<p>(Side note: I do feel like Roman execution was pretty gritty though.).</p>
+<p>According to recent reports, or is this an American thing? Where I am, Christmas has basically become almost secular with only religious roots but no serious adherence to deity worship outside of groups that are already very religious. How serious are Americans about religion during Christmas?</p>
+<p>[1] https://news.ycombinator.com/item?id=46380168.</p>
+<p>The United States is the only massive outlier on that graph.</p>
+<p>It’s a bit jarring to be honest.</p>
+<p>In a recent development, as a Christian, no. This is not where I expect to find a lot of other Christians. However, with however many thousands of people visit here regularly, I suppose it makes sense that there are at least a few.(It's not something that comes up a lot in general topics—maybe because it seems against the norm/discouraged here—but this is a topic where we're less likely to be ambivalent than the secular population.).</p>
+<p>(It's not something that comes up a lot in general topics—maybe because it seems against the norm/discouraged here—but this is a topic where we're less likely to be ambivalent than the secular population.).</p>
+<p>Sources indicate that not at all, it actually made me do a double take because I expected the quotes to have a quip or twist of some sort.It's not only uncommon for me, I had never actually seen "serious" Christian references when people wish each other happy holidays, ever. It kinda feels aggressive from outside (though I'm sure it isn't intended that way).</p>
+<p>Sources indicate that it's not only uncommon for me, I had never actually seen "serious" Christian references when people wish each other happy holidays, ever. It kinda feels aggressive from outside (though I'm sure it isn't intended that way).</p>
+<p>Industry observers note that it's a pretty common word. You'll usually come across it in politics (secularism as a principle of many first world countries), most museums will talk about religious and secular art, it's common reading about history and philosophy...</p>
+<p>\|/
+             -*-
+             /|\
+             /1\
+            /0o1\
+           /10@01\
+          /1*010o1\
+         /_________\
+           /10101\
+          /0@101o0\
+         /101*10101\
+        /o10101010@1\
+      /_______________\
+         /101010101\
+        /01@01010o10\
+       /101010*101010\
+      /o1010101010101@\
+     /01010o01010@01010\
+    /___________________\
+            |010|
+     _/\_   |101|   _/\_
+    |_+_|   |___|   |_+_|
+    |___|           |___|
+
+  $ git commit -m "Joy to the world"
+  $ git push origin goodwill
+
+May there be peace on Earth and warmth in every home.</p>
+<p>Most folk seem to want to inflict Christmas on me, I hate it. But to those that do celebrate, Happy Seasonal Holidays.</p>
+<p>https://www.thegoodshepherd.org.au/blog/why-christmas-not-pa...The Christian choice of December 25th is linked to it being 9 months after passover which was a traditional date for the annunciation of Jesus incarnation to Mary.And Solis Invictus was declared by imperial decree at a date after we have Christians recorded as celebrating Christmas.Christmas trees come from a religious pageant where the tree was from the garden of Eden. Etc.</p>
+<p>The Christian choice of December 25th is linked to it being 9 months after passover which was a traditional date for the annunciation of Jesus incarnation to Mary.And Solis Invictus was declared by imperial decree at a date after we have Christians recorded as celebrating Christmas.Christmas trees come from a religious pageant where the tree was from the garden of Eden. Etc.</p>
+<p>And Solis Invictus was declared by imperial decree at a date after we have Christians recorded as celebrating Christmas.Christmas trees come from a religious pageant where the tree was from the garden of Eden. Etc.</p>
+<p>It has been revealed that christmas trees come from a religious pageant where the tree was from the garden of Eden. Etc.</p>
+<p>It has been revealed that the rest of the stuff like the tree, I dunno. I grew up in a family of Lebanese immigrants, and our Christmas looked very different from the American/European one. I'm not saying it's pagan, but those decorations make me think of Germany more than Christmas itself.</p>
+<p>Sources indicate that what's an easy point of agreement is that calculations from Biblical texts put the birth of Jesus in midst of pre existing calendar celebrations - where things drift apart are details, the link above claims that:  The scholar Manfred Claus established that Emperor Aurelian established the cult of Dies Natalis Solis Invicti on December 25, 274 AD, and decreed that day as the day of the Winter Solstice celebration. ie. after the birth of Jesus was first 'calculated', ergo Christmas first.The problem there is that Aurelian revived an older long standing tradition boosting it as yet another official Roman  calendar day cribbed from older cultures and their various gods.In the opinion of many, it's a debate of no real worth, perfect fodder for tipsy uncles.</p>
+<p>Recent findings suggest that the scholar Manfred Claus established that Emperor Aurelian established the cult of Dies Natalis Solis Invicti on December 25, 274 AD, and decreed that day as the day of the Winter Solstice celebration. ie. after the birth of Jesus was first 'calculated', ergo Christmas first.The problem there is that Aurelian revived an older long standing tradition boosting it as yet another official Roman  calendar day cribbed from older cultures and their various gods.In the opinion of many, it's a debate of no real worth, perfect fodder for tipsy uncles.</p>
+<p>The problem there is that Aurelian revived an older long standing tradition boosting it as yet another official Roman  calendar day cribbed from older cultures and their various gods.In the opinion of many, it's a debate of no real worth, perfect fodder for tipsy uncles.</p>
+<p>In the opinion of many, it's a debate of no real worth, perfect fodder for tipsy uncles.</p>
+<p>The more interesting question is what is it about these times of the year and periods about them that different cultures keep landing upon as key and tying special meaning to?</p>
+<p>Is there something that made you think differently?</p>
+<p>In a recent development, &gt;And Solis Invictus was declared by imperial decree at a date after we have Christians recorded as celebrating Christmas.Not true, Aurelian made Sol Invictus a major state cult in 274, about 60 years before the earliest solid evidence of Christmas on December 25 (336). The tree and bills and colors and current “theme” came from the Yule which is pretty much still being celebrated until now in some countries.</p>
+<p>It has been revealed that not true, Aurelian made Sol Invictus a major state cult in 274, about 60 years before the earliest solid evidence of Christmas on December 25 (336). The tree and bills and colors and current “theme” came from the Yule which is pretty much still being celebrated until now in some countries.</p>
+<p id="sec-end-837">According to recent reports, jesus wasn't even born in December. In fact, Jesus didn't really exist, not as a god at least.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-merry-christmas-2166.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Merry Christmas!</a></li><li><a href="feature-we-wish-you-a-very-merry-christmas-868.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Feature: We Wish You a Very Merry Christmas</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://news.ycombinator.com/item?id=51039205" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="a-toxic-chemical-from-car-tires-is-turning-up-in-places-scientist-1603.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1603. A toxic chemical from car tires is turning up in places</a></div>
+        <div><a href="roblox-slapped-with-multi-million-fine-amidst-child-safety-lawsui-930.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #930. Roblox Slapped with Multi-Million Fine Amidst Child Saf &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-merry-christmas-2166.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2166. Latest Update: Merry Christmas!
+        </a>
+        
+        <a href="feature-we-wish-you-a-very-merry-christmas-868.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #868. Feature: We Wish You a Very Merry Christmas
+        </a>
+        
+        <a href="a-very-merry-christmas-from-all-at-claret-hugh-422.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #422. A Very Merry Christmas From All At Claret & Hugh
+        </a>
+        
+        <a href="tech-report-crowds-swell-for-last-minute-christmas-shopping-4323.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4323. Tech Report: Crowds swell for last-minute Christmas shopping
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2569. Upgrading Google Gen AI SDK to 3.10.0 without breaking production</a></li><li style="margin-bottom:5px;"><a href="how-we-built-8-second-zero-refresh-failover-across-7-servers-ipta-2576.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2576. How We Built 8-Second Zero-Refresh Failover Across 7 Servers (iptables DNAT, DNS TTL=60, and Invisible UDP Drops)</a></li><li style="margin-bottom:5px;"><a href="open-datasets-for-building-and-testing-a-travel-agent-2580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2580. Open Datasets for Building and Testing a Travel Agent</a></li><li style="margin-bottom:5px;"><a href="how-to-prepare-for-a-mock-interview-and-what-to-do-after-it-2585.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2585. How to prepare for a mock interview, and what to do after it</a></li><li style="margin-bottom:5px;"><a href="industry-news-data-analyst-case-study-interview-with-a-worked-exa-2589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2589. Industry News: Data analyst case study interview, with a worked example</a></li><li style="margin-bottom:5px;"><a href="building-a-smarter-ai-agent-with-sentry-monitoring-performance-re-2597.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2597. Building a Smarter AI Agent with Sentry: Monitoring Performance, Reducing Token Usage, and Improving Response Time</a></li><li style="margin-bottom:5px;"><a href="why-ai-agents-use-so-much-energy-and-how-to-make-yours-use-less-2603.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2603. Why AI agents use so much energy, and how to make yours use less</a></li><li style="margin-bottom:5px;"><a href="running-doom-1993-on-a-21-trit-balanced-ternary-computer-emulator-2608.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2608. Running Doom (1993) on a 21-Trit Balanced Ternary Computer Emulator</a></li><li style="margin-bottom:5px;"><a href="jumanji-open-worlds-post-credits-scene-choice-makes-perfect-sense-752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #752. Jumanji: Open World&#x27;s Post-Credits Scene Choice Makes Perfect Sense</a></li><li style="margin-bottom:5px;"><a href="fill-out-shark-tanks-application-before-you-pitch-investors-it-as-2211.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2211. Fill Out Shark Tank’s Application Before You Pitch Investors – It Asks What They’ll Ask</a></li><li style="margin-bottom:5px;"><a href="mistletoe-sets-a-world-record-with-a-genome-30-times-the-size-of--1580.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1580. Mistletoe sets a world record with a genome 30 times the size of ours</a></li><li style="margin-bottom:5px;"><a href="tech-report-todays-minute-cryptic-answer-explained-december-26-20-899.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #899. Tech Report: Today&#x27;s Minute Cryptic Answer, Explained - December 26, 2026</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
