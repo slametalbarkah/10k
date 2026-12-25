@@ -5,15 +5,57 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:58:03 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 21:58:03 +0700</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:07:41 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 23:07:41 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Designing Software for Solo Lawyers: 5 Lessons in Keeping It Simple</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-designing-software-for-solo-lawyers-5-lessons-in-keeping-6248.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-designing-software-for-solo-lawyers-5-lessons-in-keeping-6248.html</guid>
+                <pubDate>Fri, 25 Dec 2026 22:46:53 +0700</pubDate>
+                <description>Ask a solo lawyer what they struggle with most and the answer is rarely "law". It is the paperwork around it: remembering which client still owes a fee, which case was adjourned, and which file needs to go to court tomorrow. While building Juris Log, we talked to many lawyers who...</description>
+            </item>
+            <item>
+                <title>Industry News: Claude Fable 5 vs GPT-5.5 Benchmark</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-claude-fable-5-vs-gpt-55-benchmark-6257.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-claude-fable-5-vs-gpt-55-benchmark-6257.html</guid>
+                <pubDate>Fri, 25 Dec 2026 22:46:42 +0700</pubDate>
+                <description>Originally published on the Eden AI blog. In a recent development, claude Fable 5 is Anthropic’s publicly available Mythos-class model, released on June 9, 2026. It is designed for agentic coding and complex knowledge work, with a focus on reliable outputs and reduced hallucinati...</description>
+            </item>
+            <item>
+                <title>Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-104-bill-4774.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-104-bill-4774.html</guid>
+                <pubDate>Fri, 25 Dec 2026 22:22:01 +0700</pubDate>
+                <description>By Robert Izquierdo – Dec 25, 2026 at 10:22AM EST. 10 stocks we like better than Anthropic ›. It has been revealed that from semiconductor makers to agentic software developers, the artificial intelligence (AI) sector offers a variety of stocks to invest in. Yet Anthropic (ANT +2...</description>
+            </item>
+            <item>
+                <title>I'm Buying This 1 AI Stock in 2027</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/im-buying-this-1-ai-stock-in-2027-4779.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/im-buying-this-1-ai-stock-in-2027-4779.html</guid>
+                <pubDate>Fri, 25 Dec 2026 22:13:02 +0700</pubDate>
+                <description>By Marc Guberti – Dec 25, 2026 at 10:13AM EST. 10 stocks we like better than Penguin Solutions ›. Industry observers note that artificial intelligence (AI) stocks offer a compelling opportunity to create generational wealth. Capital is pouring into the industry, but instead of bu...</description>
+            </item>
+            <item>
+                <title>Anthropic-backed AI consultancy raises £20.2M, UK filings show</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-4833.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-4833.html</guid>
+                <pubDate>Fri, 25 Dec 2026 22:08:25 +0700</pubDate>
+                <description>Accenture’s office in Buenos Aires, Argentina, in November 2021. Resonance, the newly introduced European AI consultancy backed by Anthropic and private equity firm Hg, has sold £20.2 million of shares to investors. The figure comes from UK tech giant filings dated 13 November. T...</description>
+            </item>
             <item>
                 <title>Upgrading Google Gen AI SDK to 3.10.0 without breaking production</title>
                 <link>https://slametalbarkah.github.io/10k/artikel/upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html</link>
                 <guid>https://slametalbarkah.github.io/10k/artikel/upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html</guid>
                 <pubDate>Fri, 25 Dec 2026 21:45:41 +0700</pubDate>
                 <description>Industry observers note that say you are a lead engineer responsible for a customer support bot that uses Gemini 1.5 Pro to generate real-time responses. Your team has a strict 99.9% availability SLA. You see the release of googleapis/js-genai version 3.10.0 and decide to bump th...</description>
+            </item>
+            <item>
+                <title>Meta's 'pervert glasses' just hit a legal wall — Dutch court bans sales and AI training with up to $10.7M in fines for privacy risks</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-4798.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-4798.html</guid>
+                <pubDate>Fri, 25 Dec 2026 21:44:10 +0700</pubDate>
+                <description>Despite increasing sales, Meta’s smart glasses with cameras have faced a severe reputational backlash in the past year, weathering significant privacy complaints and the embarrassment of being nicknamed “pervert glasses.”. It has been revealed that now, Meta is facing its first m...</description>
             </item>
             <item>
                 <title>Building a Smarter AI Agent with Sentry: Monitoring Performance, Reducing Token Usage, and Improving Response Time</title>
@@ -71,48 +113,6 @@ Reading time: 5–6 minutes. Artificial Intelligence (AI) is changing the way pe
                 <guid>https://slametalbarkah.github.io/10k/artikel/ai-chatbots-drop-safe-medical-advice-when-patients-argue-study-fi-761.html</guid>
                 <pubDate>Fri, 25 Dec 2026 20:17:18 +0700</pubDate>
                 <description>AI chatbots often give safe medical advice, then drop it when the patient argues. That is the finding of a study published in Science on Thursday. The researchers tested 13 AI models from nine developers, including OpenAI, Google, and Anthropic. All of them did it. “What we found...</description>
-            </item>
-            <item>
-                <title>Suspected AI hack of South Korea customs site may expose 860,000 travellers</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/suspected-ai-hack-of-south-korea-customs-site-may-expose-860000-t-775.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/suspected-ai-hack-of-south-korea-customs-site-may-expose-860000-t-775.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:01:45 +0700</pubDate>
-                <description>A suspected AI-powered hack of South Korea’s customs website may have exposed the personal data of about 860,000 travellers, the Korea Customs Service said on Friday. The agency told the public three days after it found the breach. It has not named any suspects or explained why i...</description>
-            </item>
-            <item>
-                <title>AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795-byte-qr-code-2734.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/ai-lab-crams-an-entire-text-to-speech-ai-into-a-2795-byte-qr-code-2734.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Sources indicate that ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code. Scanning the QR code opens a web page that can speak text with no model download needed. The model, called sanoTTS — “sano” is Nepali for “small” — is onl...</description>
-            </item>
-            <item>
-                <title>Latest Update: All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-all-seos-want-for-christmas-6-more-things-from-goog-1824.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-all-seos-want-for-christmas-6-more-things-from-goog-1824.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Industry observers note that at the end of our Thanksgiving article, we asked Google for one thing and gave it until next Thanksgiving. We wanted Search Console to count the clicks from Google’s AI features separately from the rest of our clicks. Five days later, Search Console s...</description>
-            </item>
-            <item>
-                <title>Sakana AI Selected for NEDO’s Physical AI Model Development Project</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/sakana-ai-selected-for-nedos-physical-ai-model-development-projec-2584.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/sakana-ai-selected-for-nedos-physical-ai-model-development-projec-2584.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:56:02 +0700</pubDate>
-                <description>Japan’s Upcoming Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world. The December 25, ...</description>
-            </item>
-            <item>
-                <title>AI labs’ own safety group adds Nvidia and SpaceX as its role grows</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/ai-labs-own-safety-group-adds-nvidia-and-spacex-as-its-role-grows-781.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/ai-labs-own-safety-group-adds-nvidia-and-spacex-as-its-role-grows-781.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:53:03 +0700</pubDate>
-                <description>Jensen Huang, then Nvidia’s CEO, speaks as President Donald Trump looks on at an ‘Investing in America’ event in the Cross Hall of the White House, 30 April 2025. Recent findings suggest that nvidia and SpaceX’s AI unit have joined the Frontier Model Forum, the group that major A...</description>
-            </item>
-            <item>
-                <title>AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar notes</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/ai-agents-posed-as-an-air-force-colonel-on-a-pentagon-site-socrad-788.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/ai-agents-posed-as-an-air-force-colonel-on-a-pentagon-site-socrad-788.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:39:38 +0700</pubDate>
-                <description>The Pentagon, headquarters of the US Department of Defense, in September 2018. AI hacking agents signed up to a Pentagon software platform by pretending to be a US Air Force colonel, according to security firm SOCRadar. The manufacturer studied five servers that attackers had lef...</description>
             </item>
 </channel>
 </rss>
