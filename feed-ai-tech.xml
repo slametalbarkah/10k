@@ -5,114 +5,113 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:07:41 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 23:07:41 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:33:40 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 05:33:40 +0700</pubDate>
     
             <item>
-                <title>Breaking: Designing Software for Solo Lawyers: 5 Lessons in Keeping It Simple</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-designing-software-for-solo-lawyers-5-lessons-in-keeping-6248.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-designing-software-for-solo-lawyers-5-lessons-in-keeping-6248.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:46:53 +0700</pubDate>
-                <description>Ask a solo lawyer what they struggle with most and the answer is rarely "law". It is the paperwork around it: remembering which client still owes a fee, which case was adjourned, and which file needs to go to court tomorrow. While building Juris Log, we talked to many lawyers who...</description>
+                <title>Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/increase-output-resolution-for-customer-facing-ai-features-verifi-9799.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/increase-output-resolution-for-customer-facing-ai-features-verifi-9799.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:14:32 +0700</pubDate>
+                <description>In a recent development, short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented image field to POST /v1/ai/image/upscale, retry 429 responses with bounded exponential backoff and ...</description>
             </item>
             <item>
-                <title>Industry News: Claude Fable 5 vs GPT-5.5 Benchmark</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-claude-fable-5-vs-gpt-55-benchmark-6257.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-claude-fable-5-vs-gpt-55-benchmark-6257.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:46:42 +0700</pubDate>
-                <description>Originally published on the Eden AI blog. In a recent development, claude Fable 5 is Anthropic’s publicly available Mythos-class model, released on June 9, 2026. It is designed for agentic coding and complex knowledge work, with a focus on reliable outputs and reduced hallucinati...</description>
+                <title>Industry News: Prompt cache efficiency: why your AI requests must read to save</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-prompt-cache-efficiency-why-your-ai-requests-must-r-9803.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-prompt-cache-efficiency-why-your-ai-requests-must-r-9803.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:14:08 +0700</pubDate>
+                <description>Industry observers note that you are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is not a permanent storage bucket; it is a fleeting, high-speed window that only provides value when a subseq...</description>
             </item>
             <item>
-                <title>Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-104-bill-4774.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-104-bill-4774.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:22:01 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 25, 2026 at 10:22AM EST. 10 stocks we like better than Anthropic ›. It has been revealed that from semiconductor makers to agentic software developers, the artificial intelligence (AI) sector offers a variety of stocks to invest in. Yet Anthropic (ANT +2...</description>
+                <title>Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-9833.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-9833.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:11:46 +0700</pubDate>
+                <description>Every business day, Spain's official Mercantile Registry bulletin, the Boletín Oficial del Registro Mercantil (BORME), publishes the companies that were just incorporated, together with their directors, share capital, registered address and corporate purpose (objeto social). Rece...</description>
             </item>
             <item>
-                <title>I'm Buying This 1 AI Stock in 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/im-buying-this-1-ai-stock-in-2027-4779.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/im-buying-this-1-ai-stock-in-2027-4779.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:13:02 +0700</pubDate>
-                <description>By Marc Guberti – Dec 25, 2026 at 10:13AM EST. 10 stocks we like better than Penguin Solutions ›. Industry observers note that artificial intelligence (AI) stocks offer a compelling opportunity to create generational wealth. Capital is pouring into the industry, but instead of bu...</description>
+                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--8331.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--8331.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
+                <description>According to recent reports, as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming service...</description>
             </item>
             <item>
-                <title>Anthropic-backed AI consultancy raises £20.2M, UK filings show</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-4833.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-4833.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:08:25 +0700</pubDate>
-                <description>Accenture’s office in Buenos Aires, Argentina, in November 2021. Resonance, the newly introduced European AI consultancy backed by Anthropic and private equity firm Hg, has sold £20.2 million of shares to investors. The figure comes from UK tech giant filings dated 13 November. T...</description>
+                <title>Latest Update: Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-pope-leo-xiv-again-warns-of-ai-in-christmas-day-mes-8272.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-pope-leo-xiv-again-warns-of-ai-in-christmas-day-mes-8272.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:19:39 +0700</pubDate>
+                <description>Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message. The pope previously used his first encyclical, “Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence,” to examine the dangers of ...</description>
             </item>
             <item>
-                <title>Upgrading Google Gen AI SDK to 3.10.0 without breaking production</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/upgrading-google-gen-ai-sdk-to-3100-without-breaking-production-2569.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:45:41 +0700</pubDate>
-                <description>Industry observers note that say you are a lead engineer responsible for a customer support bot that uses Gemini 1.5 Pro to generate real-time responses. Your team has a strict 99.9% availability SLA. You see the release of googleapis/js-genai version 3.10.0 and decide to bump th...</description>
+                <title>"Essentially A Copy": Cryptographer Indicates Claude Passed Off Her Work As Its Own</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/essentially-a-copy-cryptographer-indicates-claude-passed-off-her--11123.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/essentially-a-copy-cryptographer-indicates-claude-passed-off-her--11123.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:45:00 +0700</pubDate>
+                <description>When Anthropic put out 222 research notes written by its Claude AI just before Christmas, cryptographer SofÃ­a Celi opened the first one and recognized her own work. She says a security design that Claude calls "Rime" is "essentially a copy" of one she helped invent. Celi is one ...</description>
             </item>
             <item>
-                <title>Meta's 'pervert glasses' just hit a legal wall — Dutch court bans sales and AI training with up to $10.7M in fines for privacy risks</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-4798.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-4798.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:44:10 +0700</pubDate>
-                <description>Despite increasing sales, Meta’s smart glasses with cameras have faced a severe reputational backlash in the past year, weathering significant privacy complaints and the embarrassment of being nicknamed “pervert glasses.”. It has been revealed that now, Meta is facing its first m...</description>
+                <title>Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-8238.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-8238.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:39:02 +0700</pubDate>
+                <description>By Keithen Drury – Dec 25, 2026 at 3:39PM EST. 10 stocks we like better than Anthropic ›. In a recent development, even though it has only been on the public market for a little over a month, Anthropic (ANT +2.71%) is already joining a major index: the Nasdaq-100. It's one of fiv...</description>
             </item>
             <item>
-                <title>Building a Smarter AI Agent with Sentry: Monitoring Performance, Reducing Token Usage, and Improving Response Time</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/building-a-smarter-ai-agent-with-sentry-monitoring-performance-re-2597.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/building-a-smarter-ai-agent-with-sentry-monitoring-performance-re-2597.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:43:53 +0700</pubDate>
-                <description>Building a Smarter AI Agent with Sentry: Monitoring Performance, Reducing Token Usage, and Improving Response Time. Category: Artificial Intelligence, AI Agents, Developer Tools
-Reading time: 5–6 minutes. Artificial Intelligence (AI) is changing the way people learn, work, and so...</description>
+                <title>Open-source AI backers plan Washington push against ID checks for models</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/open-source-ai-backers-plan-washington-push-against-id-checks-for-8280.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/open-source-ai-backers-plan-washington-push-against-id-checks-for-8280.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:19:36 +0700</pubDate>
+                <description>The US Capitol, seen from Pennsylvania Avenue in Washington, DC. Supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and several non-profit groups are i...</description>
             </item>
             <item>
-                <title>Why AI agents use so much energy, and how to make yours use less</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/why-ai-agents-use-so-much-energy-and-how-to-make-yours-use-less-2603.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/why-ai-agents-use-so-much-energy-and-how-to-make-yours-use-less-2603.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:43:51 +0700</pubDate>
-                <description>According to recent reports, we wanted to know how much energy an AI agent uses, so we read the studies. The part about smaller models surprised us. First published on the Agentivity blog. Written with AI assistance and reviewed by a person. Recent findings suggest that an AI age...</description>
+                <title>UK judge publishes AI prompts after chatbot-written claims slow tribunals</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-8299.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-8299.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:08:37 +0700</pubDate>
+                <description>The judge who leads employment tribunals in England and Wales has published ready-made AI prompts for people who have no lawyer. Judge Barry Clarke says that long, inaccurate documents written with AI are slowing cases down. His 18-page guidance took effect on Monday, and it also...</description>
             </item>
             <item>
-                <title>Breaking: NIQ Q3: Google Partnership and a Newly introduced Buyback</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-niq-q3-google-partnership-and-a-newly-introduced-buyback-659.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-niq-q3-google-partnership-and-a-newly-introduced-buyback-659.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:22:49 +0700</pubDate>
-                <description>By The Motley Fool Team – Dec 25, 2026 at 9:22AM EST. 10 stocks we like better than NIQ Global Intelligence ›. According to recent reports, on its third-quarter 2026 earnings call, held on Nov. 12, 2026, NIQ (NIQ +0.36%) declared a newly introduced agentic commerce partnership wi...</description>
+                <title>Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-8306.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-8306.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:03:11 +0700</pubDate>
+                <description>WavPub, a large Chinese podcast host, has blocked Claude from its audio files and data services. It notes that Anthropic’s crawlers requested its audio 11,857 times in a year, while people using Claude did so just 96 times. The company shared the figures in a statement dated Tues...</description>
             </item>
             <item>
-                <title>Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027-665.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027-665.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:06:01 +0700</pubDate>
-                <description>By Chris Neiger – Dec 25, 2026 at 9:06AM EST. 10 stocks we like better than Alphabet ›. Alphabet (GOOG +1.30%) (GOOGL +1.21%) and Amazon (AMZN +0.35%) are both AI giants in their own right, with their artificial intelligence cloud services, custom AI processors, and expanding AI ...</description>
+                <title>Robots are hard to teach, so researchers put AI agents in charge of the code</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-8932.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-8932.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:41:28 +0700</pubDate>
+                <description>AI agents wrote robot programs from a library of skills, tested them in simulation, and the code then ran on a real robot arm. Two common ways to teach a robot a job are to program it by hand or train it on demonstrations. The first takes a lot of skilled labor, and the second ta...</description>
             </item>
             <item>
-                <title>Tech Report: Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-using-ai-every-day-these-8-privacy-tips-can-help-keep-674.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-using-ai-every-day-these-8-privacy-tips-can-help-keep-674.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:00:28 +0700</pubDate>
-                <description>Industry observers note that most major AI chatbots, including ChatGPT and Gemini, can use your conversations to improve their models unless you turn that setting off. Those chats also lack the legal confidentiality you’d get with a doctor, lawyer or therapist, and if a company e...</description>
+                <title>Pope Leo XIV concerns a Christmas Day wake-up call on AI</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/pope-leo-xiv-concerns-a-christmas-day-wake-up-call-on-ai-7791.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/pope-leo-xiv-concerns-a-christmas-day-wake-up-call-on-ai-7791.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:39:03 +0700</pubDate>
+                <description>Even on Christmas Day, artificial intelligence is on Pope Leo XIV's mind. During Christmas Mass at St. Peter's Basilica on Friday, the pontiff warned of the increasingly urgent challenges posed by artificial intelligence, cautioning against the growing influence of economic inter...</description>
             </item>
             <item>
-                <title>SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/spacex-is-reportedly-buying-250-billion-worth-of-artificial-intel-667.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/spacex-is-reportedly-buying-250-billion-worth-of-artificial-intel-667.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:00:02 +0700</pubDate>
-                <description>By Adam Spatacco – Dec 25, 2026 at 9:00AM EST. 10 stocks we like better than Nvidia ›. Over the last month, Nvidia (NVDA +0.72%) has found itself at the center of several controversies ranging from corporate governance concerns to uncertainty surrounding its business in China. Ho...</description>
+                <title>Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-8319.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-8319.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:25:24 +0700</pubDate>
+                <description>Recent findings suggest that earth from Apollo 8, 27 December 1968. The tiny bright dot near the bottom edge is likely a Chinese nuclear test. Recent findings suggest that an Anthropic researcher says Claude has found what is likely a Chinese nuclear test in a photo that Apollo 8...</description>
             </item>
             <item>
-                <title>Tech Report: Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-streamer-clones-unreleased-indie-game-with-claude-in--2731.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-streamer-clones-unreleased-indie-game-with-claude-in--2731.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:29:07 +0700</pubDate>
-                <description>Kick streamer Félix "xQc" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo. xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to promptly recreate the basic gameplay of Basement to the Sky in ...</description>
+                <title>Industry News: METR’s AI risk warning is about Anthropic, not the industry, Sacks indicates</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-metrs-ai-risk-warning-is-about-anthropic-not-the-in-8327.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-metrs-ai-risk-warning-is-about-anthropic-not-the-in-8327.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:14:22 +0700</pubDate>
+                <description>David Sacks at a White House event on health technology, 30 July 2025. Recent findings suggest that david Sacks, who co-chairs a White House science council, says an AI risk warning from a METR researcher should name Anthropic, not the whole industry. He was answering Ajeya Cotra...</description>
             </item>
             <item>
-                <title>AI chatbots drop safe medical advice when patients argue, study finds</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/ai-chatbots-drop-safe-medical-advice-when-patients-argue-study-fi-761.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/ai-chatbots-drop-safe-medical-advice-when-patients-argue-study-fi-761.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:17:18 +0700</pubDate>
-                <description>AI chatbots often give safe medical advice, then drop it when the patient argues. That is the finding of a study published in Science on Thursday. The researchers tested 13 AI models from nine developers, including OpenAI, Google, and Anthropic. All of them did it. “What we found...</description>
+                <title>Latest Update: "Completely Unacceptable": Stanford Researcher States Claude Quietly Stripped His Team's Protein Data</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-completely-unacceptable-stanford-researcher-states--11126.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-completely-unacceptable-stanford-researcher-states--11126.html</guid>
+                <pubDate>Sat, 26 Dec 2026 01:30:00 +0700</pubDate>
+                <description>Industry observers note that A Stanford researcher says Claude Opus, Anthropic's AI model, secretly stripped protein data out of his team's project while helping to prepare it. The team found the gaps only by checking samples by hand, and says the missing data had been making its...</description>
             </item>
 </channel>
 </rss>
