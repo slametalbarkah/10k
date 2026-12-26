@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publishing Git repos with a static site generator</title>
+    <meta name="description" content="Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup. I started with private repositories, but now all of">
+    <meta name="keywords" content="publishing, repos, static, site, generator">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Publishing Git repos with a static site generator">
+    <meta property="og:description" content="Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup. I started with private repositories, but now all of">
+    <meta property="og:image" content="https://alexwlchan.net/images/cards/2026/static-git.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T04:16:06+07:00">
+    <meta name="pubdate" content="2026-12-26T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Publishing Git repos with a static site generator", "image": ["https://alexwlchan.net/images/cards/2026/static-git.jpg"], "datePublished": "2026-12-26T07:00:00+07:00", "dateModified": "2026-12-27T04:16:06+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Publishing Git repos with a static site generator", "item": "https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Publishing Git repos with a static site generator?", "acceptedAnswer": {"@type": "Answer", "text": "Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup. I started with private repositories, but now all of my code is stored in the same way, and public code is now shared at https://alexwlchan.net/projects/."}}, {"@type": "Question", "name": "What are the key details about Publishing Git repos with a static site generator?", "acceptedAnswer": {"@type": "Answer", "text": "This is a fairly basic repository browser, but it has all the features I want. Each project starts with a README, then you can browse the commit history, the file tree, or see the contents of individual files. You can clone the repo for the full history and offline access, or download a tar snapshot"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T07:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-27T04:16:06+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Publishing Git repos with a static site generator">
+    <meta name="twitter:description" content="Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup. I started with private repositories, but now all of">
+    <meta name="twitter:image" content="https://alexwlchan.net/images/cards/2026/static-git.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Publishing Git repos with a static site generator</h1>
+        <div class="meta-line">🌐 Source: <strong>Alexwlchan</strong> &bull; 📅 <time datetime="2026-12-26T07:00:00+07:00">26 Dec 2026, 07:00 (21 hours ago)</time> &bull; ⏱️ 11 min read (2226 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Publishing Git repos with a static site generator%20https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Publishing Git repos with a static site generator&url=https://slametalbarkah.github.io/10k/artikel/publishing-git-repos-with-a-static-site-generator-20975.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup.</li><li style='margin-bottom:6px;'>This is a fairly basic repository browser, but it has all the features I want.</li><li style='margin-bottom:6px;'>Like everything else on my domain, this is a static website.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-20975"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-20975"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-20975"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Publishing Git repos with a static site generator" loading="lazy" src="https://alexwlchan.net/images/cards/2026/static-git.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-20975">Earlier this year, I started moving my personal code off GitHub, and into a simpler, self-hosted setup. I started with private repositories, but now all of my code is stored in the same way, and public code is now shared at https://alexwlchan.net/projects/.</p>
+<p>This is a fairly basic repository browser, but it has all the features I want. Each project starts with a README, then you can browse the commit history, the file tree, or see the contents of individual files. You can clone the repo for the full history and offline access, or download a tar snapshot of the latest version. Everything loads rapidly with minimal load on my server, and there’s no JavaScript or third-party dependencies.</p>
+<p>Like everything else on my domain, this is a static website. I have a script that gathers all of the information from my Git repos, packages it as HTML pages and static files, and uploads those to my web server. I don’t have to run any additional software on my server, and static websites can absorb large amounts of traffic.</p>
+<p>This has been a fun project, and I wish I’d done it years ago.</p>
+<p>Recent findings suggest that I’ve thought about leaving GitHub for a while. I want to reduce my reliance on US technology companies, I don’t love Microsoft or GitHub’s politics, and GitHub’s reliability has been buckling under the weight of AI-generated code.</p>
+<p>Sources indicate that gitHub is overkill for my personal projects, and I don’t use any of its collaborative features. I contribute to other people’s repos, but I neither receive nor expect external contributions on my own projects. I’m sharing code for other people to read and learn from, not to create popular open source projects that have a large community attached.</p>
+<p>I’ve always felt strongly about publishing my words on my own domain. I don’t write on Medium or Substack or Tumblr, because I want to control how they’re presented and used – I don’t want my words to be “content” for somebody else’s editorial or business model. But my code is just as much a part of my work as my words, and in hindsight, I should have been treating it the same way.</p>
+<p>I was inspired by Stagit, a static Git page generator written by Hiltjo Posthuma. It’s a tool that converts a Git repository into a series of static HTML files, which is a much better approach. I could use my existing web server, which already hosts static files, and skip the operational burden of extra software. I wrote my own static site generator, so I could learn more about Git and design my own pages.</p>
+<p>This all led to my repos being published as static pages on alexwlchan.net.</p>
+<p>In a recent development, my projects browser uses the same templates and CSS as the rest of my site, so they look similar to everything else I publish. I’ve been refining this design for a decade, and I love how clean it is compared to most other websites.</p>
+<p>Building on my existing styles means I get a lot of good stuff “for free”, including a nice mobile layout, dark mode, theme colours, and my custom syntax highlighting palette.</p>
+<p>Here’s a list of the key pages, with screenshots from a variety of projects.</p>
+<p>All of my repos have a README.md file, which I render as the homepage of a project, plus a header with some handy links:.</p>
+<p>Immediately I much prefer this to a generic GitHub README, because it feels so much more “me”.</p>
+<p>The colour card at the top with key information and links is a component I originally designed for my book tracker. I like having clone and download links prominently visible, which feels in the spirit of Git and sharing code.</p>
+<p>Sources indicate that because this is just another HTML page that’s in my website, it gets the benefits of all my post-build validation checks. I have linters that check for broken links, malformed HTML, missing alt text on images, and more, and now all those checks run against my public READMEs.</p>
+<p>In a recent development, the list of commits is shown as a single scrolling list. There’s no pagination or lazy loading; you can skim the complete history of a project in a single page:.</p>
+<p>This shows the history of the main branch, which is fine for my personal projects. They have a pretty linear history, and I only use branches for work-in-progress that I’m not ready to publish yet.</p>
+<p>I have month-level headings, because most projects only have a handful of commits per month. It breaks up the monotony of a single list.</p>
+<p>You’ll notice these commits don’t have an author – I omit the author if it’s me, because we’re on my site, and it’s implied. If somebody else sends me a patch, their name does appear on this page.</p>
+<p>Most of my projects only have a few hundred commits, but I tested this design with a larger repo that has 10,000 commits, and the page was still small and loaded quickly. You can get a lot of information in a static HTML page if you don’t junk it up with JavaScript.</p>
+<p>Recent findings suggest that I can make this a single list because I’m only generating this page once, when I render the entire site. This would be too expensive to render for a dynamic site.</p>
+<p>Each commit has its own page, with metadata at the top, and a per-file diff:.</p>
+<p>This is the page I’m least satisfied with – the diffs could be nicer. I’m just using the default diffing output from PyGit2, which roughly corresponds to git diff output, and I’ll need to understand it properly to make any changes. I also want to improve the presentation of the metadata at the top of the page, which feels quite clunky and mechanical.</p>
+<p>My favourite page is the file tree for a repo, with folders you can expand or collapse to see their contents:.</p>
+<p>In a recent development, I’m proud of this page because I drew all the icons myself, and it works entirely without JavaScript. The list of files/folders is an HTML list, and each folder is an HTML5  element which expands to reveal more lists beneath it. If you’re looking for a specific file, the browser’s built-in ⌘+F can find it and expand that item in the page. Semantic HTML for the win!</p>
+<p>Binary files link directly to the raw file, while individual text files link to an HTML page which renders the file with syntax highlighting.</p>
+<p>Most of my repos have a CHANGELOG.md file with the release history, which gets rendered as a standalone page:.</p>
+<p id="sec-mid-20975">The headings link to the commit associated with that release, which I query from the Git tags.</p>
+<p>I want to write more detailed release notes, and I’m not sure the headings are sufficiently prominent. I might redesign this page to improve the distinction between each release, and make it easier to jump to specific releases.</p>
+<p>Recent findings suggest that the canonical storage for all my Git repos is a folder on a local hard drive. That folder is a collection of bare repositories, and each checkout pulls and pushes from the bare repo. That folder is backed up both locally and to Backblaze.</p>
+<p>When I push to the bare repo, that triggers a post-receive Git hook that runs all the repo tests, and optionally rebuilds this site (if the repo is published on this site).</p>
+<p>The hard drive is plugged into my Mac mini, which uses the file path as the Git remote URL. On my other devices, I’m accessing the Mac mini over Tailscale and SSH.</p>
+<p>I’ve copied all my existing GitHub repos to this setup, and replaced them with a small README that points readers to the latest URL.</p>
+<p>The repository for alexwlchan.net has a list of repositories I want to make public, so latest repos are private by default.</p>
+<p>When I build the site, I use the pygit2 library to read information about my Git repos. This step is relatively slow, so I cache the repo data on the latest commit ID – in most builds, I don’t need to go back to the repo. This was a significant motivator for building funkycache, a function-based caching library for Python.</p>
+<p>All this data gets rendered as a series of HTML pages, binary files, and a tar.gz snapshot of the latest files. Because this step happens offline, I’m not fussed about performance. I can do analysis or processing that’s relatively slow, but I’m fine as long as the rendered HTML loads quickly.</p>
+<p>The HTML pages get served by Caddy. This includes the .git directory, and Git’s “dumb protocol” means I can serve it without any Git-specific code in my server.</p>
+<p>I’ve replaced GitHub Actions with two pieces:.</p>
+<p>In a recent development, each project has a file scripts/run_{name}_tests.sh, which runs the complete set of automated checks for that project (including linting, formatting, and tests). This is like Actions YAML config, but a shell script I can run directly.</p>
+<p>I have a shell alias ts that looks for a script with this name, so when I’m in my terminal, I can switch to any project and type ts to run all the tests by hand.</p>
+<p>Each bare repo has a post-receive hook that runs that script after every push. If a push fails, I get a warning in my terminal and the failed test output to a file on my Desktop. It’s a low-fi notification system that’s working well for me.</p>
+<p>In a recent development, the post-receive hook runs on my primary Mac, which has all the bare repos. This would be dangerous if I had lots of external contributions, but I author all of this code (and I still write my personal projects by hand, not with an LLM), so I consider this to be relatively safe.</p>
+<p>According to recent reports, if somebody has a burning desire to send me a patch, they can’t send a pull request, but they can do it the old-fashioned way – generating a patch file and sending me an email. I don’t expect this will happen very often (if ever), but that escape hatch exists.</p>
+<p>Many GitHub projects are now being overwhelmed by AI slop PRs, and I’m not disappointed to be out before that got to me.</p>
+<p>I’m very happy with my static site generator, but I considered several alternatives before moving everything off GitHub:.</p>
+<p>Industry observers note that moving to another hosted code forge, like GitLab or Codeberg. That would get me off GitHub, but it’s replacing one dependency with another. I don’t need most of the features of these larger coding platforms, and I wanted something that would run on this site.</p>
+<p>In a recent development, self-hosting a Git forge or Git browser. I’ve tried running services like Gitea and GitWeb to share my repos, but like GitHub they have a lot of features I don’t use or need. As I was drafting this post, I came across Gani Georgiev’s project BugStage, which is designed for single maintainers, and has a feature set closer to my needs. Even so, the sharp rise in security vulnerabilities means I want to be running fewer public-facing services, not more.</p>
+<p>It has been revealed that writing my own read-only Git browser. I wrote a basic Python app to be a Git browser, and a read-only app would reduce the vulnerability surface, but I still wasn’t keen on running another public-facing service. This code got recycled into my static site generator.</p>
+<p>I have some ideas for how to improve this further:.</p>
+<p>Sources indicate that improving the diff view on commit pages. Right now I only have line-level diffing, but I’d love to get word-level diffing. I also want to tidy up the header information on diffs, so it looks less like the raw output from git diff.</p>
+<p>According to recent reports, allow browsing older versions of a file. Right now you can only see and download the latest version of a file, which is fine in many contexts, but I want permalinks to specific versions when I’m linking to code in an article.</p>
+<p>This increases the number of pages I have to export and render, but I have some ideas that might make it tractable.</p>
+<p>Open source the code. There’s an irony in describing a system for sharing code, but keeping it closed source. I used to share the source code for alexwlchan.net, and I’d like to again, but the size of the repo is an issue for my current setup. Rendering the pages is fine; uploading the multi-gigabyte tarball and .git directory to my web server is not.</p>
+<p>I’m incredibly happy with this setup. I had fun bending Git to my will, I’ve removed another hosted dependency, and my projects feel like a natural part of this website.</p>
+<p>It has been revealed that this also came with an unexpected security benefit. I still use my GitHub account for work, and removing GitHub from my personal devices creates a stronger boundary – it removes a potential stepping stone into my work’s organisation.</p>
+<p id="sec-end-20975">In the last year, I’ve combined all my online output into a single domain: my writing, my notes, my book reviews, and now my code. I’m publishing more than ever, and excited to keep going in 2027.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="static-site-hosting-only-slightly-overengineered-21098.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Static site hosting, only slightly overengineered</a></li><li><a href="how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How to Compare Two AI Code Fixes with Git Worktrees</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://alexwlchan.net/2026/static-git/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="methane-analyzers-market-size-to-reach-112019-million-by-2033-gro-21980.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #21980. Methane Analyzers Market Size to Reach $1,120.19 Millio</a></div>
+        <div><a href="nuscale-power-corporation-smr-securities-fraud-class-action-lawsu-19794.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #19794. NuScale Power Corporation (SMR) Securities Fraud Class  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="static-site-hosting-only-slightly-overengineered-21098.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #21098. Static site hosting, only slightly overengineered
+        </a>
+        
+        <a href="how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #21016. How to Compare Two AI Code Fixes with Git Worktrees
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="why-two-posts-an-hour-apart-share-one-python-dict-key-20922.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20922. Why Two Posts an Hour Apart Share One Python Dict Key</a></li><li style="margin-bottom:5px;"><a href="breaking-weekly-reminders-in-flutter-why-adddurationdays-1-rings--20926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20926. Breaking: Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year</a></li><li style="margin-bottom:5px;"><a href="breaking-a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-ac-20933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20933. Breaking: A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make</a></li><li style="margin-bottom:5px;"><a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20935. Your GPU container is Up but nvidia-smi states &#x27;Failed to initialize NVML: Unknown Error&#x27; — cause and fix</a></li><li style="margin-bottom:5px;"><a href="talk-to-your-windows-pc-20954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20954. Talk To Your Windows PC</a></li><li style="margin-bottom:5px;"><a href="tech-report-dated-log-of-saas-free-intends-that-ended-or-shrank-2-20959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20959. Tech Report: Dated Log of SaaS Free Intends That Ended or Shrank (2025–2027 Shutdowns &amp; Export Deadlines)</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-http-200-is-not-enough-detecting-silent-webhook-f-20964.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20964. Tech Report: Why HTTP 200 Is Not Enough: Detecting Silent Webhook Failures in Production</a></li><li style="margin-bottom:5px;"><a href="industry-news-infinity-comes-in-different-sizes-and-mathematician-20018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20018. Industry News: Infinity comes in different sizes, and mathematicians just found a surprisingly simple way to sort them</a></li><li style="margin-bottom:5px;"><a href="we-officially-ranked-the-10-best-sci-fi-horror-movies-of-all-time-19301.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19301. We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time</a></li><li style="margin-bottom:5px;"><a href="putting-the-muscle-car-era-in-perspective-net-horsepower-ratings--19833.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19833. Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s</a></li><li style="margin-bottom:5px;"><a href="dean-holden-on-ill-sergej-jakirovics-crucial-role-in-liverpool-dr-18993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18993. Dean Holden on ill Sergej Jakirovic&#x27;s crucial role in Liverpool draw</a></li><li style="margin-bottom:5px;"><a href="david-gray-sounds-kilmarnock-january-transfer-sos-as-rangers-expo-18991.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18991. David Gray sounds Kilmarnock January transfer SOS as Rangers expose defensive soft centre</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

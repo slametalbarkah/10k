@@ -5,107 +5,113 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:19:21 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 19:19:21 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:25:32 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 04:25:32 +0700</pubDate>
     
             <item>
-                <title>SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-i-15469.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-i-15469.html</guid>
-                <pubDate>Sat, 26 Dec 2026 18:45:01 +0700</pubDate>
-                <description>By Adam Levy – Dec 26, 2026 at 6:45AM EST. 10 stocks we like better than Nvidia ›. In a recent development, elon Musk has significant intends for Space Exploration Technologies (SPCX +0.15%) in 2027, and a lot of them rely on its relationship with Nvidia (NVDA +0.72%). Musk told ...</description>
+                <title>Your GPU container is Up but nvidia-smi states 'Failed to initialize NVML: Unknown Error' — cause and fix</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html</guid>
+                <pubDate>Sun, 27 Dec 2026 04:13:48 +0700</pubDate>
+                <description>It has been revealed that when a GPU container that used to work starts answering Failed to initialize NVML: Unknown Error to nvidia-smi — while nvidia-smi on the host is fine — the first suspect is a cgroup refresh on the host: a systemctl daemon-reload, a package patch or a uni...</description>
             </item>
             <item>
-                <title>3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenc-17184.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenc-17184.html</guid>
-                <pubDate>Sat, 26 Dec 2026 18:00:00 +0700</pubDate>
-                <description>Sources indicate that 3D printer users often benchmark their machines using 3DBenchy to check how fast and accurately they can output a cute little tugboat using a set of standard parameters. However, developers Damian Borkowski and Paweł Jarczak have enabled a whole new level of...</description>
+                <title>Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-br-19237.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-br-19237.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:15:02 +0700</pubDate>
+                <description>By Dave Kovaleski – Dec 26, 2026 at 3:15PM EST. 10 stocks we like better than Taiwan Semiconductor Manufacturing ›. Industry observers note that chip stocks fall under a large umbrella that includes a wide variety of semiconductors. There are chips for graphics processing units (...</description>
             </item>
             <item>
-                <title>Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/nvidia-stock-wall-street-analysts-are-cutting-price-targets-time--15485.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/nvidia-stock-wall-street-analysts-are-cutting-price-targets-time--15485.html</guid>
-                <pubDate>Sat, 26 Dec 2026 17:12:01 +0700</pubDate>
-                <description>By Trevor Jennewine – Dec 26, 2026 at 5:12AM EST. 10 stocks we like better than Nvidia ›. In a recent development, nvidia (NVDA +0.72%) is instrumental to the artificial intelligence economy, supplying the chips and systems that power the most advanced AI applications. Neverthele...</description>
+                <title>Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liqui-21039.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liqui-21039.html</guid>
+                <pubDate>Sun, 27 Dec 2026 03:00:00 +0700</pubDate>
+                <description>Looking for a newly introduced PC before the end of the year? Newegg has you covered with the ABS Kaze II Mini Aqua prebuilt gaming PC. With a solid $400 (17%) discount, you get this all-black Micro-ATX gaming PC with a powerful Nvidia RTX 5060 Ti 16GB video card and an exclusive...</description>
             </item>
             <item>
-                <title>Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/cloudflare-infire-is-a-rust-inference-engine-designed-for-more-ef-17062.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/cloudflare-infire-is-a-rust-inference-engine-designed-for-more-ef-17062.html</guid>
-                <pubDate>Sat, 26 Dec 2026 17:00:00 +0700</pubDate>
-                <description>InfoQ Homepage
-News
-Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Dec 26, 2026
-								
-								
-								
-									
-									2
-									min read. It has been revealed that cloudflare open-sourced Infire, a Rust-based LLM inference engin...</description>
+                <title>Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-accordi-19265.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-accordi-19265.html</guid>
+                <pubDate>Sun, 27 Dec 2026 02:18:02 +0700</pubDate>
+                <description>By Adam Levy – Dec 26, 2026 at 2:18PM EST. 10 stocks we like better than Nvidia ›. Recent findings suggest that the last couple of months have created a wave of uncertainty about Nvidia (NVDA +0.72%), the stock market's artificial intelligence bellwether. As the stock faced press...</description>
             </item>
             <item>
-                <title>Industry News: 3 reasons why Nvidia stock could rise 63.7% and beat the S&amp;P 500 in 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-3-reasons-why-nvidia-stock-could-rise-637-and-beat--18038.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-3-reasons-why-nvidia-stock-could-rise-637-and-beat--18038.html</guid>
-                <pubDate>Sat, 26 Dec 2026 16:45:00 +0700</pubDate>
-                <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
+                <title>Trump's intel chief backs feds' blueprint to ensure Fresh York City subway safety</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/trumps-intel-chief-backs-feds-blueprint-to-ensure-fresh-york-city-19882.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/trumps-intel-chief-backs-feds-blueprint-to-ensure-fresh-york-city-19882.html</guid>
+                <pubDate>Sun, 27 Dec 2026 00:44:10 +0700</pubDate>
+                <description>New York City Councilwoman Vickie Paladino joins 'Fox News Live' to react to a new FBI task force targeting violent subway crime after the fatal beating of Jacky Liang. She calls for changes to New York's youth offender laws and accuses Mayor Zohran Mamdani and Gov. Kathy Hochul ...</description>
             </item>
             <item>
-                <title>PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-11895.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-11895.html</guid>
-                <pubDate>Sat, 26 Dec 2026 10:09:33 +0700</pubDate>
-                <description>Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking n...</description>
+                <title>Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory indicates system stats and GIFs while propping up your graphics card</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/thermalrights-new-gpu-support-bracket-packs-a-458-inch-lcd-60-ant-21042.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/thermalrights-new-gpu-support-bracket-packs-a-458-inch-lcd-60-ant-21042.html</guid>
+                <pubDate>Sun, 27 Dec 2026 00:30:00 +0700</pubDate>
+                <description>Recent findings suggest that slapping an LCD onto just about every PC component seems to be a trend that isn't going away anytime soon. We've seen LCD screens on CPU coolers, case fans, and even memory modules, and Thermalright has now found another place to put one. The organiza...</description>
             </item>
             <item>
-                <title>Latest Update: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Organization by the End of 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-if-wall-streets-most-bullish-analyst-is-right-nvidi-11823.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-if-wall-streets-most-bullish-analyst-is-right-nvidi-11823.html</guid>
-                <pubDate>Sat, 26 Dec 2026 08:00:02 +0700</pubDate>
-                <description>By Ryan Vanzo – Dec 25, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA +0.72%) had the kind of autumn that would end most CEOs' careers -- and, briefly, it did. Recent findings suggest that jensen Huang resigned on Nov. 12 after revelations of extramarit...</description>
+                <title>Latest Update: Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-start-your-amd-gaming-build-off-right-by-saving-184-21054.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-start-your-amd-gaming-build-off-right-by-saving-184-21054.html</guid>
+                <pubDate>Sat, 26 Dec 2026 23:30:00 +0700</pubDate>
+                <description>If you’re in the market for a new PC and missed the Black Friday/Cyber Monday deals, Newegg’s combo deals can help ease the sting of buying a new gaming PC in these trying times. Right now, you can save $184 and get a 3-item combo for only $1,004, including one of the fastest gam...</description>
             </item>
             <item>
-                <title>Prediction: This Will Be the Top-Performing "Magnificent Seven" Stock in 2027 (Hint: It's Not Nvidia)</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-8206.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-8206.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:05:01 +0700</pubDate>
-                <description>By Patrick Sanders – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Alphabet ›. It has been revealed that if Wall Street's projections are correct, Nvidia (NVDA +0.72%) will have a monster year in 2027. The consensus price target for the semiconductor stock suggests up...</description>
+                <title>Tech Report: I've searched hours to find 11 of the best end-of-year laptop deals</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-ive-searched-hours-to-find-11-of-the-best-end-of-year-19281.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-ive-searched-hours-to-find-11-of-the-best-end-of-year-19281.html</guid>
+                <pubDate>Sat, 26 Dec 2026 23:09:57 +0700</pubDate>
+                <description>Whether you're searching for a new laptop because it's time to upgrade your own or you want to spoil someone special in your life, the holiday season is an ideal time to shop to find the best deals and get your money's worth. You can find discounted laptops across multiple retail...</description>
             </item>
             <item>
-                <title>Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/prediction-nvidia-stock-will-make-this-move-after-its-next-earnin-8244.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/prediction-nvidia-stock-will-make-this-move-after-its-next-earnin-8244.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:08:02 +0700</pubDate>
-                <description>By Jennifer Saibil – Dec 25, 2026 at 3:08PM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA +0.72%) remains 40% off its high this year, as the market evaluates the changing artificial intelligence (AI) landscape. The parameters are always moving as fresh developments em...</description>
+                <title>Industry News: Stardew Valley is still king of cozy gaming and that's healthy, actually</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-stardew-valley-is-still-king-of-cozy-gaming-and-tha-19428.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-stardew-valley-is-still-king-of-cozy-gaming-and-tha-19428.html</guid>
+                <pubDate>Sat, 26 Dec 2026 23:00:00 +0700</pubDate>
+                <description>If being raised on '90s-era fantasy novels taught me anything, it's that a bit of monarchy never hurt anyone so long as you have a Good King instead of an Evil King. Lucky for us cozy gaming peasantry that we have such a king, the kind who says "Please, you know how I hate the bo...</description>
             </item>
             <item>
-                <title>Breaking: Boxing Day PC gaming deals 2026</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-boxing-day-pc-gaming-deals-2026-8365.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-boxing-day-pc-gaming-deals-2026-8365.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:00:00 +0700</pubDate>
-                <description>Sources indicate that it's Boxing Day, and that can only mean one thing: substantial discounts on PC gaming hardware! Yes, the Boxing Day sales are here, and I'm busy finding the best deals on all sorts of PC gaming goodies. From gaming PCs, to gaming laptops, to mice, keebs, and...</description>
+                <title>Industry News: Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-21063.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-21063.html</guid>
+                <pubDate>Sat, 26 Dec 2026 22:30:00 +0700</pubDate>
+                <description>Industry observers note that if you’re looking to upgrade to a premium 4K monitor, Samsung’s 32-inch Odyssey OLED G8 G80SH 4K gaming monitor is on sale at W00t! at an all-time low price of $679.99. A whopping $420 (38%) off the reference price and at an all-time low on Woot.com (...</description>
             </item>
             <item>
-                <title>I'm Staying Long Through The Chip Ban</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/im-staying-long-through-the-chip-ban-5973.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/im-staying-long-through-the-chip-ban-5973.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:15:15 +0700</pubDate>
-                <description>Sviatlana Barchan/iStock via Getty Images. Sviatlana Barchan/iStock via Getty Images. Recent findings suggest that congress just passed the Export Controls Modernization Act of 2026, more colloquially known as the âchips export ban,â effectively unanimously (with none voting ...</description>
+                <title>Breaking: Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-asus-proart-px13-gopro-edition-review-you-dont-need-a-go-20767.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-asus-proart-px13-gopro-edition-review-you-dont-need-a-go-20767.html</guid>
+                <pubDate>Sat, 26 Dec 2026 22:00:30 +0700</pubDate>
+                <description>Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. Owning a GoPro isn’t a reason to buy this laptop, nor vice versa. As a brand, GoPro is beleaguered. Throughout the months the Asus ProArt PX13 GoPr...</description>
             </item>
             <item>
-                <title>The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-4904.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-4904.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:00:00 +0700</pubDate>
-                <description>Welcome to Disk Cleanup, our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a fresh interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?". Sources indicate...</description>
+                <title>PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-19453.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-19453.html</guid>
+                <pubDate>Sat, 26 Dec 2026 21:00:00 +0700</pubDate>
+                <description>Industry observers note that intel Core Ultra 7 270K PlusIn a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see newly introduced Intel chips actually shaking things up. The Core Ultra 7 270K Plus has killed its Arrow L...</description>
             </item>
             <item>
-                <title>China warns of global economic chaos over US chip law</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/china-warns-of-global-economic-chaos-over-us-chip-law-19.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/china-warns-of-global-economic-chaos-over-us-chip-law-19.html</guid>
-                <pubDate>Fri, 25 Dec 2026 19:50:42 +0700</pubDate>
-                <description>Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December. China has warned that fresh US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law. Late on Thursday, President Trump noted "I'll sign it" a...</description>
+                <title>China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-21075.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-21075.html</guid>
+                <pubDate>Sat, 26 Dec 2026 20:30:00 +0700</pubDate>
+                <description>It has been revealed that china's Ministry of Industry and Information Technology (MIIT) has introduced nationwide standards for penalties against companies that violate the country's rare earth production quotas and supply chain traceability requirements. The new rules give Beij...</description>
+            </item>
+            <item>
+                <title>Best deals on gaming laptops</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/best-deals-on-gaming-laptops-19471.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/best-deals-on-gaming-laptops-19471.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:15:06 +0700</pubDate>
+                <description>In a recent development, as we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be f...</description>
+            </item>
+            <item>
+                <title>Latest Update: PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-pc-gamer-hardware-awards-the-best-gaming-handheld-o-19479.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-pc-gamer-hardware-awards-the-best-gaming-handheld-o-19479.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
+                <description>Acer Predator Atlas 8Okay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top performance, undercutting MSI's similarly specced handheld by hundreds ...</description>
             </item>
 </channel>
 </rss>

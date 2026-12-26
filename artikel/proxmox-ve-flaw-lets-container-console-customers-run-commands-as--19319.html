@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proxmox VE flaw lets container console customers run commands as root on the host</title>
+    <meta name="description" content="Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE">
+    <meta name="keywords" content="proxmox, flaw, lets, container, console, customers">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Proxmox VE flaw lets container console customers run commands as root on the host">
+    <meta property="og:description" content="Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE">
+    <meta property="og:image" content="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T04:11:20+07:00">
+    <meta name="pubdate" content="2026-12-27T00:35:31+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Proxmox VE flaw lets container console customers run commands as root on the host", "image": ["https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png"], "datePublished": "2026-12-27T00:35:31+07:00", "dateModified": "2026-12-27T04:11:20+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Proxmox VE flaw lets container console customers run commands as root on the host", "item": "https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Proxmox VE flaw lets container console customers run commands as root on the hos?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312, an integer overflow in spiceterm, the terminal emulator that the host starts"}}, {"@type": "Question", "name": "What are the key details about Proxmox VE flaw lets container console customers run commands as root on the hos?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that john Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spi"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-27T00:35:31+07:00">
+    <meta property="article:modified_time" content="2026-12-27T04:11:20+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Proxmox VE flaw lets container console customers run commands as root on the host">
+    <meta name="twitter:description" content="Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE">
+    <meta name="twitter:image" content="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Proxmox VE flaw lets container console customers run commands as root on the host</h1>
+        <div class="meta-line">🌐 Source: <strong>Stepsecurity</strong> &bull; 📅 <time datetime="2026-12-27T00:35:31+07:00">27 Dec 2026, 00:35 (3 hours ago)</time> &bull; ⏱️ 9 min read (1779 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Proxmox VE flaw lets container console customers run commands as root on the host%20https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Proxmox VE flaw lets container console customers run commands as root on the host&url=https://slametalbarkah.github.io/10k/artikel/proxmox-ve-flaw-lets-container-console-customers-run-commands-as--19319.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE.</li><li style='margin-bottom:6px;'>Sources indicate that john Jean of Wargan found the flaw and reported it to Proxmox on December 17.</li><li style='margin-bottom:6px;'>According to recent reports, containers and the node shell have no graphical screen.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-19319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-19319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-19319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Proxmox VE flaw lets container console customers run commands as root on the host" loading="lazy" src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-19319">Sources indicate that on December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312, an integer overflow in spiceterm, the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host.</p>
+<p>Sources indicate that john Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution.</p>
+<p>According to recent reports, containers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console.</p>
+<p>A SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places:.</p>
+<p>In a recent development, the screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm(), does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it:.</p>
+<p>vt-&gt;width and vt-&gt;total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels:.</p>
+<p>According to recent reports, every later bounds check compares against those huge dimensions, so it passes. Text printed to the console is then written past the end of the buffer. The attacker controls that text, because it comes from a shell in their own container.</p>
+<p>According to recent reports, client-driven resizing was added to spiceterm in September 2013. At first, an assertion stopped the process if the requested size was above the maximum, then 2048 by 2048 pixels. On October 8, 2013, a commit titled "remove unneeded assertion" replaced that check with a limit inside the screen code only:.</p>
+<p>In a recent development, the terminal kept receiving the original values. That change came before the first spiceterm package, released later the same month.</p>
+<p>The fix is a single commit (1a4035c) that limits the size before anything uses it:.</p>
+<p>Sources indicate that the fix does not change who can open a console. A user with VM.Console can still request one over SPICE.</p>
+<p>It has been revealed that we compiled the unmodified spiceterm.c from five revisions of Proxmox's repository and called spiceterm_resize() directly with the sizes below, then printed the letter A repeatedly. We ran every size in a build with AddressSanitizer and UndefinedBehaviorSanitizer, which report memory errors. We also ran the advisory's size in a build with the -O2 flags that Proxmox's Makefile uses. Everything ran in Debian 13 containers, on aarch64 and on emulated x86-64, with the same results on both.</p>
+<p>This tests the flawed code, not a full attack. We did not run a Proxmox VE host, a SPICE server, or a SPICE client. That a client can deliver these sizes comes from the advisory and from Proxmox's commit message.</p>
+<p>Recent findings suggest that on the last commit before the fix, the advisory's size produced the numbers it describes. This is the sanitizer build's output, shortened. Lines starting with [lab] come from our test program:.</p>
+<p>Recent findings suggest that the first bad access is a read just past the 2,304-cell buffer. When we let the program continue in a separate run, the next character was written outside the buffer.</p>
+<p>Proxmox's commit message gives a second example, 524288 by 52432 pixels. It should need more than 4 billion cells but allocates 262,144. In our run, the first bad access was a 4-byte write past the end of the buffer.</p>
+<p>Recent findings suggest that the -O2 build printed no warning. It accepted more than 12,000 characters after the resize, most of them past the end of the buffer, before it crashed with a segmentation fault. The exact crash point depends on memory layout, so it will differ on a real host.</p>
+<p>We ran the same inputs against the fixed commit:.</p>
+<p>It has been revealed that we also ran the advisory's size against the 2013 revisions on either side of the "remove unneeded assertion" commit. The revision before it stopped at the assertion, width &lt;= MAX_WIDTH, and never reached the overflow. The commit itself overflowed the buffer the same way the 2026 code does, and so did the first packaged version. The two early revisions needed small stand-ins for definitions that current headers no longer include. The stand-in keyboard code never ran in our tests.</p>
+<p>The version alone does not decide exposure. A host is at risk when someone you would not trust with root on that host can open a console on it. Two cases stand out:.</p>
+<p>According to recent reports, the same two updates fix four more flaws. CVE-2026-157866 also gives root on the host and is easier to reach: according to the advisory, it needs only port 8006 and no login inside the container. It also works on virtual machines whose display is a serial terminal. A user with the PVEVMAdmin role on a single virtual machine can switch its display to one.</p>
+<p>It has been revealed that we checked the pve-no-subscription package indexes on December 24, 2026. The pve-enterprise repository needs a subscription, so we could not check it.</p>
+<p id="sec-mid-19319">You need spiceterm 3.4.3 and vncterm 1.9.3, or later.</p>
+<p>If anyone outside your admin team holds PVESDNAdmin, or another role with SDN.Allocate, also check /etc/pve/sdn/subnets.cfg. Each entry should start with subnet: zone-address-prefix, such as subnet: zone1-10.0.0.0-24. If an entry has shell characters such as ; or $ in that name, treat every node in the cluster as compromised.</p>
+<p>On Proxmox VE 8, we found no fixed package to install. Apply steps 4 and 5, and move to Proxmox VE 9, because Proxmox VE 8 is no longer supported.</p>
+<p>According to recent reports, A console that was open during the upgrade keeps running the old code until it is closed. List the running console processes:.</p>
+<p>Close any session that started before the upgrade, then run dpkg-query again to confirm the versions.</p>
+<p>Industry observers note that the first command demonstrates which roles include VM.Console or Sys.Console, as PVEVMUser does. The other two show who holds those roles. Until a host is patched, keep those privileges with people you would trust with root on it.</p>
+<p>Recent findings suggest that block port 3128 from untrusted networks and users. This cuts off the SPICE path used by CVE-2026-157312 and CVE-2026-157313. It also blocks SPICE access to virtual machines. It does not stop the other three flaws. CVE-2026-157866 and CVE-2026-157310 are reached through port 8006, and the advisory crashed spiceterm through its escape-sequence flaw, CVE-2026-157311, with no SPICE client connected. Restrict access to port 8006 and to console privileges too.</p>
+<p>We found no published list of indicators of compromise for this flaw. The signs below come from the advisory, Proxmox's changelog, and our tests. We have not seen them on a compromised host.</p>
+<p>Sources indicate that very large resize requests. spiceterm logs each resize to the console's task log. This command lists only requests above one billion pixels, far beyond any real window. Run it on each node:.</p>
+<p>The advisory's successful run left this line:.</p>
+<p>It has been revealed that A size slightly above 2560 by 1440 is not proof of an attack. Proxmox's changelog notes that ordinary large client windows also went past that limit before the fix. A 4K window is about 8.3 million pixels. By our calculation, width times height has to exceed about 27.5 billion for the buffer to come out too small. From about 13.7 billion, the size goes negative and the allocation fails, which crashes the console instead. After the upgrade, the log reveals the size after it has been limited, so it no longer reveals what the client asked for.</p>
+<p>Crashed console processes. On the researcher's test bench, about one exploit run in eight crashed the console. Check the system log:.</p>
+<p>Do not rely on the task status. The successful run in the advisory ended with TASK OK. The advisory also notes that a spiceterm crash can leave the task marked as OK, with the crash visible only in the system log.</p>
+<p>It has been revealed that do not rely on package verification. The attack works in memory. On the researcher's hosts, dpkg -V spiceterm reported no changes afterwards.</p>
+<p>Industry observers note that A clean log does not rule out an attack. Someone who gained root on the host could have edited or deleted these logs.</p>
+<p>It has been revealed that if you find signs of code execution, treat the node and every guest on it as compromised. Isolate the node, preserve its logs, and rotate credentials for the cluster, its backups, and the systems it hosts.</p>
+<p>Start with the Proxmox updates above. StepSecurity does not patch Proxmox VE, and we have not tested our products against this attack. Dev Machine Guard helps with a related risk: vulnerable copies of LibVNCServer on developer machines.</p>
+<p>Recent findings suggest that CVE-2026-157866 is a flaw in LibVNCServer itself, and Proxmox's patch fixes only the copy inside vncterm. Developers can have the same library installed through Homebrew or a Linux package manager. On December 24, Homebrew's current version was 0.9.15, and Debian listed its bookworm, trixie, and sid packages as vulnerable.</p>
+<p>StepSecurity Dev Machine Guard inventories the OS packages on each developer machine it runs on:.</p>
+<p>Recent findings suggest that having the library installed does not expose a machine by itself. It is at risk when a program that uses LibVNCServer is running a VNC server that an attacker can connect to. Linux distributions often backport fixes, so compare the full package version with your distribution's advisory. Copies built into another program, as in vncterm, do not appear as a separate package.</p>
+<p>Recent findings suggest that when fixed packages arrive, open the same page to confirm that they reached every machine. Dev Machine Guard scans every 4 hours by default, and a temporary boost in Settings scans more often during a rollout.</p>
+<p>Start Free with StepSecurity to see what your developer machines are running.</p>
+<p id="sec-end-19319">All testing ran in containers on a machine we own.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="the-rise-of-the-tradwife-fantasy-makes-it-hard-for-me-to-root-for-20127.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Rise of the Tradwife Fantasy Makes It Hard for Me to Root for the Romance at the Center of &#x27;Avengers: Doomsday&#x27;</a></li><li><a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Your GPU container is Up but nvidia-smi states &#x27;Failed to initialize NVML: Unknown Error&#x27; — cause and fix</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="managerless-ipswich-grind-out-point-against-high-flying-brentford-18874.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #18874. Managerless Ipswich grind out point against high-flying</a></div>
+        <div><a href="xrp-burn-proposal-cant-stop-ripples-next-1-billion-xrp-unlock-19642.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #19642. XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XR &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20935. Your GPU container is Up but nvidia-smi states 'Failed to initialize NVML: Unknown Error' — cause and fix
+        </a>
+        
+        <a href="breaking-should-your-easy-run-pace-get-faster-as-your-race-times--20641.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20641. Breaking: Should Your Easy Run Pace Get Faster as Your Race Times Improve? Here’s What Experts Say
+        </a>
+        
+        <a href="the-rise-of-the-tradwife-fantasy-makes-it-hard-for-me-to-root-for-20127.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20127. The Rise of the Tradwife Fantasy Makes It Hard for Me to Root for the Romance at the Center of 'Avengers: Doomsday'
+        </a>
+        
+        <a href="a-long-time-coming-daniel-stendel-celebrates-end-to-dire-barnsley-19024.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19024. ‘A long time coming’ - Daniel Stendel celebrates end to dire Barnsley FC run after win over Mansfield Town
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="why-two-posts-an-hour-apart-share-one-python-dict-key-20922.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20922. Why Two Posts an Hour Apart Share One Python Dict Key</a></li><li style="margin-bottom:5px;"><a href="breaking-weekly-reminders-in-flutter-why-adddurationdays-1-rings--20926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20926. Breaking: Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year</a></li><li style="margin-bottom:5px;"><a href="breaking-a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-ac-20933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20933. Breaking: A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make</a></li><li style="margin-bottom:5px;"><a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20935. Your GPU container is Up but nvidia-smi states &#x27;Failed to initialize NVML: Unknown Error&#x27; — cause and fix</a></li><li style="margin-bottom:5px;"><a href="talk-to-your-windows-pc-20954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20954. Talk To Your Windows PC</a></li><li style="margin-bottom:5px;"><a href="tech-report-dated-log-of-saas-free-intends-that-ended-or-shrank-2-20959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20959. Tech Report: Dated Log of SaaS Free Intends That Ended or Shrank (2025–2027 Shutdowns &amp; Export Deadlines)</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-http-200-is-not-enough-detecting-silent-webhook-f-20964.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20964. Tech Report: Why HTTP 200 Is Not Enough: Detecting Silent Webhook Failures in Production</a></li><li style="margin-bottom:5px;"><a href="industry-news-infinity-comes-in-different-sizes-and-mathematician-20018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20018. Industry News: Infinity comes in different sizes, and mathematicians just found a surprisingly simple way to sort them</a></li><li style="margin-bottom:5px;"><a href="we-officially-ranked-the-10-best-sci-fi-horror-movies-of-all-time-19301.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19301. We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time</a></li><li style="margin-bottom:5px;"><a href="putting-the-muscle-car-era-in-perspective-net-horsepower-ratings--19833.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19833. Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s</a></li><li style="margin-bottom:5px;"><a href="dean-holden-on-ill-sergej-jakirovics-crucial-role-in-liverpool-dr-18993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18993. Dean Holden on ill Sergej Jakirovic&#x27;s crucial role in Liverpool draw</a></li><li style="margin-bottom:5px;"><a href="david-gray-sounds-kilmarnock-january-transfer-sos-as-rangers-expo-18991.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18991. David Gray sounds Kilmarnock January transfer SOS as Rangers expose defensive soft centre</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

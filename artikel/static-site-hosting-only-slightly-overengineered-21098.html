@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static site hosting, only slightly overengineered</title>
+    <meta name="description" content="2026-12-26 opensource, overengineering, software, static-web. Itâs me again, with yet another project! However, I promise that this will be a different o">
+    <meta name="keywords" content="static, site, hosting, only, slightly, overengineered">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Static site hosting, only slightly overengineered">
+    <meta property="og:description" content="2026-12-26 opensource, overengineering, software, static-web. Itâs me again, with yet another project! However, I promise that this will be a different o">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T04:16:19+07:00">
+    <meta name="pubdate" content="2026-12-26T17:22:50+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Static site hosting, only slightly overengineered", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-26T17:22:50+07:00", "dateModified": "2026-12-27T04:16:19+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Static site hosting, only slightly overengineered", "item": "https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Static site hosting, only slightly overengineered?", "acceptedAnswer": {"@type": "Answer", "text": "2026-12-26        opensource, overengineering, software, static-web."}}, {"@type": "Question", "name": "What are the key details about Static site hosting, only slightly overengineered?", "acceptedAnswer": {"@type": "Answer", "text": "Itâs me again, with yet another project! However, I promise that this will be a different one: for once, I donât think I overengineered too badly, I actually think I did a fairly appropriate amount of engineering this time! I know, if you know about my other projects, thatâs hard to believe, b"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T17:22:50+07:00">
+    <meta property="article:modified_time" content="2026-12-27T04:16:19+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Static site hosting, only slightly overengineered">
+    <meta name="twitter:description" content="2026-12-26 opensource, overengineering, software, static-web. Itâs me again, with yet another project! However, I promise that this will be a different o">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Static site hosting, only slightly overengineered</h1>
+        <div class="meta-line">🌐 Source: <strong>Overengineer</strong> &bull; 📅 <time datetime="2026-12-26T17:22:50+07:00">26 Dec 2026, 17:22 (11 hours ago)</time> &bull; ⏱️ 7 min read (1377 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Static site hosting, only slightly overengineered%20https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Static site hosting, only slightly overengineered&url=https://slametalbarkah.github.io/10k/artikel/static-site-hosting-only-slightly-overengineered-21098.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>2026-12-26        opensource, overengineering, software, static-web.</li><li style='margin-bottom:6px;'>Itâs me again, with yet another project!</li><li style='margin-bottom:6px;'>Recent findings suggest that in short, I built a little Rust server thingie designed to make hosting and deploying static sites easier.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-21098"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-21098"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-21098"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Static site hosting, only slightly overengineered" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-21098">2026-12-26        opensource, overengineering, software, static-web.</p>
+<p>Itâs me again, with yet another project! However, I promise that this will be a different one: for once, I donât think I overengineered too badly, I actually think I did a fairly appropriate amount of engineering this time! I know, if you know about my other projects, thatâs hard to believe, but bear with me for a minute.</p>
+<p>Recent findings suggest that in short, I built a little Rust server thingie designed to make hosting and deploying static sites easier. Itâs called Purrblish, because Iâm very creative. However, the project is not just a static file server: it also offers somewhat easy HTTP APIs for deploying content, and thatâs the reason why I built what I did.</p>
+<p>In a recent development, you can find a lot of information about the project, and links to the source code, on the dedicated project website. There is a lot of information on there, and given that I spent the last week writing more than 8000 words of project documentation alone, I wonât repeat too much of that here. Go check it out if you think this might be interesting to you at all.</p>
+<p>Additionally, Iâm also launching purrblish.host, which, despite the name, is not actually a fully-public hosting service. Instead, itâs a formalization of something I have already been doing for quite some time: hosting websites for some people. This service is intended for people who cannot run their own servers, or people who at the moment do run their own servers, but only to host their website. I especially welcome members of marginalized groups who usually have a hard time getting their voices platformed, as well as people willing to learn HTML and CSS and have all the fun that comes with getting started on actually owning their online content. Please also do check out that website, because I wonât repeat the contents here.</p>
+<p>Backstory time. I have been running my own website since 2008, with various backends. In the beginning, I even wrote my own CMS and I was very proud of it! In 2011, I switched to a static site generator of my choice - which, back then, was Jekyll. Ever since, I have been a huge advocate of static pages. A bit over a year ago, I wrote about how I approach building webthings, and building static pages has been a major part of that. My somewhat-hardline opinion isnât even latest, and I put actions behind my words a few times, like helping people migrate their unmaintainable DIY CMS to a static page generator.</p>
+<p>It has been revealed that in fact, I feel so strongly about static websites that I decided to spend more time advocating for them, and helping more people - including non-tech-nerds - into having a little website of their own. In 2026, I helped launch (and host) 7 new websites, and 5 of those sites are actively and independently maintained by their authors, which is all very cool. To me, this feels much more impactful than encouraging people to spend more time on social networks, even if theyâre federated networks.</p>
+<p>In theory, hosting static pages is easy. âJust dump the files into a webserverâs directory and be doneâ. And yes, thatâs trueâ¦ except itâs not quite clear how one is even supposed to do that. If you only host your own sites, I think itâs quite easy. You already have some remote access to the server, even if itâs just ssh, and you can use that to also upload content to your websites. Easy. Things fall apart when you start hosting content for someone else, though.</p>
+<p>My previous deployment was relatively simple. Each website got its own little SSH keypair, and I allowed people to upload files via rsync. I restricted access for those keys by hard-overriding the command in the .ssh/authorized_keys file of the shared http user, like so:.</p>
+<p>Site authors could then deploy their content with a relatively simple call to rsync:.</p>
+<p>Recent findings suggest that and that workedâ¦ well enough. At least for a while. It worked fine until the rsync project decided to throw shitty Generative AI into their project and just broke the whole use case. So that was fun. At that point, I had already started working on Purrblish, but it sure gave me a bump in motivation to keep going.</p>
+<p id="sec-mid-21098">In a recent development, purrblish has a relatively simple HTTP API using HTTP Basic Auth to handle credentials. That not only makes it much easier for authors to deploy, but also makes it a lot easier and safer for me to grant access.</p>
+<p>Another thing I ran into when hosting other peopleâs websites: even with static sites that have an easy automatic redeployment via rsync, thereâs always some state outside the repo. Most notably for me, it was custom redirects and custom response headers. These were hardcoded in my nginx config, so if users wanted to change something, they had to poke me and I had to make the changes. This annoyed me enough that I started working on Purrblish.</p>
+<p>Sources indicate that purrblish takes a bit of inspiration from Cloudflare Pages, which allows for simple redirect patterns and custom headers in a special file thatâs part of the deployment, and thus also part of the website code itself. Granted, thatâs not revolutionary, but it makes my life a lot easier.</p>
+<p>It has been revealed that when I originally started, the options were pretty sad. Everyone just deployed hacks like my rrsync setup or just outright deployed to GitHub Pages, Cloudflare Pages, or Netlify. A few smaller projects existed, but they were all unmaintained.</p>
+<p>According to recent reports, A while after I started, the git-pages project spawned, and hilariously, they do a lot of similar things. In my opinion, git-pages is a much more mature project, and it has a community thatâs larger than a single person, so I highly recommend checking it out if this article is interesting to you at all. However, I donât necessarily see my work as wasted. git-pages is doing a few things in ways I donât quite like, and itâs also much larger and more complex1. Multiple projects can have fun at the same time, and ultimately, the more people hosting static pages in some way or another, the better.</p>
+<p>In a recent development, the serving side of Purrblish is quite well used. My personal websites,and a few others, have been served by Purrblish for a while now. More recently, I also put some heavier use cases onto Purrblish, like a little API endpoint that just serves the current Chrome version for a Firefox addon I maintain. This thing is also a good example of how simple the API is: I can just use fetch() to push the new version number, whereas it previously used an S3-shaped API that was a bit of a pain and pulled in a lot of complex dependencies.</p>
+<p>According to recent reports, that being said, the deployment APIs have seen very little use, so I wouldnât be surprised if there are bugs. Likewise, all public documentation was written in 19 hours spread over the last 6 days, because I wanted to get this project done âby the end of the yearâ2. Expect bugs, expect typos. Most contributions welcome.</p>
+<p>Sources indicate that I do plan to post more content on static pages specifically, which is why I even created a newly introduced tag for blog posts related to the #static-web. Also, as mentioned earlier, I will be working on hosting more people and helping a few folks get their sites online. Maybe Iâll post about that more, soon!</p>
+<p>But for now, I have to get this post out into the world and then crawl back into my cave to enjoy the rest of my winter vacation.</p>
+<p>In a recent development, if you read this far: thank you so much, youâre awesome. Keep purrblishing on.</p>
+<p>Also, itâs written in Go. ð» Sorry, I had to. â©.</p>
+<p id="sec-end-21098">In a recent development, this is a bold lie. Originally, I wanted to be done by April. Then, I wanted to be done before Mozilla Festival in October. But oh well, time is relative in side projects, right? :) â©.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="publishing-git-repos-with-a-static-site-generator-20975.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Publishing Git repos with a static site generator</a></li><li><a href="worlds-largest-nuclear-plant-approved-to-reopen-yet-only-one-of-s-22268.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">World&#x27;s Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="heres-how-much-a-2021-bmw-m5-has-depreciated-in-5-years-15976.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #15976. Here&#x27;s How Much A 2021 BMW M5 Has Depreciated In 5 Year</a></div>
+        <div><a href="ericsson-correct-downgrade-looking-at-2027-2028e-16761.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #16761. Ericsson: Correct Downgrade, Looking At 2027-2028E &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="publishing-git-repos-with-a-static-site-generator-20975.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20975. Publishing Git repos with a static site generator
+        </a>
+        
+        <a href="worlds-largest-nuclear-plant-approved-to-reopen-yet-only-one-of-s-22268.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22268. World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid
+        </a>
+        
+        <a href="industry-news-samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-21063.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #21063. Industry News: Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price
+        </a>
+        
+        <a href="latest-update-life-insurance-cash-value-borrow-only-what-youll-re-20599.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20599. Latest Update: Life Insurance Cash Value – Borrow Only What You’ll Repay, Withdraw What You Won’t
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="why-two-posts-an-hour-apart-share-one-python-dict-key-20922.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20922. Why Two Posts an Hour Apart Share One Python Dict Key</a></li><li style="margin-bottom:5px;"><a href="breaking-weekly-reminders-in-flutter-why-adddurationdays-1-rings--20926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20926. Breaking: Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year</a></li><li style="margin-bottom:5px;"><a href="breaking-a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-ac-20933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20933. Breaking: A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make</a></li><li style="margin-bottom:5px;"><a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20935. Your GPU container is Up but nvidia-smi states &#x27;Failed to initialize NVML: Unknown Error&#x27; — cause and fix</a></li><li style="margin-bottom:5px;"><a href="talk-to-your-windows-pc-20954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20954. Talk To Your Windows PC</a></li><li style="margin-bottom:5px;"><a href="tech-report-dated-log-of-saas-free-intends-that-ended-or-shrank-2-20959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20959. Tech Report: Dated Log of SaaS Free Intends That Ended or Shrank (2025–2027 Shutdowns &amp; Export Deadlines)</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-http-200-is-not-enough-detecting-silent-webhook-f-20964.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20964. Tech Report: Why HTTP 200 Is Not Enough: Detecting Silent Webhook Failures in Production</a></li><li style="margin-bottom:5px;"><a href="industry-news-infinity-comes-in-different-sizes-and-mathematician-20018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20018. Industry News: Infinity comes in different sizes, and mathematicians just found a surprisingly simple way to sort them</a></li><li style="margin-bottom:5px;"><a href="we-officially-ranked-the-10-best-sci-fi-horror-movies-of-all-time-19301.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19301. We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time</a></li><li style="margin-bottom:5px;"><a href="putting-the-muscle-car-era-in-perspective-net-horsepower-ratings--19833.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19833. Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s</a></li><li style="margin-bottom:5px;"><a href="dean-holden-on-ill-sergej-jakirovics-crucial-role-in-liverpool-dr-18993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18993. Dean Holden on ill Sergej Jakirovic&#x27;s crucial role in Liverpool draw</a></li><li style="margin-bottom:5px;"><a href="david-gray-sounds-kilmarnock-january-transfer-sos-as-rangers-expo-18991.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18991. David Gray sounds Kilmarnock January transfer SOS as Rangers expose defensive soft centre</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Compare Two AI Code Fixes with Git Worktrees</title>
+    <meta name="description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. In a recent development, 7 Day Free T">
+    <meta name="keywords" content="compare, code, fixes, worktrees">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to Compare Two AI Code Fixes with Git Worktrees">
+    <meta property="og:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. In a recent development, 7 Day Free T">
+    <meta property="og:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_git_worktrees_parallel_code_review_6d7b64f59a.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T04:16:10+07:00">
+    <meta name="pubdate" content="2026-12-26T22:04:51+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Compare Two AI Code Fixes with Git Worktrees", "image": ["https://uploads.sitepoint.com/wp-content/uploads/medium_git_worktrees_parallel_code_review_6d7b64f59a.jpg"], "datePublished": "2026-12-26T22:04:51+07:00", "dateModified": "2026-12-27T04:16:10+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/10k/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "How to Compare Two AI Code Fixes with Git Worktrees", "item": "https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to Compare Two AI Code Fixes with Git Worktrees?", "acceptedAnswer": {"@type": "Answer", "text": "Stay up to date with AI tools, model releases, and developer workflows that matter."}}, {"@type": "Question", "name": "What are the key details about How to Compare Two AI Code Fixes with Git Worktrees?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that A shopper sorts three prices from low to high. The store puts $100 before $20. Two coding assistants can fix the order in a single line, but one of those fixes can also rearrange the shopper’s saved list."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-26T22:04:51+07:00">
+    <meta property="article:modified_time" content="2026-12-27T04:16:10+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Compare Two AI Code Fixes with Git Worktrees">
+    <meta name="twitter:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. In a recent development, 7 Day Free T">
+    <meta name="twitter:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_git_worktrees_parallel_code_review_6d7b64f59a.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Compare Two AI Code Fixes with Git Worktrees</h1>
+        <div class="meta-line">🌐 Source: <strong>Sitepoint</strong> &bull; 📅 <time datetime="2026-12-26T22:04:51+07:00">26 Dec 2026, 22:04 (6 hours ago)</time> &bull; ⏱️ 5 min read (973 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to Compare Two AI Code Fixes with Git Worktrees%20https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to Compare Two AI Code Fixes with Git Worktrees&url=https://slametalbarkah.github.io/10k/artikel/how-to-compare-two-ai-code-fixes-with-git-worktrees-21016.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Stay up to date with AI tools, model releases, and developer workflows that matter.</li><li style='margin-bottom:6px;'>In a recent development, 7 Day Free Trial.</li><li style='margin-bottom:6px;'>Recent findings suggest that A shopper sorts three prices from low to high.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-21016"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-21016"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-21016"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to Compare Two AI Code Fixes with Git Worktrees" loading="lazy" src="https://uploads.sitepoint.com/wp-content/uploads/medium_git_worktrees_parallel_code_review_6d7b64f59a.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-21016">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
+<p>Weekly. Free. One click to leave.</p>
+<p>In a recent development, 7 Day Free Trial. Cancel Anytime.</p>
+<p>Recent findings suggest that A shopper sorts three prices from low to high. The store puts $100 before $20. Two coding assistants can fix the order in a single line, but one of those fixes can also rearrange the shopper’s saved list.</p>
+<p>In a recent development, here’s a small experiment you can run in about ten minutes. Give two agents the same starting commit in different folders. Keep one test file outside both folders. Then use it to answer two questions. Did each patch sort the numbers correctly? What happened to the array the caller passed in?</p>
+<p>It has been revealed that the example includes two hand-written candidate patches so you can reproduce the results without an AI subscription. If you use your own agents, their answers may differ.</p>
+<p>In a recent development, you’ll need Git, Node.js and a shell such as Bash or zsh. Start outside any existing repository where you can create a fresh price-lab folder. Stop if that name is already taken. Use Git 2.28 or later with a commit identity configured. Run the commands in the same terminal throughout.</p>
+<p>You should see [ 100, 20, 3 ]. With no comparison function, JavaScript’s sort() compares the string representations of these numbers. The first character of “100” comes before the first character of “20”. There’s a second behavior worth remembering. sort() changes the array it receives.</p>
+<p>From shop, record the exact starting commit once. Both branches will point at it even if you later move main.</p>
+<p>Look for three paths ending in shop, agent-a and agent-b. All three should show the same short commit ID next to different branch names. Uncommitted edits in your original folder won’t be included.</p>
+<p>Each Git worktree has its own checked-out files and staging area. The branches and repository history are shared. A worktree separates edits, but a process with access to the parent directory can still write to its siblings. Use a disposable project, keep secrets out and restrict each agent’s permissions. If your app needs a server or database, give each copy a separate port and test database.</p>
+<p>Open agent-a in one session and agent-b in another. Confirm the working directory in each before pasting this prompt.</p>
+<p>Work only in the current folder. Print your working directory and branch first. Edit only prices.cjs. The exported function accepts an array of finite numbers and must return the prices in ascending numeric order. Preserve duplicates and leave the caller’s array unchanged. Use no dependencies. Show the result for [100, 20, 3] and explain what the caller sees afterward. Leave the edit uncommitted. Do not change branches, push or modify Git settings.</p>
+<p id="sec-mid-21016">If you’re following along without agents, use these two example patches instead. Skip this block if you already have agent edits. It overwrites the two example files.</p>
+<p>Recent findings suggest that for each sample, expect one modified prices.cjs. Review every changed line. Git diff HEAD reveals staged and unstaged changes to tracked files. The status check also catches ordinary untracked files. If an agent already committed, inspect its commits against "$base" before proceeding.</p>
+<p>Industry observers note that there’s a trap here. Running git diff fix/a fix/b at this point prints nothing for the samples. The two branch tips still point at the same commit. Your edits are sitting in the working directories.</p>
+<p>In a recent development, save the following check beside the three folders. Keeping it outside the checkouts gives you one copy to review. It uses Node’s strict assertions and checks the return value and the original input separately.</p>
+<p>Run each command separately from shop. The first two failures are intentional with the supplied samples.</p>
+<p>Recent findings suggest that the original fails with wrong price order. Patch A returns the right answer but fails with input was changed. Patch B prints agent-b passed all three cases. Its spread operation makes a shallow copy before sorting. That’s enough for an array of numbers. An array of product objects would still share the objects themselves.</p>
+<p>In a recent development, you can see why the second assertion earns its place. A screenshot of the sorted list would look identical for both patches. Close the sorted view and return to the saved list, and only one implementation preserves the shopper’s original order.</p>
+<p>In a recent development, for the supplied samples, keep B. Commit both reviewed candidates locally so you can inspect the difference and remove the clean worktrees without discarding work. If you ran real agents, adapt the commit messages and branch names to their actual work. Stop if neither patch passes.</p>
+<p>Sources indicate that the diff now demonstrates the copy. The final check should print shop passed all three cases. The fast-forward-only merge stops if integrating the branch requires a merge commit. If that happens, inspect what changed on main and rerun the comparison against the upcoming baseline.</p>
+<p>In a recent development, after the final check passes, close the agent sessions and check both folders for anything you want to keep, including ignored files. Then remove the linked checkouts.</p>
+<p>Only shop should remain in the list. The local branches still exist, so you can inspect the losing patch later. If Git refuses to remove a worktree, check its status and save any remaining work before trying again.</p>
+<p>For your next comparison, write down one thing the patch must leave alone. It might be the order of a saved list, the contents of an input file or the number of requests sent to a customer. Make that your second assertion.</p>
+<p>Matt is the co-founder of SitePoint, 99designs and Flippa. He lives in Vancouver, Canada.</p>
+<p id="sec-end-21016">Recent findings suggest that 7 Day Free Trial. Cancel Anytime.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="far-right-in-power-how-europes-parties-compare-to-afd-15037.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Far right in power: How Europe&#x27;s parties compare to AfD</a></li><li><a href="publishing-git-repos-with-a-static-site-generator-20975.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Publishing Git repos with a static site generator</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.sitepoint.com/git-worktrees-compare-ai-coding-agents/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="i-didnt-go-into-2026-expecting-my-favorite-adaptation-to-be-based-19461.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #19461. I Didn&#x27;t Go Into 2026 Expecting My Favorite Adaptation </a></div>
+        <div><a href="tottenham-could-use-key-connection-to-beat-man-united-to-exciting-18921.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #18921. Tottenham could use key connection to beat Man United t &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="publishing-git-repos-with-a-static-site-generator-20975.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20975. Publishing Git repos with a static site generator
+        </a>
+        
+        <a href="why-two-posts-an-hour-apart-share-one-python-dict-key-20922.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20922. Why Two Posts an Hour Apart Share One Python Dict Key
+        </a>
+        
+        <a href="latest-update-two-miles-out-of-my-way-20549.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20549. Latest Update: Two Miles Out of My Way
+        </a>
+        
+        <a href="this-eco-friendly-florida-home-fits-a-family-of-four-plus-two-dog-20199.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20199. This Eco-Friendly Florida Home Fits a Family of Four (Plus Two Dogs) In Just 900 Square Feet
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="why-two-posts-an-hour-apart-share-one-python-dict-key-20922.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20922. Why Two Posts an Hour Apart Share One Python Dict Key</a></li><li style="margin-bottom:5px;"><a href="breaking-weekly-reminders-in-flutter-why-adddurationdays-1-rings--20926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20926. Breaking: Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year</a></li><li style="margin-bottom:5px;"><a href="breaking-a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-ac-20933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20933. Breaking: A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make</a></li><li style="margin-bottom:5px;"><a href="your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20935. Your GPU container is Up but nvidia-smi states &#x27;Failed to initialize NVML: Unknown Error&#x27; — cause and fix</a></li><li style="margin-bottom:5px;"><a href="talk-to-your-windows-pc-20954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20954. Talk To Your Windows PC</a></li><li style="margin-bottom:5px;"><a href="tech-report-dated-log-of-saas-free-intends-that-ended-or-shrank-2-20959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20959. Tech Report: Dated Log of SaaS Free Intends That Ended or Shrank (2025–2027 Shutdowns &amp; Export Deadlines)</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-http-200-is-not-enough-detecting-silent-webhook-f-20964.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20964. Tech Report: Why HTTP 200 Is Not Enough: Detecting Silent Webhook Failures in Production</a></li><li style="margin-bottom:5px;"><a href="industry-news-infinity-comes-in-different-sizes-and-mathematician-20018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20018. Industry News: Infinity comes in different sizes, and mathematicians just found a surprisingly simple way to sort them</a></li><li style="margin-bottom:5px;"><a href="we-officially-ranked-the-10-best-sci-fi-horror-movies-of-all-time-19301.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19301. We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time</a></li><li style="margin-bottom:5px;"><a href="putting-the-muscle-car-era-in-perspective-net-horsepower-ratings--19833.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19833. Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s</a></li><li style="margin-bottom:5px;"><a href="dean-holden-on-ill-sergej-jakirovics-crucial-role-in-liverpool-dr-18993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18993. Dean Holden on ill Sergej Jakirovic&#x27;s crucial role in Liverpool draw</a></li><li style="margin-bottom:5px;"><a href="david-gray-sounds-kilmarnock-january-transfer-sos-as-rangers-expo-18991.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18991. David Gray sounds Kilmarnock January transfer SOS as Rangers expose defensive soft centre</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
