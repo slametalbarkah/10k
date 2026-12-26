@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing</title>
+    <meta name="description" content="Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are ra">
+    <meta name="keywords" content="paper, canvas, architecture, roof, cutaway, occlusion">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing">
+    <meta property="og:description" content="Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are ra">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7l0m33rrqh5gqzduac8p.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T10:41:40+07:00">
+    <meta name="pubdate" content="2026-12-26T10:34:23+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7l0m33rrqh5gqzduac8p.png"], "datePublished": "2026-12-26T10:34:23+07:00", "dateModified": "2026-12-26T10:41:40+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing", "item": "https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Syn?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are rarely about drawing bullets. They are about battery drain on budget Android phones, desynced lighting clocks across players in different time zone"}}, {"@type": "Question", "name": "What are the key details about Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Syn?", "acceptedAnswer": {"@type": "Answer", "text": "While scaling Paper War — Free Multiplayer Stickman Game Online (part of the UCDREAMS Games Arcade) to a 5600×5600 nine-block open world with up to 200 real players and strictly 0% AI bots, we engineered three lightweight HTML5 Canvas techniques that keep gameplay crisp at 60 FPS on desktops while s"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T10:34:23+07:00">
+    <meta property="article:modified_time" content="2026-12-26T10:41:40+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing">
+    <meta name="twitter:description" content="Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are ra">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7l0m33rrqh5gqzduac8p.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T10:34:23+07:00">26 Dec 2026, 10:34 (16 mins ago)</time> &bull; ⏱️ 2 min read (376 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing%20https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync & 30FPS ECO Pacing&url=https://slametalbarkah.github.io/10k/artikel/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are rarely about drawing bullets.</li><li style='margin-bottom:6px;'>While scaling Paper War — Free Multiplayer Stickman Game Online (part of the UCDREAMS Games Arcade) to a 5600×5600 nine-block open world with up to 200 real players and strictly 0% AI bots, we engineered three lightweight HTML5 Canvas techniques that keep gameplay crisp at 60 FPS on desktops while staying battery-safe on low-end mobile devices.</li><li style='margin-bottom:6px;'>Try it live (zero download, browser-based): Play Paper War 3.0 Multiplayer Stickman Arena.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-13455"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-13455"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-13455"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync &amp; 30FPS ECO Pacing" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7l0m33rrqh5gqzduac8p.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-13455">Sources indicate that when you ship a 2D multiplayer arena game directly in mobile Safari and desktop browsers with zero downloads, the hardest bugs are rarely about drawing bullets. They are about battery drain on budget Android phones, desynced lighting clocks across players in different time zones, and exterior players peeking or shooting through building walls.</p>
+<p>While scaling Paper War — Free Multiplayer Stickman Game Online (part of the UCDREAMS Games Arcade) to a 5600×5600 nine-block open world with up to 200 real players and strictly 0% AI bots, we engineered three lightweight HTML5 Canvas techniques that keep gameplay crisp at 60 FPS on desktops while staying battery-safe on low-end mobile devices.</p>
+<p>Try it live (zero download, browser-based): Play Paper War 3.0 Multiplayer Stickman Arena.</p>
+<p>According to recent reports, every bank, diner, and warehouse across Paper War's 9 sketchbook blocks can be entered on foot through doorway gaps. Rather than swapping scenes or loading separate tilemaps, we model each building as an exterior rectangle (bounds), a roof alpha state (0..1), and solid wall segments (walls[]) with gaps cut strictly for doorways.</p>
+<p id="sec-mid-13455">Instead of broadcasting ambient light states over WebSockets, every client computes the exact same phase of day from UTC epoch milliseconds shifted to India Standard Time (UTC+05:30). That guarantees synchronized dusk/night stealth transitions across desktop, iOS, and Android clients with zero extra packet overhead.</p>
+<p>During night hours, streetlamps and vehicle headlights punch radial destination-out light cones on an offscreen low-res overlay canvas (quarter resolution, scaled up cleanly), keeping full-screen fill-rate cheap even on mobile Safari.</p>
+<p>According to recent reports, drawing a 5600×5600 world on a devicePixelRatio === 3 phone pushes 9× the pixels of a 1.0 DPR canvas. Paper War 3.0 ships an explicit AUTO / ECO / 60F toggle in the HUD:.</p>
+<p>Sources indicate that key detail: network input sampling stays decoupled at a fixed 20Hz (50ms) regardless of whether the player renders at 30 FPS (ECO) or 60 FPS (60F). Battery-saving players stay completely responsive during chain-reaction vehicle blasts (185u lethal blast radius with progressive crack &amp; smoke damage stages).</p>
+<p id="sec-end-13455">Paper War 3.0 is engineered in-house by UCDREAMS TECHNOLOGIES LLP. If your team needs a real-time WebSocket web application, interactive HTML5 Canvas/WebGL experience, or a 95+ PageSpeed custom website:.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-explore-the-christmas-night-sky-from-a-celestial-cross-t-7879.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Explore the Christmas night sky: From a celestial cross to a heavenly manger</a></li><li><a href="swept-up-in-an-ice-raid-deported-in-the-dead-of-night-what-if-jes-4013.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Swept Up In An ICE Raid, Deported In The Dead Of Night: What If Jesus Were Born In America Today?</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/uchitchakma/paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-daynight-sync-30fps-eco-pacing-1nd7" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="why-speech-disappears-when-whisper-mixes-stereo-to-mono-13451.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #13451. Why Speech Disappears When Whisper Mixes Stereo to Mono</a></div>
+        <div><a href="latest-update-netflix-officially-removes-love-actually-a-week-aft-11882.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11882. Latest Update: Netflix Officially Removes ‘Love Actuall &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="from-abercrombie-to-zappos-these-boxing-day-sales-offer-up-to-75--11878.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11878. From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online
+        </a>
+        
+        <a href="how-to-watch-rams-vs-seahawks-live-stream-nfl-2026-christmas-day--11845.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11845. How to watch Rams vs Seahawks: live stream NFL 2026 Christmas Day game from anywhere
+        </a>
+        
+        <a href="what-the-app-store-reveals-about-how-people-spent-christmas-day-11841.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11841. What the App Store reveals about how people spent Christmas Day
+        </a>
+        
+        <a href="use-draftkings-promo-code-to-get-150-bonus-bets-for-rams-vs-seaha-11781.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11781. Use DraftKings promo code to get $150 bonus bets for Rams vs. Seahawks, NFL Christmas Day
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="i-built-a-menu-bar-app-that-adds-gestures-to-the-magic-mouse-13412.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13412. I built a menu bar app that adds gestures to the Magic Mouse</a></li><li style="margin-bottom:5px;"><a href="why-camera-gps-apps-stop-working-in-your-pocket-ios-corebluetooth-13417.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13417. Why Camera GPS Apps Stop Working in Your Pocket: iOS CoreBluetooth State Restoration, Android BLE Limits &amp; Single-Phone Camera Locks</a></li><li style="margin-bottom:5px;"><a href="metas-30b-glimmer-15-runs-on-one-24gb-gpu-one-ollama-command-1m-c-13422.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13422. Meta&#x27;s 30B Glimmer 1.5 Runs on One 24GB GPU: One Ollama Command, 1M Context, and the 32k Trap</a></li><li style="margin-bottom:5px;"><a href="bot-to-human-handoff-a-send-guard-that-stops-the-bot-talking-over-13428.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13428. Bot to Human Handoff: A Send Guard That Stops the Bot Talking Over Your Agent</a></li><li style="margin-bottom:5px;"><a href="create-a-customer-document-template-workflow-verify-artifacts-in--13437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13437. Create a Customer Document Template Workflow: Verify Artifacts in 3 Gates</a></li><li style="margin-bottom:5px;"><a href="why-ai-crawlers-miss-your-pricing-page-even-when-robotstxt-allows-13443.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13443. Why AI Crawlers Miss Your Pricing Page Even When robots.txt Allows Them</a></li><li style="margin-bottom:5px;"><a href="tech-report-rams-vs-seahawks-score-live-updates-matthew-stafford--11766.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11766. Tech Report: Rams vs. Seahawks score, live updates: Matthew Stafford, Sam Darnold close out Christmas Day slate in primetime; Joe Mixon to start</a></li><li style="margin-bottom:5px;"><a href="which-core-is-your-packet-on-finding-the-real-sqm-bottleneck-on-a-13447.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13447. Which core is your packet on? Finding the real SQM bottleneck on a dual-core router</a></li><li style="margin-bottom:5px;"><a href="why-speech-disappears-when-whisper-mixes-stereo-to-mono-13451.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13451. Why Speech Disappears When Whisper Mixes Stereo to Mono</a></li><li style="margin-bottom:5px;"><a href="paper-war-30-canvas-architecture-roof-cutaway-occlusion-24h-ist-d-13455.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13455. Paper War 3.0 Canvas Architecture: Roof Cutaway Occlusion, 24h IST Day/Night Sync &amp; 30FPS ECO Pacing</a></li><li style="margin-bottom:5px;"><a href="latest-update-netflix-officially-removes-love-actually-a-week-aft-11882.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11882. Latest Update: Netflix Officially Removes ‘Love Actually’ a Week After Christmas</a></li><li style="margin-bottom:5px;"><a href="fc-barcelona-the-raphinha-scoring-machine-never-ceases-to-shock-11589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11589. FC Barcelona: the Raphinha scoring machine never ceases to shock!</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

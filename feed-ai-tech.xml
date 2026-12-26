@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:33:40 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 05:33:40 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:50:41 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 10:50:41 +0700</pubDate>
     
+            <item>
+                <title>Meta's 30B Glimmer 1.5 Runs on One 24GB GPU: One Ollama Command, 1M Context, and the 32k Trap</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/metas-30b-glimmer-15-runs-on-one-24gb-gpu-one-ollama-command-1m-c-13422.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/metas-30b-glimmer-15-runs-on-one-24gb-gpu-one-ollama-command-1m-c-13422.html</guid>
+                <pubDate>Sat, 26 Dec 2026 10:37:34 +0700</pubDate>
+                <description>Meta released Muse Glimmer 1.5 on 18 December 2026: a 30B dense multimodal model (text, image and video in; text out), Apache 2.0, aimed squarely at coding and agentic work. The interesting part for most of us is not the announcement — it's the hardware line. At 4-bit quantizatio...</description>
+            </item>
+            <item>
+                <title>Why AI Crawlers Miss Your Pricing Page Even When robots.txt Allows Them</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/why-ai-crawlers-miss-your-pricing-page-even-when-robotstxt-allows-13443.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/why-ai-crawlers-miss-your-pricing-page-even-when-robotstxt-allows-13443.html</guid>
+                <pubDate>Sat, 26 Dec 2026 10:35:24 +0700</pubDate>
+                <description>When we checked 30 B2B websites on 22 December 2026, only 1 of 30 (3.3%) blocked AI crawlers in robots.txt. Every single homepage loaded with HTTP 200. Yet 14 of 30 (46.7%) exposed no readable currency amount at /pricing. That gap points to a common engineering blind spot. Teams ...</description>
+            </item>
+            <item>
+                <title>Breaking: Hyperliquid did $764B in Q4 perp volume – It now has an OpenAI contract</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-ope-12150.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-ope-12150.html</guid>
+                <pubDate>Sat, 26 Dec 2026 08:00:06 +0700</pubDate>
+                <description>2026 is drawing to a close, and Wall Street is moving increasingly on-chain. OpenAI has become the latest to enter this space. Trade.xyz has also launched an OpenAI perpetual contract on the Hyperliquid exchange, providing traders with 5x leveraged trading. As previously seen wit...</description>
+            </item>
+            <item>
+                <title>Industry News: 2026 was the year AI pace-quitting became a thing</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-11400.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-11400.html</guid>
+                <pubDate>Sat, 26 Dec 2026 06:25:29 +0700</pubDate>
+                <description>It has been revealed that in 2026, a newly introduced breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can fi...</description>
+            </item>
             <item>
                 <title>Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
                 <link>https://slametalbarkah.github.io/10k/artikel/increase-output-resolution-for-customer-facing-ai-features-verifi-9799.html</link>
@@ -35,6 +63,13 @@
                 <guid>https://slametalbarkah.github.io/10k/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--8331.html</guid>
                 <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
                 <description>According to recent reports, as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming service...</description>
+            </item>
+            <item>
+                <title>The Man With An Asteroid Named After Him Notes AI Doomers Have It Backwards</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/the-man-with-an-asteroid-named-after-him-notes-ai-doomers-have-it-14723.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/the-man-with-an-asteroid-named-after-him-notes-ai-doomers-have-it-14723.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:40:00 +0700</pubDate>
+                <description>Authored by Benny Peiser via The Daily Sceptic,. There are certainly risks with AI, but the best way to address them is through openness and transparency - and the very worst way would be via some sort of autocratic global government... In a recent development, life on Earth has ...</description>
             </item>
             <item>
                 <title>Latest Update: Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/10k/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-8306.html</guid>
                 <pubDate>Sat, 26 Dec 2026 03:03:11 +0700</pubDate>
                 <description>WavPub, a large Chinese podcast host, has blocked Claude from its audio files and data services. It notes that Anthropic’s crawlers requested its audio 11,857 times in a year, while people using Claude did so just 96 times. The company shared the figures in a statement dated Tues...</description>
-            </item>
-            <item>
-                <title>Robots are hard to teach, so researchers put AI agents in charge of the code</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-8932.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-8932.html</guid>
-                <pubDate>Sat, 26 Dec 2026 02:41:28 +0700</pubDate>
-                <description>AI agents wrote robot programs from a library of skills, tested them in simulation, and the code then ran on a real robot arm. Two common ways to teach a robot a job are to program it by hand or train it on demonstrations. The first takes a lot of skilled labor, and the second ta...</description>
-            </item>
-            <item>
-                <title>Pope Leo XIV concerns a Christmas Day wake-up call on AI</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/pope-leo-xiv-concerns-a-christmas-day-wake-up-call-on-ai-7791.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/pope-leo-xiv-concerns-a-christmas-day-wake-up-call-on-ai-7791.html</guid>
-                <pubDate>Sat, 26 Dec 2026 02:39:03 +0700</pubDate>
-                <description>Even on Christmas Day, artificial intelligence is on Pope Leo XIV's mind. During Christmas Mass at St. Peter's Basilica on Friday, the pontiff warned of the increasingly urgent challenges posed by artificial intelligence, cautioning against the growing influence of economic inter...</description>
-            </item>
-            <item>
-                <title>Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-8319.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-8319.html</guid>
-                <pubDate>Sat, 26 Dec 2026 02:25:24 +0700</pubDate>
-                <description>Recent findings suggest that earth from Apollo 8, 27 December 1968. The tiny bright dot near the bottom edge is likely a Chinese nuclear test. Recent findings suggest that an Anthropic researcher says Claude has found what is likely a Chinese nuclear test in a photo that Apollo 8...</description>
-            </item>
-            <item>
-                <title>Industry News: METR’s AI risk warning is about Anthropic, not the industry, Sacks indicates</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-metrs-ai-risk-warning-is-about-anthropic-not-the-in-8327.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-metrs-ai-risk-warning-is-about-anthropic-not-the-in-8327.html</guid>
-                <pubDate>Sat, 26 Dec 2026 02:14:22 +0700</pubDate>
-                <description>David Sacks at a White House event on health technology, 30 July 2025. Recent findings suggest that david Sacks, who co-chairs a White House science council, says an AI risk warning from a METR researcher should name Anthropic, not the whole industry. He was answering Ajeya Cotra...</description>
-            </item>
-            <item>
-                <title>Latest Update: "Completely Unacceptable": Stanford Researcher States Claude Quietly Stripped His Team's Protein Data</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-completely-unacceptable-stanford-researcher-states--11126.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-completely-unacceptable-stanford-researcher-states--11126.html</guid>
-                <pubDate>Sat, 26 Dec 2026 01:30:00 +0700</pubDate>
-                <description>Industry observers note that A Stanford researcher says Claude Opus, Anthropic's AI model, secretly stripped protein data out of his team's project while helping to prepare it. The team found the gaps only by checking samples by hand, and says the missing data had been making its...</description>
             </item>
 </channel>
 </rss>
