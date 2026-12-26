@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It</title>
+    <meta name="description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. 7 Day Free Trial. Cancel Anytime. How">
+    <meta name="keywords" content="spam, avoid, developer, guide, spotting, filtering">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It">
+    <meta property="og:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. 7 Day Free Trial. Cancel Anytime. How">
+    <meta property="og:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_cover_b097c9c3c2.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:08:26+07:00">
+    <meta name="pubdate" content="2026-12-25T19:33:27+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It", "image": ["https://uploads.sitepoint.com/wp-content/uploads/medium_cover_b097c9c3c2.jpg"], "datePublished": "2026-12-25T19:33:27+07:00", "dateModified": "2026-12-26T19:08:26+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It", "item": "https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, an?", "acceptedAnswer": {"@type": "Answer", "text": "Stay up to date with AI tools, model releases, and developer workflows that matter."}}, {"@type": "Question", "name": "What are the key details about What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, an?", "acceptedAnswer": {"@type": "Answer", "text": "How spam works, how email authentication catches spoofed mail, and how to keep bots out of the forms you build, with two small scripts you can run."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-25T19:33:27+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:08:26+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It">
+    <meta name="twitter:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. 7 Day Free Trial. Cancel Anytime. How">
+    <meta name="twitter:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_cover_b097c9c3c2.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It</h1>
+        <div class="meta-line">🌐 Source: <strong>Sitepoint</strong> &bull; 📅 <time datetime="2026-12-25T19:33:27+07:00">25 Dec 2026, 19:33 (23 hours ago)</time> &bull; ⏱️ 6 min read (1170 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It%20https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It&url=https://slametalbarkah.github.io/10k/artikel/what-is-spam-and-how-to-avoid-it-a-developers-guide-to-spotting-f-17151.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Stay up to date with AI tools, model releases, and developer workflows that matter.</li><li style='margin-bottom:6px;'>How spam works, how email authentication catches spoofed mail, and how to keep bots out of the forms you build, with two small scripts you can run.</li><li style='margin-bottom:6px;'>Spam is unsolicited, usually bulk, messaging: emails, comments, texts, and posts that arrive without an invitation.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-17151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-17151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-17151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It" loading="lazy" src="https://uploads.sitepoint.com/wp-content/uploads/medium_cover_b097c9c3c2.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-17151">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
+<p>Weekly. Free. One click to leave.</p>
+<p>7 Day Free Trial. Cancel Anytime.</p>
+<p>How spam works, how email authentication catches spoofed mail, and how to keep bots out of the forms you build, with two small scripts you can run.</p>
+<p>Spam is unsolicited, usually bulk, messaging: emails, comments, texts, and posts that arrive without an invitation. Some of it is merely irritating advertising. A lot of it is dangerous, because it is used to deliver malware, run scams, and phish for passwords.</p>
+<p>According to recent reports, developers meet spam from both sides. You receive it in your inbox, and your own sites, forms, and comment sections attract it. This article explains what spam is, why people send it, how to recognize the main types, and how to protect yourself. It also covers the technical side that most spam guides skip: how email authentication works, how to check a message’s headers with a short Python script, and how to keep spam out of the forms you build.</p>
+<p>Industry observers note that spam is a message sent to a large number of recipients at once, usually without their consent. Most of it tries to advertise a product, service, or website. A smaller share is harmful: scams, phishing attempts, or links and attachments that install malware.</p>
+<p>It demonstrates up in many places: email, social media, blog and forum comments, instant messengers, text messages, voicemail, and even search results.</p>
+<p>Where do spammers get your address? Common sources are public web pages that are scraped by bots, data leaked in breaches, and automated guessing of common usernames at popular domains.</p>
+<p>Recent findings suggest that spam is also a legal topic. Several countries and regions have anti-spam laws, but enforcement is hard because senders hide where a message really comes from. They may spoof the sender address or use compromised machines. Attackers also use network-level deception, such as IP address spoofing, to disguise the source of malicious traffic. IP spoofing is different from email sender spoofing, but both show how attackers manipulate identifying information to make activity harder to trace.</p>
+<p>According to recent reports, the name comes from a Monty Python sketch set in a restaurant, in which nearly every dish contains SPAM, a canned meat product, and the word is repeated until it drowns out everything else. Early internet customers borrowed the term for repetitive, unwanted messages that drowned out useful conversation in chat rooms and Usenet groups, and it stuck.</p>
+<p>The first defense is recognizing it. Spammers adapt, but the classic warning signs still catch most of it.</p>
+<p>It has been revealed that many spam and phishing messages pretend to come from a real domain. Three DNS-based standards let receiving servers check whether a message is legitimate:.</p>
+<p>You can see the result for any email you receive. In most clients, open the message’s full headers (“Show original” or “View source”) and look for an Authentication-Results header. It reports whether spf, dkim, and dmarc passed. A message that claims to be from your bank but fails all three is a strong signal of spoofing.</p>
+<p>Industry observers note that you can automate that check. Save a suspicious message as an .eml file (“Download message” or “Save as” in most clients), then run this script. It uses only Python’s standard library:.</p>
+<p id="sec-mid-17151">I tested it with two sample messages. One with spf=pass, dkim=pass, and dmarc=pass prints three passes. One with spf=fail, dkim=none, and dmarc=fail prints the warning. Note the limits: the script only reads the Authentication-Results header that your own mail provider added. It cannot tell you whether the sender is trustworthy, and some providers format the header differently, so a missing result means “check manually”, not “safe”.</p>
+<p>If you run a domain, publish records for all three. Here is a minimal example of the SPF and DMARC DNS records (replace the provider and addresses with your own; your mail provider supplies the DKIM record):.</p>
+<p>Industry observers note that start DMARC with p=none so you only collect reports and can fix legitimate senders that fail. Once the reports look clean, move to p=quarantine and then p=reject. Going straight to reject can block your own legitimate mail.</p>
+<p>Industry observers note that if you build websites, comment forms, contact forms, and sign-up pages will be attacked by bots. Three cheap server-side checks stop a large share of the automated junk without annoying real visitors.</p>
+<p>It has been revealed that 1. A honeypot field. Add a field that real people never see but bots fill in:.</p>
+<p>Recent findings suggest that 2. Validate on the server. Client-side checks are trivial for a bot to skip, so the decision must happen on the server. This function combines the honeypot, a timing check, and a link-count check:.</p>
+<p>I ran this with four sample submissions: a normal comment passes, a filled honeypot returns honeypot, a submission after half a second returns too-fast, and a comment with three links returns too-many-links.</p>
+<p>3. Do not reward the spammer. Mark links in user-generated content with rel="ugc" (Google’s documentation on qualifying outbound links recommends this for comments and forum posts), and moderate first-time commenters. If spammers cannot gain search value from your comment section, they have less reason to target it.</p>
+<p>None of these checks is perfect. A determined bot can read your HTML, and a very fast human could trip the timing rule. For higher-risk forms, add per-IP rate limiting and a challenge such as a CAPTCHA or a proof-of-work check, and log rejected submissions so you can tune the thresholds.</p>
+<p>Sources indicate that beyond the annoyance, spam is a main delivery channel for phishing and malware, which lead to account takeovers and data breaches. It also wastes time and, for site owners, server resources and moderation effort.</p>
+<p>Check the sender’s real address, hover over links before clicking, be wary of urgency and requests for personal information, and keep spam filters enabled.</p>
+<p>Keep your operating system and apps updated, use reputable security software, download files only from trusted sources, and back up your data so a malware infection does not mean permanent loss.</p>
+<p>Recent findings suggest that no. DMARC stops other people from sending mail that falsely claims to be from your domain. It does not stop spam that comes from the spammer’s own domains, which can pass all three checks.</p>
+<p>It has been revealed that not always. A honeypot, a timing check, a link limit, and server-side validation stop much of the automated traffic. Add a CAPTCHA or rate limiting when a form is a high-value target, such as sign-up or password reset, and measure how many real people it blocks.</p>
+<p>Spam is not going away, but its damage is limited by a few habits: learn the warning signs, treat unexpected links and attachments with suspicion, use filtering and two-factor authentication, and, if you run a domain or a website, publish email authentication records and validate form input on the server.</p>
+<p id="sec-end-17151">Sources indicate that 7 Day Free Trial. Cancel Anytime.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="if-a-bear-market-is-coming-history-says-investors-who-avoid-this--4771.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out</a></li><li><a href="latest-update-how-long-do-you-have-to-return-that-outdoor-gift-a--16643.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-forest-clash-most-key-game-of-our-lives-notes-man-u-371.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #371. Latest Update: Forest clash ‘most key game of our lives</a></div>
+        <div><a href="industry-news-pentagon-prepares-to-hire-private-companies-for-mil-795.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #795. Industry News: Pentagon prepares to hire private compan &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-how-long-do-you-have-to-return-that-outdoor-gift-a--16643.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #16643. Latest Update: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.
+        </a>
+        
+        <a href="breaking-keke-wyatts-family-guide-15586.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15586. Breaking: Keke Wyatt's Family Guide
+        </a>
+        
+        <a href="nfl-christmas-betting-guide-best-bets-player-props-anytime-td-sco-11762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11762. NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games
+        </a>
+        
+        <a href="industry-news-harry-potter-tv-show-cast-guide-whos-who-in-hogwart-11484.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11484. Industry News: ‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-how-long-do-you-have-to-return-that-outdoor-gift-a--16643.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16643. Latest Update: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</a></li><li style="margin-bottom:5px;"><a href="tech-report-i-gave-my-agent-85-kb-of-rules-it-read-388-tokens-17047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17047. Tech Report: I gave my agent 85 kB of rules. It read 388 tokens.</a></li><li style="margin-bottom:5px;"><a href="when-argo-cd-applicationsets-cross-namespace-trust-boundaries-17053.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17053. When Argo CD ApplicationSets cross namespace trust boundaries</a></li><li style="margin-bottom:5px;"><a href="2027-movies-that-could-break-box-office-records-including-avenger-15566.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15566. 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</a></li><li style="margin-bottom:5px;"><a href="industry-news-5-best-disney-tv-demonstrates-of-2026-15559.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15559. Industry News: 5 Best Disney+ TV Demonstrates Of 2026</a></li><li style="margin-bottom:5px;"><a href="pokmon-winds-waves-starter-evolution-clues-leaked-15551.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15551. Pokémon Winds &amp; Waves Starter Evolution Clues Leaked</a></li><li style="margin-bottom:5px;"><a href="blood-vs-rust-what-ownership-looks-like-without-a-17058.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17058. Blood vs Rust: What Ownership Looks Like Without &#x27;a</a></li><li style="margin-bottom:5px;"><a href="breaking-kubernetes-local-development-2026-a-comparison-of-tilt-s-17061.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17061. Breaking: Kubernetes Local Development 2026: A Comparison of Tilt, Skaffold, DevSpace, and Telepresence</a></li><li style="margin-bottom:5px;"><a href="change-woocommerce-add-to-cart-button-text-17070.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17070. Change WooCommerce Add to Cart Button Text</a></li><li style="margin-bottom:5px;"><a href="bitcoin-etf-inflows-return-with-record-short-interest-hanging-ove-15789.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15789. Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</a></li><li style="margin-bottom:5px;"><a href="how-a-19th-century-farmer-photographed-the-first-ever-snowflake-16876.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16876. How a 19th-Century Farmer Photographed the First-Ever Snowflake</a></li><li style="margin-bottom:5px;"><a href="the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-16096.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16096. The U-2 Dragon Lady Flies Above 70,000 Feet &amp; Pilots Wear Spacesuits To Survive</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

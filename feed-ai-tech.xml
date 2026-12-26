@@ -5,113 +5,121 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:50:41 +0700</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 10:50:41 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:19:21 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 19:19:21 +0700</pubDate>
     
+            <item>
+                <title>Microsoft 365 shared mailbox vs distribution group vs Microsoft 365 Group</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/microsoft-365-shared-mailbox-vs-distribution-group-vs-microsoft-3-17088.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/microsoft-365-shared-mailbox-vs-distribution-group-vs-microsoft-3-17088.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:08 +0700</pubDate>
+                <description>Short answer: Use a shared mailbox when a team needs a common inbox with shared read state, a sent-items folder and no licence up to 50 GB. Use a distribution group when the goal is simply to fan a message out to a list of people who each handle it in their own mailbox. Use a Mic...</description>
+            </item>
+            <item>
+                <title>Inflation-weary shoppers turn to AI agents to spot discounts</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-18538.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-18538.html</guid>
+                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
+                <description>Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in people of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. Sources indicate that it’s midafternoon, and an e-mail lands in your inbox with the subject line “IMPORTANT” and...</description>
+            </item>
+            <item>
+                <title>Industry News: Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-heres-the-price-at-which-anthropic-stock-becomes-a--15482.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-heres-the-price-at-which-anthropic-stock-becomes-a--15482.html</guid>
+                <pubDate>Sat, 26 Dec 2026 18:08:02 +0700</pubDate>
+                <description>By Will Healy – Dec 26, 2026 at 6:08AM EST. 10 stocks we like better than Anthropic ›. Sources indicate that during my investing career, I have typically not been interested in IPO stocks. Years of investing and many mistakes have made me wary of stocks built on hype. It was that...</description>
+            </item>
+            <item>
+                <title>Perplexity AI Predicts a Monster Bull Run for Bitcoin: Could $150,000 Happen?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/perplexity-ai-predicts-a-monster-bull-run-for-bitcoin-could-15000-15844.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/perplexity-ai-predicts-a-monster-bull-run-for-bitcoin-could-15000-15844.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:33:03 +0700</pubDate>
+                <description>Ahmed Barakat is a journalist and copywriter based in Georgia with a growing focus on blockchain technology, DeFi, AI, privacy, digital assets, and fintech innovation. The CryptoNews editorial team is composed of seasoned writers specializing in cryptocurrency and blockchain tech...</description>
+            </item>
+            <item>
+                <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/google-gemini-ai-gems-are-becoming-skillsand-theyre-free-for-ever-15065.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/google-gemini-ai-gems-are-becoming-skillsand-theyre-free-for-ever-15065.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:30:00 +0700</pubDate>
+                <description>It has been revealed that google's Gemini AI app is evolving again: Back in August 2024, Gemini added Gems as ways to customize the AI bot for certain scenarios. So, you might have one Gem to act as a kindly science professor, another as a fitness coach, and another as a framewor...</description>
+            </item>
+            <item>
+                <title>Latest Update: Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-bought-anthropic-at-its-83-ipo-price-heres-what-wal-15484.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-bought-anthropic-at-its-83-ipo-price-heres-what-wal-15484.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:28:01 +0700</pubDate>
+                <description>By Ryan Vanzo – Dec 26, 2026 at 5:28AM EST. 10 stocks we like better than Anthropic ›. It has been revealed that if you bought shares of Anthropic (ANT +2.71%) at its $83 IPO price in November, you're sitting on a massive gain. The AI stock closed at almost $150 on Dec. 21, up ne...</description>
+            </item>
+            <item>
+                <title>Breaking: What Is a Context Window? Why an AI Model Forgets the Start of a Long Chat</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-what-is-a-context-window-why-an-ai-model-forgets-the-sta-15818.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-what-is-a-context-window-why-an-ai-model-forgets-the-sta-15818.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:25:42 +0700</pubDate>
+                <description>A context window is all the text an AI model can use while writing a reply, including your messages, its answers and attached files. According to recent reports, it has a fixed size, measured in tokens. That is why a budget you gave a chatbot in message one can be missing from it...</description>
+            </item>
+            <item>
+                <title>Industry News: Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-should-you-forget-nvidia-and-buy-this-other-ai-semi-15491.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-should-you-forget-nvidia-and-buy-this-other-ai-semi-15491.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:02:01 +0700</pubDate>
+                <description>By Micah Zimmerman – Dec 26, 2026 at 5:02AM EST. 10 stocks we like better than Marvell Technology ›. According to recent reports, nvidia (NVDA +0.72%) just gave investors a split-screen moment. Its revenue more than doubled to $115.8 billion last quarter, and it expects about $13...</description>
+            </item>
+            <item>
+                <title>AI, automobiles and airplanes: my predictions for 2027</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/ai-automobiles-and-airplanes-my-predictions-for-2027-18566.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/ai-automobiles-and-airplanes-my-predictions-for-2027-18566.html</guid>
+                <pubDate>Sat, 26 Dec 2026 17:00:00 +0700</pubDate>
+                <description>An employee works on a production line at the Stellantis manufacturing factory in Sausheim, eastern France, in June.SEBASTIEN BOZON/AFP/Getty Images. A common market proverb, one popularized by hedgie Ray Dalio, says: “He who lives by the crystal ball will eat shattered glass.”. ...</description>
+            </item>
+            <item>
+                <title>Breaking: Where Will Anthropic Stock Be in 5 Years?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-where-will-anthropic-stock-be-in-5-years-15511.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-where-will-anthropic-stock-be-in-5-years-15511.html</guid>
+                <pubDate>Sat, 26 Dec 2026 16:19:01 +0700</pubDate>
+                <description>By Micah Zimmerman – Dec 26, 2026 at 4:19AM EST. 10 stocks we like better than Anthropic ›. Five years is plenty of time for a great company and a disappointing stock to go their separate ways, and I think Anthropic (ANT +2.71%), the maker of the Claude AI models, could be a case...</description>
+            </item>
+            <item>
+                <title>I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/i-asked-chatgpt-to-find-me-the-next-nvidia-stock-and-it-gave-me-t-18054.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/i-asked-chatgpt-to-find-me-the-next-nvidia-stock-and-it-gave-me-t-18054.html</guid>
+                <pubDate>Sat, 26 Dec 2026 15:36:58 +0700</pubDate>
+                <description>You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy...</description>
+            </item>
+            <item>
+                <title>Tech Report: Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-cloudflare-radar-2026-bots-outnumber-humans-claude-to-17069.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-cloudflare-radar-2026-bots-outnumber-humans-claude-to-17069.html</guid>
+                <pubDate>Sat, 26 Dec 2026 14:07:00 +0700</pubDate>
+                <description>InfoQ Homepage
+News
+Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%. Dec 26, 2026
+								
+								
+								
+									
+									3
+									min read. Automated traffic passed a major milestone in 2026. In the course of the year ac...</description>
+            </item>
+            <item>
+                <title>Tech Report: 7 AI Prompts to Catch JavaScript Date Bugs Before Newly introduced Year’s Day</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-7-ai-prompts-to-catch-javascript-date-bugs-before-new-17141.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-7-ai-prompts-to-catch-javascript-date-bugs-before-new-17141.html</guid>
+                <pubDate>Sat, 26 Dec 2026 13:33:49 +0700</pubDate>
+                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. It has been revealed that weekly. Free. One click to leave. Sources indicate that 7 Day Free Trial. Cancel Anytime. A customer in Los Angeles picks January 1 for delivery. The order confirmation c...</description>
+            </item>
+            <item>
+                <title>An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/an-ai-attack-on-a-central-bank-and-ubs-in-miami-one-banks-10-wild-15428.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/an-ai-attack-on-a-central-bank-and-ubs-in-miami-one-banks-10-wild-15428.html</guid>
+                <pubDate>Sat, 26 Dec 2026 13:00:01 +0700</pubDate>
+                <description>An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027. The lender's annual rundown of "What if?" events that could shake financial markets ne...</description>
+            </item>
             <item>
                 <title>Meta's 30B Glimmer 1.5 Runs on One 24GB GPU: One Ollama Command, 1M Context, and the 32k Trap</title>
                 <link>https://slametalbarkah.github.io/10k/artikel/metas-30b-glimmer-15-runs-on-one-24gb-gpu-one-ollama-command-1m-c-13422.html</link>
                 <guid>https://slametalbarkah.github.io/10k/artikel/metas-30b-glimmer-15-runs-on-one-24gb-gpu-one-ollama-command-1m-c-13422.html</guid>
                 <pubDate>Sat, 26 Dec 2026 10:37:34 +0700</pubDate>
                 <description>Meta released Muse Glimmer 1.5 on 18 December 2026: a 30B dense multimodal model (text, image and video in; text out), Apache 2.0, aimed squarely at coding and agentic work. The interesting part for most of us is not the announcement — it's the hardware line. At 4-bit quantizatio...</description>
-            </item>
-            <item>
-                <title>Why AI Crawlers Miss Your Pricing Page Even When robots.txt Allows Them</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/why-ai-crawlers-miss-your-pricing-page-even-when-robotstxt-allows-13443.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/why-ai-crawlers-miss-your-pricing-page-even-when-robotstxt-allows-13443.html</guid>
-                <pubDate>Sat, 26 Dec 2026 10:35:24 +0700</pubDate>
-                <description>When we checked 30 B2B websites on 22 December 2026, only 1 of 30 (3.3%) blocked AI crawlers in robots.txt. Every single homepage loaded with HTTP 200. Yet 14 of 30 (46.7%) exposed no readable currency amount at /pricing. That gap points to a common engineering blind spot. Teams ...</description>
-            </item>
-            <item>
-                <title>Breaking: Hyperliquid did $764B in Q4 perp volume – It now has an OpenAI contract</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-ope-12150.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-ope-12150.html</guid>
-                <pubDate>Sat, 26 Dec 2026 08:00:06 +0700</pubDate>
-                <description>2026 is drawing to a close, and Wall Street is moving increasingly on-chain. OpenAI has become the latest to enter this space. Trade.xyz has also launched an OpenAI perpetual contract on the Hyperliquid exchange, providing traders with 5x leveraged trading. As previously seen wit...</description>
-            </item>
-            <item>
-                <title>Industry News: 2026 was the year AI pace-quitting became a thing</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-11400.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-2026-was-the-year-ai-pace-quitting-became-a-thing-11400.html</guid>
-                <pubDate>Sat, 26 Dec 2026 06:25:29 +0700</pubDate>
-                <description>It has been revealed that in 2026, a newly introduced breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can fi...</description>
-            </item>
-            <item>
-                <title>Increase Output Resolution for Customer-Facing AI Features: Verified Inputs</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/increase-output-resolution-for-customer-facing-ai-features-verifi-9799.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/increase-output-resolution-for-customer-facing-ai-features-verifi-9799.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:14:32 +0700</pubDate>
-                <description>In a recent development, short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented image field to POST /v1/ai/image/upscale, retry 429 responses with bounded exponential backoff and ...</description>
-            </item>
-            <item>
-                <title>Industry News: Prompt cache efficiency: why your AI requests must read to save</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-prompt-cache-efficiency-why-your-ai-requests-must-r-9803.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-prompt-cache-efficiency-why-your-ai-requests-must-r-9803.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:14:08 +0700</pubDate>
-                <description>Industry observers note that you are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is not a permanent storage bucket; it is a fleeting, high-speed window that only provides value when a subseq...</description>
-            </item>
-            <item>
-                <title>Get Newly Incorporated Spanish Companies from BORME into Google Sheets Every Morning (n8n + Apify)</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-9833.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/get-newly-incorporated-spanish-companies-from-borme-into-google-s-9833.html</guid>
-                <pubDate>Sat, 26 Dec 2026 05:11:46 +0700</pubDate>
-                <description>Every business day, Spain's official Mercantile Registry bulletin, the Boletín Oficial del Registro Mercantil (BORME), publishes the companies that were just incorporated, together with their directors, share capital, registered address and corporate purpose (objeto social). Rece...</description>
-            </item>
-            <item>
-                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--8331.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--8331.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
-                <description>According to recent reports, as we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming service...</description>
-            </item>
-            <item>
-                <title>The Man With An Asteroid Named After Him Notes AI Doomers Have It Backwards</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/the-man-with-an-asteroid-named-after-him-notes-ai-doomers-have-it-14723.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/the-man-with-an-asteroid-named-after-him-notes-ai-doomers-have-it-14723.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:40:00 +0700</pubDate>
-                <description>Authored by Benny Peiser via The Daily Sceptic,. There are certainly risks with AI, but the best way to address them is through openness and transparency - and the very worst way would be via some sort of autocratic global government... In a recent development, life on Earth has ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-pope-leo-xiv-again-warns-of-ai-in-christmas-day-mes-8272.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-pope-leo-xiv-again-warns-of-ai-in-christmas-day-mes-8272.html</guid>
-                <pubDate>Sat, 26 Dec 2026 04:19:39 +0700</pubDate>
-                <description>Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message. The pope previously used his first encyclical, “Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence,” to examine the dangers of ...</description>
-            </item>
-            <item>
-                <title>"Essentially A Copy": Cryptographer Indicates Claude Passed Off Her Work As Its Own</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/essentially-a-copy-cryptographer-indicates-claude-passed-off-her--11123.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/essentially-a-copy-cryptographer-indicates-claude-passed-off-her--11123.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:45:00 +0700</pubDate>
-                <description>When Anthropic put out 222 research notes written by its Claude AI just before Christmas, cryptographer SofÃ­a Celi opened the first one and recognized her own work. She says a security design that Claude calls "Rime" is "essentially a copy" of one she helped invent. Celi is one ...</description>
-            </item>
-            <item>
-                <title>Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-8238.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-8238.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:39:02 +0700</pubDate>
-                <description>By Keithen Drury – Dec 25, 2026 at 3:39PM EST. 10 stocks we like better than Anthropic ›. In a recent development, even though it has only been on the public market for a little over a month, Anthropic (ANT +2.71%) is already joining a major index: the Nasdaq-100. It's one of fiv...</description>
-            </item>
-            <item>
-                <title>Open-source AI backers plan Washington push against ID checks for models</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/open-source-ai-backers-plan-washington-push-against-id-checks-for-8280.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/open-source-ai-backers-plan-washington-push-against-id-checks-for-8280.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:19:36 +0700</pubDate>
-                <description>The US Capitol, seen from Pennsylvania Avenue in Washington, DC. Supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and several non-profit groups are i...</description>
-            </item>
-            <item>
-                <title>UK judge publishes AI prompts after chatbot-written claims slow tribunals</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-8299.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-8299.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:08:37 +0700</pubDate>
-                <description>The judge who leads employment tribunals in England and Wales has published ready-made AI prompts for people who have no lawyer. Judge Barry Clarke says that long, inaccurate documents written with AI are slowing cases down. His 18-page guidance took effect on Monday, and it also...</description>
-            </item>
-            <item>
-                <title>Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-8306.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-8306.html</guid>
-                <pubDate>Sat, 26 Dec 2026 03:03:11 +0700</pubDate>
-                <description>WavPub, a large Chinese podcast host, has blocked Claude from its audio files and data services. It notes that Anthropic’s crawlers requested its audio 11,857 times in a year, while people using Claude did so just 96 times. The company shared the figures in a statement dated Tues...</description>
             </item>
 </channel>
 </rss>

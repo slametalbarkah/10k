@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood vs Rust: What Ownership Looks Like Without 'a</title>
+    <meta name="description" content="In a recent development, &quot;it's only the type checker 'blood check' which is super fast. Actual code builds are often much slower than Rust.&quot;. Sources indic">
+    <meta name="keywords" content="blood, rust, ownership, looks, like, without">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Blood vs Rust: What Ownership Looks Like Without 'a">
+    <meta property="og:description" content="In a recent development, &quot;it's only the type checker 'blood check' which is super fast. Actual code builds are often much slower than Rust.&quot;. Sources indic">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ffiles.catbox.moe%2Fpu9mdz.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:08:12+07:00">
+    <meta name="pubdate" content="2026-12-26T19:00:57+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Blood vs Rust: What Ownership Looks Like Without 'a", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ffiles.catbox.moe%2Fpu9mdz.webp"], "datePublished": "2026-12-26T19:00:57+07:00", "dateModified": "2026-12-26T19:08:12+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Blood vs Rust: What Ownership Looks Like Without 'a", "item": "https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Blood vs Rust: What Ownership Looks Like Without 'a?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, \"it's only the type checker 'blood check' which is super fast. Actual code builds are often much slower than Rust.\"."}}, {"@type": "Question", "name": "What are the key details about Blood vs Rust: What Ownership Looks Like Without 'a?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that that is oofbey in the Hacker News thread on Blood. He measured a leaf body edit in their 1M-line benchmark at 12.8x slower than Rust: 9.5s against 0.7s."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-26T19:00:57+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:08:12+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blood vs Rust: What Ownership Looks Like Without 'a">
+    <meta name="twitter:description" content="In a recent development, &quot;it's only the type checker 'blood check' which is super fast. Actual code builds are often much slower than Rust.&quot;. Sources indic">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ffiles.catbox.moe%2Fpu9mdz.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Blood vs Rust: What Ownership Looks Like Without 'a</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-26T19:00:57+07:00">26 Dec 2026, 19:00 (18 mins ago)</time> &bull; ⏱️ 6 min read (1247 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Blood vs Rust: What Ownership Looks Like Without 'a%20https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Blood vs Rust: What Ownership Looks Like Without 'a&url=https://slametalbarkah.github.io/10k/artikel/blood-vs-rust-what-ownership-looks-like-without-a-17058.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, "it's only the type checker 'blood check' which is super fast.</li><li style='margin-bottom:6px;'>Sources indicate that that is oofbey in the Hacker News thread on Blood.</li><li style='margin-bottom:6px;'>According to recent reports, both claims fit.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-17058"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-17058"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-17058"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Blood vs Rust: What Ownership Looks Like Without 'a" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ffiles.catbox.moe%2Fpu9mdz.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-17058">In a recent development, "it's only the type checker 'blood check' which is super fast. Actual code builds are often much slower than Rust.".</p>
+<p>Sources indicate that that is oofbey in the Hacker News thread on Blood. He measured a leaf body edit in their 1M-line benchmark at 12.8x slower than Rust: 9.5s against 0.7s.</p>
+<p>According to recent reports, both claims fit. They describe different loops.</p>
+<p>According to recent reports, blood is a systems language with Rust's bargain: no garbage collector, ownership checked at compile time, native and WebAssembly output. The borrow checker exists, just not in the signature. It infers where a borrow came from instead of asking you to name a region.</p>
+<p>The repo is anomalyco/blood, MIT, created Dec 12, 2026. Its README promises "no garbage collector and no lifetime parameters." GitHub labels it C; compiler/ and std/ are written in Blood.</p>
+<p>In a recent development, five releases shipped between Dec 22 and Dec 25, each saying early pre-alpha with no backward compatibility before 1.0. As of Dec 26: 12,644 stars, 468 forks, 2,609 open issues.</p>
+<p>i covered the launch on Dec 24 (the launch piece). This is the Rust comparison.</p>
+<p>The site's first example carries the summary. Blood reads fn longer(x: str, y: str) -&gt; view str, and the body picks the longer input. Rust needs fn longer&lt;'a&gt;(x: &amp;'a str, y: &amp;'a str) -&gt; &amp;'a str for the same body.</p>
+<p>view str is a read-only borrow. The compiler traces where it came from, which the docs call origins. Then move name fails with "cannot mutate or move name while view best borrows it".</p>
+<p>The vocabulary is small. An owner frees, a view borrows, a holder keeps a view alive until its last use. At call sites, x: T borrows, mut x: T borrows exclusively, and move x: T transfers.</p>
+<p>Under it sit 14 numbered refusal rules and codes such as use_after_move, live_view, and view_escapes.</p>
+<p>Blood returns view str; Rust writes 'a on both inputs and the return. Source: blood-lang.org.</p>
+<p>The layout follows. A 64-bit buf is 24 bytes for pointer, length, and capacity. Box is 8 bytes, and str is 24 bytes with up to 23 inline. No hidden refcounts or copy-on-write.</p>
+<p>Recent findings suggest that linear types cover the sharp end. std.os.Fd, DirFd, Task, Shared, and kv.KvDb are consumed once or fail with linear_not_consumed. defer and errdefer unwind on structured exits.</p>
+<p>It has been revealed that the bill for fewer annotations is fewer tools: no dyn, no associated types, no generic trait methods. You use an enum, a  bound, or a service with a layer. There is no String, no as cast, no operator overloading, no Map.iter(). Closures are second-class and cannot name failures.</p>
+<p>A signature can carry effects and failure: fn f(x: T) -&gt; U needs { S } fails { E }. Services resolve at compile time. provide { std.sys.MemFs } or provide { std.sys.Clock.Fixed } swaps a fake in for a test.</p>
+<p>In a recent development, refinement types cover small contracts. type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12 rejects an out-of-range literal at compile time, and .check validates at runtime.</p>
+<p>Model checking is the larger claim. verify.spec(lock) explores reachable states and prints the shortest path to both doors being open at once.</p>
+<p>Property tests shrink: the page_count(rows) = rows / 25 example takes 535 generated rows down to 1.</p>
+<p>Concurrency has its own words. scope, fork, all, race, with_timeout, par_map, Mutex inline with no heap, linear Channel. @derive(std.Json) and @derive(http.Api) generate codecs and routes.</p>
+<p>Industry observers note that on the SIMD page, a std.simd.u8x32.splat(b) loop compiles to an AVX2 vpcmpeqb loop with the bounds check hoisted. Rust needs std::arch::x86_64::* and _mm256_loadu_si256 inside unsafe. data.contains(&amp;b) is the safe alternative.</p>
+<p id="sec-mid-17058">Recent findings suggest that the safe Blood loop against Rust's unsafe version. Source: blood-lang.org.</p>
+<p>The vendor numbers are specific. Blood claims 2.37x over ripgrep on a 50 MB log, 36.3 ms against 86.2 ms, and 2.09x on whole-folder word count. It claims 1.49x on code-word search, 15x over jq on 15 MB of JSON, and 1.42x over simdjson. Then 1.38x over libdeflate, 1.40x over fast_float, 1.23x over libjpeg-turbo.</p>
+<p>Sources indicate that size is 25 to 27% smaller than the Rust build after gzip, per the README. The site says 1.36x smaller for one wasm module. The Rust half is a release build with fat LTO and +simd128 over aho-corasick, serde_json, blake3, and sha2. The wasm/bench README says speed numbers are left out until they are remeasured.</p>
+<p>Then the reverse claim. The 12.8x leaf-edit figure is a commenter's measurement, not a vendor number. Another commenter called the video's speed claims "very deceptive" and stated faster-than-Rust is something he does not buy.</p>
+<p>Blood's own scheduler-eval README lists the rows its scheduler loses and one that never finishes.</p>
+<p>No independent benchmark exists yet, and no third-party review either.</p>
+<p>According to recent reports, the 12.8x leaf-edit claim, by oofbey. Source: news.ycombinator.com.</p>
+<p>Industry observers note that A signature states what a function needs and how it fails before an agent reads the body. Errors arrive as codes like untyped_literal, live_view, and integer_overflow.</p>
+<p>In Blood's own 3.6 million lines, a one-line change checks in about 0.2 seconds. blood check reuses earlier results. blood test skips tests that cannot have changed.</p>
+<p>0.2 seconds for a check is not 0.2 seconds for a build.</p>
+<p>It has been revealed that the repo ships skills/blood/SKILL.md with a Write/Not table: let i: u64 = 0; i += 1 not let mut; for i in 0..n not range patterns; xs.filter { x =&gt; x.ok } not |x|. And blood guide prints the rules on one screen.</p>
+<p>Against that, Rust hands an agent 'a annotations, borrow-checker errors that can force design changes, and unsafe for the SIMD case. That is reasoning from documented properties, not a measured study. i have not run an agent on both.</p>
+<p>According to recent reports, the Write/Not table in skills/blood/SKILL.md. Source: github.com/anomalyco/blood.</p>
+<p>It has been revealed that blood's SECURITY.md says the ownership checker "is early pre-alpha and still accepts some unsafe programs." Crypto and TLS are unaudited, including pkg/tls, pkg/jwt, pkg/bls, pkg/kzg, and pkg/secp256k1. Windows is experimental, and musl is unsupported.</p>
+<p>It has been revealed that contracts are runtime checks, not proofs. std.Map has a predictable hash, so untrusted keys want std.SecureMap. caps is not a sandbox.</p>
+<p>A .blood/ cache from a repo you do not trust should be deleted.</p>
+<p>If you need production TLS, stay on Rust.</p>
+<p>The people who should try it: a greenfield CLI, a log tool, a local UI, or a team whose bottleneck is the check loop.</p>
+<p>Industry observers note that would i switch today? Not for anything i need to ship. And i would start a greenfield tool in it tomorrow, if the tool needed no TLS and no dyn.</p>
+<p>Recent findings suggest that 0.2 seconds for a check against 9.5 seconds for a build Rust finishes in 0.7. Both are true. Neither decides anything alone.</p>
+<p>Sources indicate that what decides it is which loop your day runs in. If your day is edit, check, test, edit, Blood is aimed at you. If it ends with a release someone signs off on, wait.</p>
+<p id="sec-end-17058">According to recent reports, the interesting part is not that Blood claims to be faster than Rust. It is that several Rust pain points became type-level features. The price is stability and a crate supply. i have not shipped anything in Blood yet, and that is the part i cannot argue away.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="cloudflare-infire-is-a-rust-inference-engine-designed-for-more-ef-17062.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</a></li><li><a href="att-vs-t-mobile-unlimited-looks-compared-15074.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AT&amp;T vs. T-Mobile: Unlimited Looks Compared</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/dishant0406/blood-vs-rust-what-ownership-looks-like-without-a-29ec" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="pokmon-winds-waves-starter-evolution-clues-leaked-15551.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #15551. Pokémon Winds &amp; Waves Starter Evolution Clues Leaked</a></div>
+        <div><a href="breaking-kubernetes-local-development-2026-a-comparison-of-tilt-s-17061.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #17061. Breaking: Kubernetes Local Development 2026: A Comparis &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="if-you-must-vibe-code-here-are-some-projects-wed-like-to-see-17100.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #17100. If you must vibe code, here are some projects we'd like to see
+        </a>
+        
+        <a href="cloudflare-infire-is-a-rust-inference-engine-designed-for-more-ef-17062.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #17062. Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization
+        </a>
+        
+        <a href="should-you-sell-apple-stock-like-warren-buffett-did-15477.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15477. Should You Sell Apple Stock Like Warren Buffett Did?
+        </a>
+        
+        <a href="arsenal-without-bukayo-saka-for-crystal-palace-trip-as-leaders-re-15302.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15302. Arsenal without Bukayo Saka for Crystal Palace trip as leaders return to Selhurst Park
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-how-long-do-you-have-to-return-that-outdoor-gift-a--16643.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16643. Latest Update: How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</a></li><li style="margin-bottom:5px;"><a href="tech-report-i-gave-my-agent-85-kb-of-rules-it-read-388-tokens-17047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17047. Tech Report: I gave my agent 85 kB of rules. It read 388 tokens.</a></li><li style="margin-bottom:5px;"><a href="when-argo-cd-applicationsets-cross-namespace-trust-boundaries-17053.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17053. When Argo CD ApplicationSets cross namespace trust boundaries</a></li><li style="margin-bottom:5px;"><a href="2027-movies-that-could-break-box-office-records-including-avenger-15566.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15566. 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</a></li><li style="margin-bottom:5px;"><a href="industry-news-5-best-disney-tv-demonstrates-of-2026-15559.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15559. Industry News: 5 Best Disney+ TV Demonstrates Of 2026</a></li><li style="margin-bottom:5px;"><a href="pokmon-winds-waves-starter-evolution-clues-leaked-15551.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15551. Pokémon Winds &amp; Waves Starter Evolution Clues Leaked</a></li><li style="margin-bottom:5px;"><a href="blood-vs-rust-what-ownership-looks-like-without-a-17058.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17058. Blood vs Rust: What Ownership Looks Like Without &#x27;a</a></li><li style="margin-bottom:5px;"><a href="breaking-kubernetes-local-development-2026-a-comparison-of-tilt-s-17061.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17061. Breaking: Kubernetes Local Development 2026: A Comparison of Tilt, Skaffold, DevSpace, and Telepresence</a></li><li style="margin-bottom:5px;"><a href="change-woocommerce-add-to-cart-button-text-17070.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17070. Change WooCommerce Add to Cart Button Text</a></li><li style="margin-bottom:5px;"><a href="bitcoin-etf-inflows-return-with-record-short-interest-hanging-ove-15789.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15789. Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</a></li><li style="margin-bottom:5px;"><a href="how-a-19th-century-farmer-photographed-the-first-ever-snowflake-16876.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16876. How a 19th-Century Farmer Photographed the First-Ever Snowflake</a></li><li style="margin-bottom:5px;"><a href="the-u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-16096.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #16096. The U-2 Dragon Lady Flies Above 70,000 Feet &amp; Pilots Wear Spacesuits To Survive</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
