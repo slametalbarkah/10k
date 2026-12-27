@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dav1d 1.6.0 Concorde</title>
+    <meta name="description" content="We just released dav1d 1.6.0, the first release of the Concorde series. For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small">
+    <meta name="keywords" content="concorde">
+    <link rel="canonical" href="https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Dav1d 1.6.0 Concorde">
+    <meta property="og:description" content="We just released dav1d 1.6.0, the first release of the Concorde series. For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small">
+    <meta property="og:image" content="https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-27T19:18:27+07:00">
+    <meta name="pubdate" content="2026-12-27T13:48:48+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Dav1d 1.6.0 Concorde", "image": ["https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png"], "datePublished": "2026-12-27T13:48:48+07:00", "dateModified": "2026-12-27T19:18:27+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/10k/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/10k/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/10k/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Dav1d 1.6.0 Concorde", "item": "https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Dav1d 1.6.0 Concorde?", "acceptedAnswer": {"@type": "Answer", "text": "We just released dav1d 1.6.0, the first release of the Concorde series."}}, {"@type": "Question", "name": "What are the key details about Dav1d 1.6.0 Concorde?", "acceptedAnswer": {"@type": "Answer", "text": "For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small, fast, portable and correct. It is used in VLC, FFmpeg, the browsers, and in a lot of phones."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-27T13:48:48+07:00">
+    <meta property="article:modified_time" content="2026-12-27T19:18:27+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dav1d 1.6.0 Concorde">
+    <meta name="twitter:description" content="We just released dav1d 1.6.0, the first release of the Concorde series. For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small">
+    <meta name="twitter:image" content="https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Dav1d 1.6.0 Concorde</h1>
+        <div class="meta-line">🌐 Source: <strong>Jbkempf</strong> &bull; 📅 <time datetime="2026-12-27T13:48:48+07:00">27 Dec 2026, 13:48 (5 hours ago)</time> &bull; ⏱️ 5 min read (1088 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Dav1d 1.6.0 Concorde%20https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Dav1d 1.6.0 Concorde&url=https://slametalbarkah.github.io/10k/artikel/dav1d-160-concorde-26725.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>We just released dav1d 1.6.0, the first release of the Concorde series.</li><li style='margin-bottom:6px;'>For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small, fast, portable and correct.</li><li style='margin-bottom:6px;'>Yes, the series is named after the plane.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-26725"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-26725"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-26725"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Dav1d 1.6.0 Concorde" loading="lazy" src="https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-26725">We just released dav1d 1.6.0, the first release of the Concorde series.</p>
+<p>For those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small, fast, portable and correct. It is used in VLC, FFmpeg, the browsers, and in a lot of phones.</p>
+<p>Yes, the series is named after the plane. After Road Runner and Sonic, we could not find a faster animal. :D.</p>
+<p>Recent findings suggest that less than a month ago, 1.5.5 was mostly about assembly. This one is mostly about C, and notably about threading: 137 commits, from 8 contributors, and more than 100 of those are from Henrik Gramner.</p>
+<p>A bit of history first. At the beginning, dav1d had 3 different ways of using threads: on the frames, on the tiles and on the filters, and you had to tune them yourself. In 1.0, we merged all that in one single pool: every frame is cut in a lot of small tasks, and the threads take the next one that is ready. You give the number of threads, and that’s all.</p>
+<p>This works very well, except for one thing.</p>
+<p>In 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.</p>
+<p>In a recent development, with 4 threads, nobody cares. With 64, the threads spend a lot of their time fighting for the same lock.</p>
+<p>It has been revealed that in 1.6.0, Henrik reworked the scheduler to be mostly lock-free. We only wake up a thread when there is some work for it, the pending tasks are in a lock-free stack, the mutex per frame is gone, and the memory ordering is explicit everywhere.</p>
+<p>With 64 threads, this gives 20 times fewer context switches.</p>
+<p>And is it faster? This is the decoding speed on a 1080p clip, before and after the newly introduced scheduler:.</p>
+<p>Decoding speed by number of threads, before and after the latest scheduler.</p>
+<p>Recent findings suggest that before, the speed almost stopped growing after 12 threads, and went down after 32. Now, it keeps growing, and it never goes down.</p>
+<p>Recent findings suggest that with 32 threads, this is about 12% faster. With 64, about 40% faster. And if you only have 4 or 8 threads, you still get 2 to 3%, for free.</p>
+<p>Victorien Le Couviour--Tuffet, who wrote the thread pool of 1.0 with Ronald, also simplified the way the frames are tracked, and fixed the order in which they are scheduled.</p>
+<p>We also moved some work around.</p>
+<p>With frame threading, a frame is decoded in two passes. The first one is the entropy decoding: reading the bits, to know what is in every block. The second one is the reconstruction: creating the pixels.</p>
+<p>It has been revealed that the second pass can run on many frames at the same time. But the first one needs the result of the previous frame, so it is almost serial, and this is the bottleneck. And this is where we were creating the masks of the loop filter, for no good reason. In 1.6.0, they are created in the second pass:.</p>
+<p>The loop filter masks move from the first pass to the second one.</p>
+<p id="sec-mid-26725">The next frame can start earlier. This is a small change in the code, but the more cores you have, the more it matters.</p>
+<p>We also fixed a few rare bugs in the scheduling, that could stall or deadlock the decoder. Those were not fun to find.</p>
+<p>With frame threading, we need to keep the information of every block between the two passes. Until now, we kept one full structure for every 4x4 block, even when one block was covering a large part of the picture. Not very smart.</p>
+<p>It has been revealed that now, the blocks are packed one after the other, in 8, 16 or 24 bytes, and this buffer is 4 times smaller. The palettes, the loop filter levels and the CDFs also got their diet.</p>
+<p>Most of the memory is still the pictures themselves, so don’t expect miracles. But Henrik measured between 6% and 17% less memory in 1080p:.</p>
+<p>Peak memory saved with frame threading, by resolution.</p>
+<p>And less memory means fewer cache misses, so this is also 2 to 3% faster, on a Ryzen 7950X.</p>
+<p>It has been revealed that on x86, Ronald S. Bultje removed the gathers from the AVX2 film grain. They are slow on many CPUs, so slow that our AVX2 code was slower than the SSSE3 one! With simple loads, those functions are now around 2 to 3 times faster. Timothy Herchen optimized the computation of the inter masks and the palettes, and removed some stalls in the entropy decoder.</p>
+<p>On ARM64, Arpad Panyik made the film grain a lot faster on the massive cores. For the small ones, in 10-bit, the motion compensation now prefetches the reference frames, thanks to Andreas Pastor. This matters a lot on in-order cores, like the Cortex-A53 and A55, which are in a ton of cheap phones and TVs:.</p>
+<p>Decoding time saved in 10-bit, with 4 threads.</p>
+<p>Industry observers note that this is on the full decoding, not on one function. On the big cores, you will not see much of a difference on this one.</p>
+<p>Andreas also made us skip CDEF completely on the frames that don’t use it, and the loop filter when there is no edge to filter.</p>
+<p>Sources indicate that there are a lot of fixes in this release. The main ones:.</p>
+<p>And, after 8 years, the dav1d command line finally has a --help :).</p>
+<p>I wrote that dav1d was in maintenance mode. Well, yes and no. Most of our work is now on dav2d, and what we learn on one is useful for the other. But AV1 will be there for a very long time, so dav1d will be too.</p>
+<p>Most of this release was done by Henrik Gramner. Huge thanks to him, and to Andreas Pastor, Ronald S. Bultje, Victorien Le Couviour--Tuffet, Arpad Panyik, Timothy Herchen and Martin Storsjö.</p>
+<p>The complete list of changes is in the NEWS.</p>
+<p>Enjoy 1.6.0. Patches welcome, as usual. :).</p>
+<p id="sec-end-26725">Industry observers note that note: the decoding speed is from the merge request of the upcoming scheduler, the memory numbers from Henrik’s merge request, and the film grain and ARM ones from the commits of Ronald and Andreas. Your machine will give you different numbers, hopefully better ones: try it, and tell us!</p>
+<p style="margin-top: 25px;">
+<a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="did-ripple-ceo-brad-garlinghouse-just-pass-a-lie-detector-test-on-29164.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #29164. Did Ripple CEO Brad Garlinghouse Just Pass a Lie Detect</a></div>
+        <div><a href="industry-news-stryker-what-is-mutation-testing-26797.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #26797. Industry News: Stryker – What is mutation testing? &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-modders-break-windows-11s-unbreakable-cpu-requireme-28340.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #28340. Latest Update: Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs
+        </a>
+        
+        <a href="payday-2s-h3h3-character-pack-might-be-the-worst-christmas-gift-26817.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #26817. Payday 2's H3H3 Character Pack Might Be The Worst Christmas Gift
+        </a>
+        
+        <a href="tech-report-xrp-price-closes-above-080-again-on-72-less-spot-volu-26984.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #26984. Tech Report: XRP Price Closes Above $0.80 Again on 72% Less Spot Volume
+        </a>
+        
+        <a href="500-hp-v10-bmw-m5s-are-cheaper-than-hyundai-venues-how-good-of-a--27162.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #27162. 500-HP V10 BMW M5s Are Cheaper Than Hyundai Venues — How Good Of A Mechanic Are You?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-modders-break-windows-11s-unbreakable-cpu-requireme-28340.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #28340. Latest Update: Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs</a></li><li style="margin-bottom:5px;"><a href="payday-2s-h3h3-character-pack-might-be-the-worst-christmas-gift-26817.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26817. Payday 2&#x27;s H3H3 Character Pack Might Be The Worst Christmas Gift</a></li><li style="margin-bottom:5px;"><a href="tech-report-xrp-price-closes-above-080-again-on-72-less-spot-volu-26984.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26984. Tech Report: XRP Price Closes Above $0.80 Again on 72% Less Spot Volume</a></li><li style="margin-bottom:5px;"><a href="500-hp-v10-bmw-m5s-are-cheaper-than-hyundai-venues-how-good-of-a--27162.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #27162. 500-HP V10 BMW M5s Are Cheaper Than Hyundai Venues — How Good Of A Mechanic Are You?</a></li><li style="margin-bottom:5px;"><a href="i-love-how-emily-in-paris-ended-for-emily-but-im-even-more-thrill-26768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26768. I Love How Emily In Paris Ended For Emily, But I’m Even More Thrilled About Someone Else</a></li><li style="margin-bottom:5px;"><a href="lido-is-moving-259596-eth-after-a-security-incident-who-covers-mi-26955.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26955. Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?</a></li><li style="margin-bottom:5px;"><a href="industry-news-american-airlines-uses-tiny-plates-to-make-airport--27273.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #27273. Industry News: American Airlines Uses Tiny Plates To Make Airport Lounge Guests Eat Less — It’s Making A Mess Instead [Roundup]</a></li><li style="margin-bottom:5px;"><a href="breaking-chelsea-xi-vs-coventry-predicted-lineup-confirmed-team-n-26466.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26466. Breaking: Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League today</a></li><li style="margin-bottom:5px;"><a href="latest-update-mauricio-pochettino-drops-double-man-utd-injury-blo-26464.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26464. Latest Update: Mauricio Pochettino drops double Man Utd injury blow ahead of Forest clash</a></li><li style="margin-bottom:5px;"><a href="shane-duffy-makes-derby-county-contract-expiry-date-revelation-am-26539.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26539. Shane Duffy makes Derby County contract expiry date revelation amid ‘love to stay’ admission</a></li><li style="margin-bottom:5px;"><a href="rangers-dismiss-scar-tissue-talk-as-senior-ibrox-voice-explains-w-26465.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26465. Rangers dismiss ‘scar tissue’ talk as senior Ibrox voice explains why McInnes’ squad is built differently</a></li><li style="margin-bottom:5px;"><a href="ncis-new-yorks-secret-connection-to-gibbs-is-getting-difficult-to-26741.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #26741. NCIS: New York&#x27;s Secret Connection To Gibbs Is Getting Difficult To Ignore</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

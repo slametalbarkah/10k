@@ -5,121 +5,113 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:24:32 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 10:24:32 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:36:44 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 19:36:44 +0700</pubDate>
     
             <item>
-                <title>AI-900 Is Retired: How I Would Order AI-901 and Applied Skills as a Beginner</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/ai-900-is-retired-how-i-would-order-ai-901-and-applied-skills-as--24595.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/ai-900-is-retired-how-i-would-order-ai-901-and-applied-skills-as--24595.html</guid>
-                <pubDate>Sun, 27 Dec 2026 10:04:34 +0700</pubDate>
-                <description>Search for "Azure AI fundamentals" today, and many guides, notes, and playlists still point beginners to Exam AI-900. That exam was retired on June 30, 2026, and the current replacement—AI-901—puts heavier weight on Python, APIs, and hands-on implementation in Microsoft Foundry t...</description>
+                <title>What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/what-is-the-best-ai-segment-to-invest-in-for-2027-chips-cloud-com-26651.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/what-is-the-best-ai-segment-to-invest-in-for-2027-chips-cloud-com-26651.html</guid>
+                <pubDate>Sun, 27 Dec 2026 19:00:02 +0700</pubDate>
+                <description>By Geoffrey Seiler – Dec 27, 2026 at 7:00AM EST. 10 stocks we like better than Anthropic ›. It has been revealed that as the calendar flips to 2027, investors have a growing number of options for how to invest in the artificial intelligence (AI) boom. While semiconductor stocks h...</description>
             </item>
             <item>
-                <title>Why does a Claude Code hook silently do nothing, and how does osFoundry show the reason?</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/why-does-a-claude-code-hook-silently-do-nothing-and-how-does-osfo-24610.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/why-does-a-claude-code-hook-silently-do-nothing-and-how-does-osfo-24610.html</guid>
-                <pubDate>Sun, 27 Dec 2026 10:03:03 +0700</pubDate>
-                <description>Symptom: the Claude Code hook is in settings.json, the command it should stop runs anyway, and nothing on screen says why. When Claude Code hooks are not working, the useful first question is whether there was a message. A hook that failed loudly and a hook that failed in silence...</description>
+                <title>Canada wants a new police force to fight AI-driven financial crimes. Will it help solve our 'dirty money' problem?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crim-29718.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crim-29718.html</guid>
+                <pubDate>Sun, 27 Dec 2026 19:00:00 +0700</pubDate>
+                <description>Bill C-29, also known as the Financial Crimes Agency Act, aims to create what amounts to a fresh police force that would focus strictly on crimes committed in cyberspace. Should the RCMP be expected to patrol remote stretches of highway — and also the rapidly changing frontiers o...</description>
             </item>
             <item>
-                <title>Tech Report: Claude Code Bash Output Limit: 5,536 of 6,674 Files Never Opened</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-claude-code-bash-output-limit-5536-of-6674-files-neve-24615.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-claude-code-bash-output-limit-5536-of-6674-files-neve-24615.html</guid>
-                <pubDate>Sun, 27 Dec 2026 10:02:27 +0700</pubDate>
-                <description>Recent findings suggest that I printed the letter a 30,000 times in Claude Code. The model got all 30,000. Industry observers note that I printed it 30,001 times. The model got the first 2KB and a file path. That is the Claude Code Bash output limit, and it isn't a trim. It's a c...</description>
+                <title>Porcelain: poker with AI</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/porcelain-poker-with-ai-28226.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/porcelain-poker-with-ai-28226.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:55:23 +0700</pubDate>
+                <description>This is a submission for the Presage SmartSpectra SDK Challenge: Round Two. It has been revealed that online poker has cards, chips and betting. What it usually doesn't have is the person across the table, looking at you a little too long after you bet. According to recent report...</description>
             </item>
             <item>
-                <title>Zero-Leak Browser Debugging for AI Coding Agents: Local stdio MCP &amp; 3-Layer Secret Redaction in Zero-Dep Node.js</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/zero-leak-browser-debugging-for-ai-coding-agents-local-stdio-mcp--24619.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/zero-leak-browser-debugging-for-ai-coding-agents-local-stdio-mcp--24619.html</guid>
-                <pubDate>Sun, 27 Dec 2026 10:02:20 +0700</pubDate>
-                <description>When a frontend bug hits staging or production, AI coding agents (Claude Desktop, Cursor, VS Code Copilot, Windsurf, Claude Code) can diagnose it in seconds — if they can see the console stack trace, the failing fetch/XMLHttpRequest payload, and the exact React/Vue component sele...</description>
+                <title>Paribu Hack Report Reveals How AI Helped Attackers Steal $13.6M</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/paribu-hack-report-reveals-how-ai-helped-attackers-steal-136m-29153.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/paribu-hack-report-reveals-how-ai-helped-attackers-steal-136m-29153.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:50:05 +0700</pubDate>
+                <description>Paribu has released preliminary findings into its December 22 hot wallet exploit, revealing how attackers allegedly used advanced artificial intelligence. The attackers stole approximately $13.58 million through 39 unauthorized transactions. It has been revealed that paribu CEO Y...</description>
             </item>
             <item>
-                <title>Building a Year of the Goat 2027 seal generator: seal script in the browser without AI</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/building-a-year-of-the-goat-2027-seal-generator-seal-script-in-th-24630.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/building-a-year-of-the-goat-2027-seal-generator-seal-script-in-th-24630.html</guid>
-                <pubDate>Sun, 27 Dec 2026 10:01:04 +0700</pubDate>
-                <description>According to recent reports, I'm the developer of YinSeal, a small web tool that turns a name written in English or Chinese into a Chinese seal in seal script. If you search for year of the goat 2027, the page you land on is one of the seasonal entry points into the same generato...</description>
+                <title>Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-probl-28265.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-probl-28265.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:41:00 +0700</pubDate>
+                <description>Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry. It has been revealed that the 39th International Conference for High Performance Computing, Networking, Storage, and Analysis – aka SC26 – in Chicago in November pulled in a fin...</description>
             </item>
             <item>
-                <title>Industry News: 9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-9-free-local-ai-tools-for-model-fit-gpu-costs-and-l-24687.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-9-free-local-ai-tools-for-model-fit-gpu-costs-and-l-24687.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:10:01 +0700</pubDate>
-                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. In a recent development, weekly. Free. One click to leave. It has been revealed that 7 Day Free Trial. Cancel Anytime. Can you run a 14B model on a 16 GiB Mac? One Q4_K_M download of Qwen2.5 14B I...</description>
+                <title>AI Agent Reliability: Error Budgets &amp; Two-Tier SLOs</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/ai-agent-reliability-error-budgets-two-tier-slos-28236.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/ai-agent-reliability-error-budgets-two-tier-slos-28236.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:30:00 +0700</pubDate>
+                <description>Originally published at TriqFlow by Deepak Bagada — Discover. Build. Automate. An AI agent that passes 95% of unit tests in CI can still burn through 10x its expected token budget or silently corrupt a CRM record by step 6 in production. Traditional software testing relies on det...</description>
             </item>
             <item>
-                <title>Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/heres-what-500-invested-in-anthropic-stock-could-be-worth-by-the--23011.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/heres-what-500-invested-in-anthropic-stock-could-be-worth-by-the--23011.html</guid>
-                <pubDate>Sun, 27 Dec 2026 09:00:02 +0700</pubDate>
-                <description>By Will Ebiefung – Dec 26, 2026 at 9:00PM EST. 10 stocks we like better than Anthropic ›. In a recent development, generative artificial intelligence (AI) is arguably the most exciting technological development of this generation. And few companies offer as much targeted exposure...</description>
+                <title>AI agents killed the software seat’s dominance. Now someone has to define “resolved”</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/ai-agents-killed-the-software-seats-dominance-now-someone-has-to--27071.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/ai-agents-killed-the-software-seats-dominance-now-someone-has-to--27071.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:30:00 +0700</pubDate>
+                <description>On September 10, Salesforce completed its $3.6 billion acquisition of Fin. Until this year, the manufacturer was called Intercom and sold customer-service software by the seat, like most of the industry. It renamed itself after its AI agent, which it bills at $0.99 for each custo...</description>
             </item>
             <item>
-                <title>Prediction: Anthropic Stock Will Underperform the S&amp;P 500 in 2027. Here's Why.</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/prediction-anthropic-stock-will-underperform-the-sp-500-in-2027-h-23020.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/prediction-anthropic-stock-will-underperform-the-sp-500-in-2027-h-23020.html</guid>
-                <pubDate>Sun, 27 Dec 2026 07:33:02 +0700</pubDate>
-                <description>By Micah Zimmerman – Dec 26, 2026 at 7:33PM EST. 10 stocks we like better than Anthropic ›. Recent findings suggest that betting against Anthropic (ANT +2.71%) feels a little like betting against gravity. The Claude maker grew third-quarter revenue to $17 billion, up from $1.4 bi...</description>
+                <title>Industry News: 100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-100-of-wall-street-analysts-agree-this-ai-stock-is--26667.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-100-of-wall-street-analysts-agree-this-ai-stock-is--26667.html</guid>
+                <pubDate>Sun, 27 Dec 2026 18:20:02 +0700</pubDate>
+                <description>By Adam Levy – Dec 27, 2026 at 6:20AM EST. 10 stocks we like better than Arista Networks ›. Industry observers note that the artificial intelligence industry has been hit by a wave of uncertainty over the last few months. From potential financing challenges to regulatory hurdles ...</description>
             </item>
             <item>
-                <title>Amazon.com Inc. (AMZN) Stock: Rises as Meta and OpenAI Talks Signal Major AI Commerce Shift</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/amazoncom-inc-amzn-stock-rises-as-meta-and-openai-talks-signal-ma-25533.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/amazoncom-inc-amzn-stock-rises-as-meta-and-openai-talks-signal-ma-25533.html</guid>
-                <pubDate>Sun, 27 Dec 2026 05:37:02 +0700</pubDate>
-                <description>Industry observers note that amazon.com Inc. (AMZN) is exploring partnerships with Meta and OpenAI to integrate external artificial intelligence agents into its online marketplace. The discussions mark a potential change in Amazon’s strategy after more than a year of restricting ...</description>
+                <title>Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/nvidia-vs-anthropic-a-10000-investment-in-this-stock-will-be-wort-26684.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/nvidia-vs-anthropic-a-10000-investment-in-this-stock-will-be-wort-26684.html</guid>
+                <pubDate>Sun, 27 Dec 2026 17:41:02 +0700</pubDate>
+                <description>By Geoffrey Seiler – Dec 27, 2026 at 5:41AM EST. 10 stocks we like better than Nvidia ›. Industry observers note that two of the most popular artificial intelligence stocks on investors' radars entering 2027 are beaten-down chipmaker Nvidia (NVDA +0.72%) and frontier AI lab Anthr...</description>
             </item>
             <item>
-                <title>A protocol for malleable software</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/a-protocol-for-malleable-software-24713.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/a-protocol-for-malleable-software-24713.html</guid>
-                <pubDate>Sun, 27 Dec 2026 05:17:47 +0700</pubDate>
-                <description>When Val Town started winding down, one of my coworkers Charlie wondered where we'd host all of our apps. I got us on Cloudflare and GitHub. We like it a lot. But there was definitely something missing. There's an emerging space of collaborative malleable software: Pi Roam, Imbue...</description>
+                <title>Meet the fossil museum director who sued the government over a $4,266 tariff bill on his robot dinosaurs: ‘You have a duty to fight’</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/meet-the-fossil-museum-director-who-sued-the-government-over-a-42-27094.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/meet-the-fossil-museum-director-who-sued-the-government-over-a-42-27094.html</guid>
+                <pubDate>Sun, 27 Dec 2026 17:30:00 +0700</pubDate>
+                <description>Walter Stein knows the math on his tariff fight is less than ideal. His fossil museum in Belle Fourche, S.D., a town of about 5,800, sued the government to get back $4,266 in tariffs on its robot dinosaurs, and it’s on the hook for roughly $1,400 in court and legal fees. “We were...</description>
             </item>
             <item>
-                <title>Scientists Created 22 Virtual Universes To Test AI’s Scientific Abilities</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/scientists-created-22-virtual-universes-to-test-ais-scientific-ab-23762.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/scientists-created-22-virtual-universes-to-test-ais-scientific-ab-23762.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:51:15 +0700</pubDate>
-                <description>What happens when artificial intelligence encounters a universe governed by unfamiliar laws of physics? To find out, researchers created 22 simulated worlds and challenged AI models to uncover the fundamental forces and principles that govern them through experimentation. Recent ...</description>
+                <title>This 27-year-old Gen Z founder says AI companies are paying him up to $10,000 for handmade art—and they find him on LinkedIn</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/this-27-year-old-gen-z-founder-says-ai-companies-are-paying-him-u-27109.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/this-27-year-old-gen-z-founder-says-ai-companies-are-paying-him-u-27109.html</guid>
+                <pubDate>Sun, 27 Dec 2026 17:00:00 +0700</pubDate>
+                <description>Casey Rickey makes art by hand: mixed-media collage, crated, shipped, and hung on office walls. Lately, he remarked, some of his clients are AI companies. Industry observers note that they found him on LinkedIn, he told Fortune. In July, the platform added a “seems like AI slop” ...</description>
             </item>
             <item>
-                <title>Nursing home software PointClickCare confirms a security incident</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-23068.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/nursing-home-software-pointclickcare-confirms-a-security-incident-23068.html</guid>
-                <pubDate>Sun, 27 Dec 2026 04:14:19 +0700</pubDate>
-                <description>PointClickCare has confirmed that a security incident is behind the outage of its nursing home software. The company switched the platform off on Christmas Day. On Saturday, it said it was bringing it back in phases, according to its status page. Many nursing homes in the US and ...</description>
+                <title>Become a more discerning AI user in 2027 with this $27.97 tool</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/become-a-more-discerning-ai-user-in-2027-with-this-2797-tool-26236.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/become-a-more-discerning-ai-user-in-2027-with-this-2797-tool-26236.html</guid>
+                <pubDate>Sun, 27 Dec 2026 17:00:00 +0700</pubDate>
+                <description>In a recent development, TL;DR: Get multiple AI perspectives with the AskAnyModel AI Pro Initiative: Lifetime Subscription, which features side-by-side comparisons of up to six model responses for $27.97 (reg. $499) with code GET12 through January 3. Industry observers note that ...</description>
             </item>
             <item>
-                <title>Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a Latest Position in This AI Chip Stock Instead</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-19225.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-buildin-19225.html</guid>
-                <pubDate>Sun, 27 Dec 2026 03:30:02 +0700</pubDate>
-                <description>By Adam Levy – Dec 26, 2026 at 3:30PM EST. 10 stocks we like better than Broadcom ›. Sources indicate that michael Burry surprised investors when he disclosed that he had closed his bearish put options on Nvidia (NVDA +0.72%) and bought long-dated out-of-the-money call options on...</description>
+                <title>SK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-system-28222.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-system-28222.html</guid>
+                <pubDate>Sun, 27 Dec 2026 16:30:02 +0700</pubDate>
+                <description>SK hynix has started early mass production of HBM4E, its next-generation DRAM for AI systems, after completing development. The December 27, 2026 announcement makes an 8-High 32GB stack the first production version; early output will supply production-grade units to multiple glob...</description>
             </item>
             <item>
-                <title>Netflix at QCon AI NY 2026: One Infrastructure, Every Model</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model-20947.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model-20947.html</guid>
-                <pubDate>Sun, 27 Dec 2026 03:19:00 +0700</pubDate>
-                <description>InfoQ Homepage
-News
-Netflix at QCon AI NY 2026: One Infrastructure, Every Model. Dec 26, 2026
-								
-								
-								
-									
-									4
-									min read. Recent findings suggest that at QCon AI New York 2026, Rajat Shah and Fan Yang, staff software engineers on Netflix's A...</description>
+                <title>Industry News: State agency confirms collapse at Nscale’s data centre site for Anthropic</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-state-agency-confirms-collapse-at-nscales-data-cent-26728.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-state-agency-confirms-collapse-at-nscales-data-cent-26728.html</guid>
+                <pubDate>Sun, 27 Dec 2026 16:07:53 +0700</pubDate>
+                <description>Nscale’s data centre construction site near Narvik, Norway. Industry observers note that A US state agency has confirmed a structural collapse at the data centre site that Nscale is building for Anthropic. It happened in early December, days before the British AI cloud company pa...</description>
             </item>
             <item>
-                <title>Microsoft Edge has a built-in feature that can read your articles out loud</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-18715.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-18715.html</guid>
-                <pubDate>Sun, 27 Dec 2026 03:00:00 +0700</pubDate>
-                <description>Keep your mind busy while you're exercising or cleaning the house. Reading long articles or research papers online can consume a good chunk of your time and attention. Reading is also one of those activities that don't support multitasking. On the other hand, listening to the sam...</description>
+                <title>Industry News: Canadian Army testing use of robot dogs for bomb disposal</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/industry-news-canadian-army-testing-use-of-robot-dogs-for-bomb-di-29689.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/industry-news-canadian-army-testing-use-of-robot-dogs-for-bomb-di-29689.html</guid>
+                <pubDate>Sun, 27 Dec 2026 16:00:00 +0700</pubDate>
+                <description>'Spot' the autonomous quadruped robot in action at CFB Gagetown. Hunters and their dogs frequent the woods in Central Latest Brunswick in the fall, but Spot the robot dog shows it has different skills than a well-bred retriever or beagle. It all starts on a dirt road, a light arm...</description>
             </item>
 </channel>
 </rss>

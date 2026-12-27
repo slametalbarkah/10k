@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/10k/feed.json",
   "items": [
     {
-      "id": "24595",
-      "url": "https://slametalbarkah.github.io/10k/artikel/ai-900-is-retired-how-i-would-order-ai-901-and-applied-skills-as--24595.html",
-      "title": "AI-900 Is Retired: How I Would Order AI-901 and Applied Skills as a Beginner",
-      "content_text": "Search for \"Azure AI fundamentals\" today, and many guides, notes, and playlists still point beginners to Exam AI-900. That exam was retired on June 30, 2026, and the current replacement—AI-901—puts heavier weight on Python, APIs, and hands-on implementation in Microsoft Foundry than on memorizing terms. If you are still building foundational skills, stop studying the retired code, practice real tasks through an Applied Skills lab first, and then split your exam prep around the AI-901 blueprint. ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fttlz8ehmfipulk759ofp.png",
-      "date_published": "2026-12-27T10:04:34+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "24599",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-volumetric-weight-billing-rules-turning-carrier-for-24599.html",
-      "title": "Latest Update: Volumetric Weight Billing Rules: Turning Carrier Formulas Into a Checkable Cost Sheet",
-      "content_text": "Shipping calculators hide the assumptions that move your invoice most. For light, bulky ecommerce parcels, carriers bill the greater of actual scale weight and volumetric (dimensional) weight. If you want predictable margins—or clean landed-cost calculations inside an order management tool—you need to model the exact divisor, unit system, rounding step, and box tier on the quote rather than relying on product dimensions from a supplier listing. Recent findings suggest that disclosure: Prepared b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiwhmwp21aqf26u1rj2wl.png",
-      "date_published": "2026-12-27T10:04:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24603",
-      "url": "https://slametalbarkah.github.io/10k/artikel/i-deleted-my-docker-container-why-did-my-data-disappear-24603.html",
-      "title": "I Deleted My Docker Container. Why Did My Data Disappear?",
-      "content_text": "You built an application. It worked perfectly. You removed the Docker container, created a upcoming one, and opened your application again. Probably not. You may simply have stored important data in the wrong place. In a recent development, containers are designed to be replaceable. Data often isn't. Today, let's understand Docker volumes through a practical experiment. When Docker creates a container from an image, it adds a writable layer for that container. Any files created only in this laye",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndqp7iesbyb3hc1lj2ew.png",
-      "date_published": "2026-12-27T10:04:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24610",
-      "url": "https://slametalbarkah.github.io/10k/artikel/why-does-a-claude-code-hook-silently-do-nothing-and-how-does-osfo-24610.html",
-      "title": "Why does a Claude Code hook silently do nothing, and how does osFoundry show the reason?",
-      "content_text": "Symptom: the Claude Code hook is in settings.json, the command it should stop runs anyway, and nothing on screen says why. When Claude Code hooks are not working, the useful first question is whether there was a message. A hook that failed loudly and a hook that failed in silence have different causes, and most lists of fixes mix the two. According to recent reports, to separate them, one working hook was broken in eleven ways and each version was run through a small runner that follows the docu",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvu2kpw827y7g974y1gp3.png",
-      "date_published": "2026-12-27T10:03:03+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "25950",
-      "url": "https://slametalbarkah.github.io/10k/artikel/rap-or-ibr-a-4-step-decision-tree-for-borrowers-leaving-save-paye-25950.html",
-      "title": "RAP Or IBR? A 4-Step Decision Tree For Borrowers Leaving SAVE, PAYE, And ICR In 2027",
-      "content_text": "It has been revealed that millions of federal student loan borrowers are facing a choice that will reshape their monthly payments for years to come. With the SAVE blueprint struck down in court and forbearance ending, borrowers must now pick between two income-driven repayment prepares: the new Repayment Assistance Plan (RAP) and the existing Income-Based Repayment (IBR) plan. According to recent reports, the choice between them can mean hundreds of dollars per month in difference. For borrowers",
-      "image": "https://thecollegeinvestor.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=675%2Cq=85%2Csharpen=1%2Cw=1200/wp-content/uploads/2026/12/rap-or-ibr-decision-tree-featured.png",
-      "date_published": "2026-12-27T10:03:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24615",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-claude-code-bash-output-limit-5536-of-6674-files-neve-24615.html",
-      "title": "Tech Report: Claude Code Bash Output Limit: 5,536 of 6,674 Files Never Opened",
-      "content_text": "Recent findings suggest that I printed the letter a 30,000 times in Claude Code. The model got all 30,000. Industry observers note that I printed it 30,001 times. The model got the first 2KB and a file path. That is the Claude Code Bash output limit, and it isn't a trim. It's a cliff. One extra byte costs you 93% of the output. The rest goes to a file on disk, with a polite note saying where. So I asked the obvious question: does the agent ever open that file? I had a month of my own transcripts",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6s66nq3xaknqpkodghb2.png",
-      "date_published": "2026-12-27T10:02:27+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "24619",
-      "url": "https://slametalbarkah.github.io/10k/artikel/zero-leak-browser-debugging-for-ai-coding-agents-local-stdio-mcp--24619.html",
-      "title": "Zero-Leak Browser Debugging for AI Coding Agents: Local stdio MCP & 3-Layer Secret Redaction in Zero-Dep Node.js",
-      "content_text": "When a frontend bug hits staging or production, AI coding agents (Claude Desktop, Cursor, VS Code Copilot, Windsurf, Claude Code) can diagnose it in seconds — if they can see the console stack trace, the failing fetch/XMLHttpRequest payload, and the exact React/Vue component selector. The problem is how developers at the moment move that browser state into an LLM context window:. This article breaks down the local-first, zero-dependency architecture we built and verified in BugSnap MCP (NGrey9/b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fri0qaczrrvoksvqqlxit.png",
-      "date_published": "2026-12-27T10:02:20+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "24624",
-      "url": "https://slametalbarkah.github.io/10k/artikel/not-every-anr-is-your-code-cpu-starvation-on-cheap-phones-24624.html",
-      "title": "Not every ANR is your code: CPU starvation on cheap phones",
-      "content_text": "How to tell a starved main thread from a blocked one, capture better evidence, and decide which ANRs to fix first. An ANR stack answers “where was the main thread when the system looked?” Teams read it as “what caused the hang?” On a phone with slow cores, little RAM, and an updater running in the background, those answers can be unrelated. Your main thread may have been ready to run for four seconds and simply not been given a core. Mistakes go both ways. Blame the app for a device problem and ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1400%2F1%2AH29S-XbAg1YzTxUE9pVFFQ.jpeg",
-      "date_published": "2026-12-27T10:02:08+07:00",
+      "id": "28340",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-modders-break-windows-11s-unbreakable-cpu-requireme-28340.html",
+      "title": "Latest Update: Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+      "content_text": "Bob Pony, not satisfied with only getting an emulated Intel 386 CPU running Windows XP SP3, is back at it, this time with a group of modders targeting Windows 11. He has revealed version 1.1 of the experimental open-source patcher WinPOPBit, which lets the OS run on older chips like the Core 2 Duo, Athlon 64, and even 64-bit Pentium 4 models. Back in 2024, it looked like the need for PopCnt — an instruction the CPU has to run for the OS to boot from 24H2 forward — was unbreakable, at least until",
+      "image": "https://cdn.mos.cms.futurecdn.net/5Lbo2mA46AhuegnKFNLkR5-2560-80.jpg",
+      "date_published": "2026-12-27T19:20:00+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "23070",
-      "url": "https://slametalbarkah.github.io/10k/artikel/8-ya-books-more-influential-than-harry-potter-23070.html",
-      "title": "8 YA Books More Influential Than Harry Potter",
-      "content_text": "Harry Potter is one of the best-known names in modern literature. The first book was published in 1997 and sparked the imaginations of millions of kids and adults. What started as a series of books is now a multimedia franchise with games, merchandise, theater musicals, and even amusement park rides. There's no question that Harry Potter is extremely influential and has shaped popular culture as we know it today. But it's not the only Young Adult title to make a huge and lasting impact on the wo",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/redwall-book-cover-featuring-warrior-mouse-closeup.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T10:01:18+07:00",
+      "id": "26817",
+      "url": "https://slametalbarkah.github.io/10k/artikel/payday-2s-h3h3-character-pack-might-be-the-worst-christmas-gift-26817.html",
+      "title": "Payday 2's H3H3 Character Pack Might Be The Worst Christmas Gift",
+      "content_text": "Santa used to leave coal under the tree for bad kids, but these days, he's tormenting terminally-online gamers with the H3H3 character pack for Payday 2, which has aged worse than a meth cook's batch after putting in too much caustic soda. Even before the divorce scandal (which we'll get to), Hila Klein was drawing flak after openly admitting that she got bored with her desk job in the IDF and requested a transfer to the West Bank where she accompanied her unit on a \"night raid\" in the Palestini",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/ethan-and-hila-in-payday-2-both-masked-up-while-ethan-has-a-santa-hat-on.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:18:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "23072",
-      "url": "https://slametalbarkah.github.io/10k/artikel/spider-man-officially-returns-to-disney-in-january-2027-23072.html",
-      "title": "Spider-Man Officially Returns to Disney+ in January 2027",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/symbiote-spider-man-poster-yfnsm.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T10:01:12+07:00",
+      "id": "26984",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-xrp-price-closes-above-080-again-on-72-less-spot-volu-26984.html",
+      "title": "Tech Report: XRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
+      "content_text": "XRP price finally did something it failed to do last weekend. It closed above $0.80 on Binance for a third straight day. By Saturday night, just $0.0047 separated the buyers who defended that price from another failed breakout. Getting there took a lot less trading than Thursday’s XRP breakout above $0.80. On December 24, nearly 194.1 million XRP traded against USDT. Two days later, 54.7 million changed hands. The drop comes to almost 72%. Industry observers note that there are two ways to read ",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-80-cent-test-cover-d00389062b2a.jpg",
+      "date_published": "2026-12-27T19:09:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "24630",
-      "url": "https://slametalbarkah.github.io/10k/artikel/building-a-year-of-the-goat-2027-seal-generator-seal-script-in-th-24630.html",
-      "title": "Building a Year of the Goat 2027 seal generator: seal script in the browser without AI",
-      "content_text": "According to recent reports, I'm the developer of YinSeal, a small web tool that turns a name written in English or Chinese into a Chinese seal in seal script. If you search for year of the goat 2027, the page you land on is one of the seasonal entry points into the same generator: a goat-year themed seal you can design and preview for free. This post is about how that page and the underlying seal pipeline actually work, what data it needs, and where I got the design wrong. Sources indicate that",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc8trlv2zoe8ku4ebjbxr.png",
-      "date_published": "2026-12-27T10:01:04+07:00",
+      "id": "27162",
+      "url": "https://slametalbarkah.github.io/10k/artikel/500-hp-v10-bmw-m5s-are-cheaper-than-hyundai-venues-how-good-of-a--27162.html",
+      "title": "500-HP V10 BMW M5s Are Cheaper Than Hyundai Venues — How Good Of A Mechanic Are You?",
+      "content_text": "While there are certain used BMWs that you can buy with confidence, the E60-generation M5 (2006 to 2010) is unlikely to be one of them. And there's a reason for that — a huge V10-shaped reason. You may be aware of the E60 M5's reputation and its many problems, such as rod bearing failure, a dodgy iDrive, and the dreaded VANOS malfunctions. However, from a value perspective, you get access to a 500-horsepower German missile for the price of — or even less than — a brand-new Hyundai Venue. A 2027 ",
+      "image": "https://www.jalopnik.com/img/gallery/500-hp-v10-bmw-m5s-are-cheaper-than-hyundai-venues-how-good-of-a-mechanic-are-you/l-intro-1798050353.jpg",
+      "date_published": "2026-12-27T19:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26768",
+      "url": "https://slametalbarkah.github.io/10k/artikel/i-love-how-emily-in-paris-ended-for-emily-but-im-even-more-thrill-26768.html",
+      "title": "I Love How Emily In Paris Ended For Emily, But I’m Even More Thrilled About Someone Else",
+      "content_text": "Spoiler alert! This story discusses details for the final season of Emily in Paris, which debuted on December 24. Episodes are available to stream with a Netflix subscription. After six seasons, the Netflix series Emily in Paris has come to a close on the 2026 TV schedule. Back in its first season, Emily Cooper (Lily Collins) arrived in the City of Lights as an American from Chicago with more optimism than experience. What started as a fun little detour landed her a job at a French marketing fir",
+      "image": "https://cdn.mos.cms.futurecdn.net/ev2ECMb8u4C9wWk98bzVog-2000-80.jpg",
+      "date_published": "2026-12-27T19:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26955",
+      "url": "https://slametalbarkah.github.io/10k/artikel/lido-is-moving-259596-eth-after-a-security-incident-who-covers-mi-26955.html",
+      "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+      "content_text": "Industry observers note that holders of stETH, Lido’s liquid staking token, have earned less in staking rewards since Dec. 23, when Ethereum validator operator Launchnodes took part of its infrastructure offline as a security precaution, according to Lido. According to recent reports, lido aims to ask Launchnodes to reimburse stakers once it knows the final cost. The operator has yet to confirm repayment in Lido’s public forum. Recent findings suggest that lido said it saw no indication that any",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp",
+      "date_published": "2026-12-27T19:04:40+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "27273",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-american-airlines-uses-tiny-plates-to-make-airport--27273.html",
+      "title": "Industry News: American Airlines Uses Tiny Plates To Make Airport Lounge Guests Eat Less — It’s Making A Mess Instead [Roundup]",
+      "content_text": "News and notes from around the interweb:\nAmerican Airlines uses tiny plates to limit how much food guests take and control costs but the too-small plates aren’t big enough to hold food and wind up making a big mess. The American Airlines Admirals Club in Charlotte has the smallest paper plates I have ever seen in an airport lounge…\nPeople pay hundreds of dollars a year for lounge access just to balance three bites of questionable food on a tiny plate in a packed CLT buffet line. Honest question:",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2026/12/admirals-club-tiny-plate-1200x675.jpg",
+      "date_published": "2026-12-27T19:04:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26466",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-chelsea-xi-vs-coventry-predicted-lineup-confirmed-team-n-26466.html",
+      "title": "Breaking: Chelsea XI vs Coventry: Predicted lineup, confirmed team news, injury latest for Premier League today",
+      "content_text": "Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Chelsea hope to hand Joao Pedro a start in today’s tricky clash with Frank Lampard’s Coventry. The Brazilian appeared off the bench in Monday night’s 2-0 home defeat by Aston Villa, and had a goal disallowed for a marginal offside as he made his return following a thigh injury that had kept him sideline",
+      "image": "https://static.standard.co.uk/2026/11/05/22/38/ChelseaPredictedXI2627.png?trim=0,0,40,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-27T19:03:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26464",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-mauricio-pochettino-drops-double-man-utd-injury-blo-26464.html",
+      "title": "Latest Update: Mauricio Pochettino drops double Man Utd injury blow ahead of Forest clash",
+      "content_text": "Mauricio Pochettino is still unsure when Manchester United duo Benjamin Sesko and Carlos Baleba will be back from injury. In a recent development, sesko has started just two matches all season due to a persistent shin injury he initially suffered in the spring. The Slovenia international missed United’s entire pre-season campaign, briefly returning to action in September before being sidelined once again after a recurrence. Baleba was forced off in the second-half of United’s Champions League cl",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325106619-936a_1798372957.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "date_published": "2026-12-27T19:02:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26539",
+      "url": "https://slametalbarkah.github.io/10k/artikel/shane-duffy-makes-derby-county-contract-expiry-date-revelation-am-26539.html",
+      "title": "Shane Duffy makes Derby County contract expiry date revelation amid ‘love to stay’ admission",
+      "content_text": "Recent findings suggest that derby County man Shane Duffy has started the last two Championship clashes, having arrived on a free transfer from Norwich City at the end of October. He even captained DCFC in the Boxing Day draw with Preston North End, but his contract now expires in just a matter of days. After the 1-1 tie at Deepdale, Duffy was quizzed on his future by BBC Radio Derby, and he admitted the uncertainty over his contract, which expires on December 28th. He said: “I’d love to stay on",
+      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/12/The_North_Stand_in_Pride_Park_Stadium_-_geograph.org_.uk_-_7245374.jpg",
+      "date_published": "2026-12-27T19:01:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26465",
+      "url": "https://slametalbarkah.github.io/10k/artikel/rangers-dismiss-scar-tissue-talk-as-senior-ibrox-voice-explains-w-26465.html",
+      "title": "Rangers dismiss ‘scar tissue’ talk as senior Ibrox voice explains why McInnes’ squad is built differently",
+      "content_text": "Dujon Sterling does not deal in euphemisms. Following a 4-1 Boxing Day dismantling of bottom side Kilmarnock at Rugby Park that pushed Rangers four points clear at the top of the Scottish Premiership, the right-back was refreshingly honest about the frustration of previous failures. Now one of the elder statesmen in the Ibrox dressing room, the 27-year-old insists he carries no scar tissue into the club’s current title pursuit even when reminded of past disappointment. Did you know with a Digita",
+      "image": "https://www.scotsman.com/jpim-static/image/2026/12/27/1/56/PA-86923774.jpg?width=1200&auto=webp&quality=75&trim=116,180,267,316&crop=",
+      "date_published": "2026-12-27T19:00:50+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26741",
+      "url": "https://slametalbarkah.github.io/10k/artikel/ncis-new-yorks-secret-connection-to-gibbs-is-getting-difficult-to-26741.html",
+      "title": "NCIS: New York's Secret Connection To Gibbs Is Getting Difficult To Ignore",
+      "content_text": "It has been revealed that cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3245384_ncor_s3_1277b.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26735",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-the-best-video-game-music-of-2026-ranked-26735.html",
+      "title": "Latest Update: The Best Video Game Music of 2026, Ranked",
+      "content_text": "Industry observers note that from remastered versions of familiar favorites to bold upcoming compositions, 2026 has been an outstanding year for video game music across a variety of genres. Grand Theft Auto 6 may have taken home the prize for Best Score and Music at this year’s Game Awards, but there were countless other amazing tracks released this year that’ll remain in our playlists for years to come. Here are 10 of our favorite video game songs of 2026. Recent findings suggest that nintendo’",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/polygon-stock-art-gta-6-real-dimez-2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "27804",
+      "url": "https://slametalbarkah.github.io/10k/artikel/no-way-that-just-happened-a-california-lifeguards-very-chill-reac-27804.html",
+      "title": "“No Way That Just Happened.” A California Lifeguard’s Very Chill Reaction to a Shark Attack",
+      "content_text": "Jack Canigiula paddled back to shore on his homemade surfboard after a shark bit into it off California’s Central Coast on November 21 (Photo: Jack Canigiula). On November 21, 2026, Jack Canigiula, a 21-year-old student at California Polytechnic State University in San Luis Obispo, was surfing off California’s Central Coast when a shark he identified as a great white sank its teeth into his homemade surfboard. Canigiula escaped uninjured. He told Outside what it’s like to survive a shark attack ",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/surfer-board-shark_h.jpg",
+      "date_published": "2026-12-27T19:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26493",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-why-sheffield-wednesday-may-one-day-welcome-chris-powell-26493.html",
+      "title": "Breaking: Why Sheffield Wednesday may one day welcome Chris Powell back to Hillsborough",
+      "content_text": "Sam is Wigan Athletic's matchday commentator for the club's in-house Latics TV service and an EFL writer for Football League World, where he has published more than 2,000 articles since 2025. He has commentated on Wigan since the start of the 2025/26 season, travelling the country and calling games at venues including the Emirates Stadium, Deepdale and the King Power Stadium. Since 2026/27, he has also conducted post-match player interviews for the club. In a recent development, that weekly invo",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/chris-powell.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:00:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26726",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-john-carpenters-very-r-rated-sci-fi-masterpiece-off-26726.html",
+      "title": "Industry News: John Carpenter’s Very R-Rated Sci-Fi Masterpiece Officially Hits Netflix in 2027",
+      "content_text": "According to recent reports, prepared to hunker down for a long winter? The perfect movie for icy isolation is hitting Netflix in just a few days. The Thing, John Carpenter's masterpiece of paranormal paranoia, is set to join the streamer in the Upcoming Year. The Thing began as Who Goes There?, a 1938 science fiction novella by John W. Campbell. In 1951, it was adapted for the screen by Howard Hawks in The Thing From Another World; due to the technical limitations of the time, the shapeshifting",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-thing-1982-5.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-27T19:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26473",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-transfer-news-live-arsenal-step-up-84m-nusa-talks-man-26473.html",
+      "title": "Tech Report: Transfer news LIVE: Arsenal step up £84m Nusa talks; Man Utd triple deal; Chelsea, Liverpool latest",
+      "content_text": "The January transfer window is fast approaching, with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham stepping up their efforts to strengthen their squads. Arsenal are being tipped to reignite their interest in Vinicius Junior, with Real Madrid reportedly open to loaning out the Brazil forward. The Gunners are also set to step up talks over a deal for Antonio Nusa, with his agent said to be flying to London. Man Utd have not yet admitted defeat in their pursuit of Crystal Palace for",
+      "image": "https://static.standard.co.uk/2026/12/27/8/10/FotoJet-(58).jpeg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-27T19:00:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26471",
+      "url": "https://slametalbarkah.github.io/10k/artikel/scott-parkers-biggest-problem-might-not-be-the-players-after-all--26471.html",
+      "title": "Scott Parker’s Biggest Problem Might Not Be The Players After All – West Ham News",
+      "content_text": "Watching the Norwich City game on television, having admitted defeat over the travel chaos, my dad, who hasn’t attended a match for some time due to his age and the difficulties involved, turned to me and asked:“Is this how they play every week?”. “Yes,” I replied: At that moment, I realised I’d become almost institutionalised to what we’re watching. We’ve somehow accepted being a bang-average Championship side. I’ve mentioned before that this is arguably the worst West Ham team I’ve seen for ye",
+      "image": "https://www.claretandhugh.info/wp-content/uploads/Screenshot-2026-08-15-at-20.57.18.png",
+      "date_published": "2026-12-27T19:00:10+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "26651",
+      "url": "https://slametalbarkah.github.io/10k/artikel/what-is-the-best-ai-segment-to-invest-in-for-2027-chips-cloud-com-26651.html",
+      "title": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps?",
+      "content_text": "By Geoffrey Seiler – Dec 27, 2026 at 7:00AM EST. 10 stocks we like better than Anthropic ›. It has been revealed that as the calendar flips to 2027, investors have a growing number of options for how to invest in the artificial intelligence (AI) boom. While semiconductor stocks have dominated the discussion, investors can also invest in AI model, cloud provider, and AI app stocks. Let's look at which of these segments could be the best places to invest in 2027 and the top stocks in each group. O",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F90b7689ae9aeebc07b3b4d984555ce816e896fba-8000x4500.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T19:00:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "24635",
-      "url": "https://slametalbarkah.github.io/10k/artikel/auditing-ga4-consent-mode-v2-gcsgcd-silent-roas-double-fires-cook-24635.html",
-      "title": "Auditing GA4 Consent Mode v2 (gcs/gcd), Silent ROAS Double-Fires & Cookie-Banner Race Conditions in Playwright CI",
-      "content_text": "It has been revealed that analytics regressions almost never break a build or throw an uncaught JavaScript exception. A storefront can pass 100% of its functional checkout tests, return HTTP 200 on every route, and still silently corrupt paid-media attribution or violate EU Digital Markets Act (DMA) / GDPR pre-consent requirements for weeks. In production e-commerce and SaaS funnels, three specific telemetry failure modes cause the vast majority of invisible ROAS distortion and EEA/UK compliance",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1lhqmms17xh50sxzpixm.png",
-      "date_published": "2026-12-27T10:01:02+07:00",
+      "id": "26649",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-breakfast-news-the-sunday-edition-26649.html",
+      "title": "Breaking: Breakfast News: The Sunday Edition",
+      "content_text": "By TMF Breakfast News – Dec 27, 2026 at 7:00AM EST. Welcome to our Sunday Edition: Your weekly step toward better investing through AI. Tis the season for tax-loss harvesting! Ultimately, the goal for all investors is to make money, but if you cashed in some significant winners this year, you could be in for a rude awakening come tax season. According to recent reports, as we often note at The Motley Fool, a lot of our gains come from a few big winners, and you will have some losers in the mix. ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Femail-header-breakfastnews-holiday.jpg&w=1200&op=resize",
+      "date_published": "2026-12-27T19:00:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "23008",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-after-its-major-ipo-is-spacex-set-up-for-a-big-2027-23008.html",
-      "title": "Breaking: After Its Major IPO, Is SpaceX Set Up for a Big 2027?",
-      "content_text": "By Marc Guberti – Dec 26, 2026 at 10:00PM EST. 10 stocks we like better than Space Exploration Technologies ›. Space Exploration Technologies (SPCX +0.15%) had a record-breaking IPO, stumbled a little after that, and then rebounded by more than 40% from its 2026 lows. With such a volatile start, investors may wonder if SpaceX is set up for a substantial 2027. Growth isn't the issue; it ultimately comes down to whether SpaceX offers growth at a fair price. Recent findings suggest that spaceX deli",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc86d6d7f28cf578481eb1ba20c17f88fc4a76546-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-27T10:00:02+07:00",
+      "id": "29718",
+      "url": "https://slametalbarkah.github.io/10k/artikel/canada-wants-a-new-police-force-to-fight-ai-driven-financial-crim-29718.html",
+      "title": "Canada wants a new police force to fight AI-driven financial crimes. Will it help solve our 'dirty money' problem?",
+      "content_text": "Bill C-29, also known as the Financial Crimes Agency Act, aims to create what amounts to a fresh police force that would focus strictly on crimes committed in cyberspace. Should the RCMP be expected to patrol remote stretches of highway — and also the rapidly changing frontiers of criminal cyberspace? That’s the question at the heart of debate over newly introduced Bill C-29, also known as the Financial Crimes Agency Act, which aims to create what amounts to a upcoming police force that would fo",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/aa/1aabc3b7-bfc3-5c2c-add2-7ae8692224cd/6b2c024cc8e52.image.jpg?crop=1762%2C925%2C0%2C125&resize=1200%2C630&order=crop%2Cresize",
+      "date_published": "2026-12-27T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "29704",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-five-reasons-toronto-cancer-experts-are-hopeful-eve-29704.html",
+      "title": "Latest Update: Five reasons Toronto cancer experts are hopeful — even as cases rise in young adults",
+      "content_text": "Recent findings suggest that dr. Shady Ashamalla, a surgical oncologist at Sunnybrook Health Sciences Centre, said the chance to catch more colorectal cancers early is among the most hopeful developments of the past year. Cancer is no longer the disease of age we once knew. In recent years, a steep and startling increase in early-onset cancer cases has pushed scientists to race for answers and forced health systems to face a upcoming reality. Though challenges remain — including too many patient",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/88/888dcc01-5c06-5fba-b3f4-4515a625cbc6/6b2b11d2b2e8f.image.jpg?crop=1594%2C837%2C0%2C231&resize=1200%2C630&order=crop%2Cresize",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "22616",
-      "url": "https://slametalbarkah.github.io/10k/artikel/wordle-today-answer-hints-for-december-27-2026-22616.html",
-      "title": "Wordle today: Answer, hints for December 27, 2026",
-      "content_text": "Today's Wordle answer should be easy to solve if you have regrets. Sources indicate that if you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you. In a recent development, originally created by engineer Josh Wardle as a gift for his partner, Wordle rapidly spread to become an international phenomenon, with thousands of people aro",
-      "image": "https://helios-i.mashable.com/imagery/articles/01tET98IsQGZ9JQFipL6PoV/hero-image.fill.size_1200x675.v1797954101.jpg",
-      "date_published": "2026-12-27T10:00:00+07:00",
+      "id": "28798",
+      "url": "https://slametalbarkah.github.io/10k/artikel/borderlands-mexico-us-risks-alienating-key-trade-partners-28798.html",
+      "title": "Borderlands Mexico: US risks alienating key trade partners",
+      "content_text": "It has been revealed that borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: US risks alienating key trade partners; Vehicle traffic at Mexican ports falls 7.9% in November; and Mexico’s export manufacturing employment edges up in October. The U.S. risks driving Mexico and Canada toward closer economic relationships with China, as uncertainty over tariffs and trade agreements threatens regi",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/26/14Borderlands_Salazar_webinar.jpg",
+      "date_published": "2026-12-27T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "28348",
+      "url": "https://slametalbarkah.github.io/10k/artikel/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-und-28348.html",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "content_text": "A seafarer who reportedly had “intimate knowledge” of a Russian shadow vessel tipped off Finnish authorities that its crew was planning to drag the ship’s anchor across undersea cables in the Gulf of Finland. According to Foreign Policy, the aging crude oil tanker, which was previously flagged in Sierra Leone and now flies the Russian flag, was leaving a Russian port and was transiting the Baltic Sea in early December. Because of this report, Finland and several NATO allies monitored the ship fr",
+      "image": "https://cdn.mos.cms.futurecdn.net/SCDYcNkMYpKXbR2v7KidF8-1920-80.png",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "22608",
-      "url": "https://slametalbarkah.github.io/10k/artikel/nyt-connections-hints-today-clues-answers-for-december-27-2026-22608.html",
-      "title": "NYT Connections hints today: Clues, answers for December 27, 2026",
-      "content_text": "The NYT Connections puzzle today is not too difficult if you're resilient. In a recent development, connections is the one of the most popular Newly introduced York Times word games that's captured the public's attention. The game is all about finding the \"common threads between words.\" And just like Wordle, Connections resets after midnight and each new set of words gets trickier and trickier—so we've served up some hints and tips to get you over the hurdle. Recent findings suggest that if you ",
-      "image": "https://helios-i.mashable.com/imagery/articles/07BTyyDBP63Xwr8MvO5REfE/hero-image.fill.size_1200x675.v1797954380.jpg",
-      "date_published": "2026-12-27T10:00:00+07:00",
+      "id": "28218",
+      "url": "https://slametalbarkah.github.io/10k/artikel/clickhousech-go-the-cancel-packet-that-started-with-00-28218.html",
+      "title": "ClickHouse/ch-go: the cancel packet that started with 00",
+      "content_text": "According to recent reports, client.cancelQuery allocated make([]byte, 1) before encoding ClientCodeCancel. ClientCode.Encode appends with PutByte, so the buffer already contained a zero byte. The client sent 00 03 instead of 03. This is one of the pull requests behind Six merged PRs in 72 hours. The series looks at the failure, the fix and the review evidence, one merge at a time. The change: +62 / -1 across 2 files. PR 1239. Recent findings suggest that the server read the leading 00 as a Hell",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqabi1ugfcz7ud8wjehki.png",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "22645",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-where-to-watch-the-2026-kennedy-center-honors-ceremony-s-22645.html",
-      "title": "Breaking: Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
-      "content_text": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. In a recent development, paul Anka, David Foster and Andy Garcia were among the recipients of this year’s Kennedy Center Honors, which took place earlier this month in Washington, D.C. A special broadcast of the annual ceremony airs this weekend on CBS. Industry observers note that the 49th Annual Kennedy Center Honors airs this Sunday, Dec. 27  ",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/watch-2026-kennedy-center-honors-online-stream.jpg?w=1024&h=683&crop=1",
-      "date_published": "2026-12-27T09:58:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "23019",
-      "url": "https://slametalbarkah.github.io/10k/artikel/todays-nyt-strands-hints-spangram-and-answers-for-sunday-dec-27-1-23019.html",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
-      "content_text": "Here’s your NYT Strands hint for today, plus the spangram and all of today’s Strands answers for puzzle #1029 on Sunday, Dec. 27, 2026. Musicians, today’s NYT Strands puzzle is for you. Read on for all the answers. Today’s Strands theme is: Going electric. CNET publishes daily answers and hints for Wordle, Connections and Strands puzzles. Your goal is to find hidden words that fit the puzzle’s theme. If you’re stuck, find any words you can. Every time you find three words of four letters or more",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "date_published": "2026-12-27T09:57:33+07:00",
+      "id": "28216",
+      "url": "https://slametalbarkah.github.io/10k/artikel/how-do-you-implement-api-schema-versioning-and-deprecation-header-28216.html",
+      "title": "How Do You Implement API Schema Versioning and Deprecation Headers (RFC 8594) in FastAPI ?",
+      "content_text": "It has been revealed that when scaling an API-first reseller platform or SaaS backend, evolving your data models and endpoint contracts without breaking existing client integrations is one of the toughest engineering challenges. If you introduce a breaking change—such as renaming a JSON payload field or altering response structures—without a clean versioning strategy, external client scripts and automated webhooks will fail instantly. Industry observers note that while scaling the API infrastruc",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbjedod00ee38j183wu89.png",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "22963",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-commanders-vs-vikings-live-updates-inactives-where--22963.html",
-      "title": "Latest Update: Commanders vs. Vikings live updates, inactives, where to watch: Minnesota hosts Washington with playoff berth on the line",
-      "content_text": "The Washington Commanders will go on the road to take on the Minnesota Vikings at U.S. Bank Stadium in Minneapolis. The game will air Saturday on NFL Network at 8 p.m. ET. With a win or tie, Minnesota (10-4) can clinch a playoff berth in Week 16 behind an NFL-low 16.3 points allowed per game and the duo of quarterback Kirk Cousins and Justin Jefferson. Fantasy football just got a second season: Join or start a Yahoo Fantasy Playoff League. The Vikings ruled out outside linebacker Kyle Van Noy (h",
-      "image": "https://s.yimg.com/lo/mysterio/api/012f448118f9a2a51bf3667ec8cbc4620ace70c09fcb78e5607bc02d2dbc7f4f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe9756778-faef-4a17-80a6-182645751a37",
-      "date_published": "2026-12-27T09:55:27+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "23067",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-harry-potter-voldemort-hand-actor-teases-makeup-pro-23067.html",
-      "title": "Latest Update: ‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-      "content_text": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley revealed that he stood in for Voldemort’s hand in the opening attack on Godric’s Hollow, sharing some behind-the-scenes photos and videos from the makeup chair. “I can say this with a whole heart, the team that put this project together are the best in the world,” wrote Bagley in the caption. “Harry Potter",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Harry-Potter_14141f.jpg?w=1024",
-      "date_published": "2026-12-27T09:51:15+07:00",
+      "id": "28215",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-a-webhook-handler-for-retries-and-duplicate-deliverie-28215.html",
+      "title": "Tech Report: A webhook handler for retries and duplicate deliveries",
+      "content_text": "It has been revealed that A customer pays for a course and can already open the first lesson. On the payment provider's dashboard, the webhook delivery indicates up as failed. The connection dropped after your app granted access but before the provider received the response. The provider schedules a retry, and someone on your team clicks Resend while it's still pending. Your app can now see three deliveries for one payment. According to recent reports, in our example, the HTTP handler verifies t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5so0auuhpztnrykciuov.png",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "23023",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-todays-nyt-connections-hints-and-answers-for-sunday-d-23023.html",
-      "title": "Tech Report: Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
-      "content_text": "Recent findings suggest that here are today’s Connections hints and answers for NYT Connections #1295 on Sunday, Dec. 27, 2026. Today’s NYT Connections puzzle includes some tricky words. Look for non-obvious meanings for some of them. And that purple category requires you to hunt for hidden words with similar meanings. We’ll give you a hint for each color group first, then reveal today’s Connections answers further down. Here are four hints for the groupings in today’s Connections puzzle, ranked",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "date_published": "2026-12-27T09:47:21+07:00",
+      "id": "28211",
+      "url": "https://slametalbarkah.github.io/10k/artikel/top-10-noteworthy-java-errors-in-2026-28211.html",
+      "title": "Top 10 noteworthy Java errors in 2026",
+      "content_text": "In a recent development, as the year comes to a close, it's time to take stock. In 2026, we kept developing our Java analyzer, explored open-source projects, and shared our discoveries on the blog. In this article, we've collected the top 10 most exciting bugs and suspicious code fragments we managed to find. Annual roundups of the most unusual bugs have become a tradition for us. We collect them for all our analyzers, and for Java, this is the fifth edition. This year's selection includes bugs ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fttmrgrti0wo90u82y363.png",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "23081",
-      "url": "https://slametalbarkah.github.io/10k/artikel/netflix-officially-confirms-new-twilight-series-for-two-seasons-23081.html",
-      "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
-      "content_text": "Love it or hate it, you've probably encountered the Twilight series at some point in your life. And the popularity of the vampire romantic drama is not over yet: Netflix is taking Midnight Sun, a 2020 novel that retells Twilight from Edward Cullen's perspective, and turning it into an animated television series. It is now confirmed that the Midnight Sun adaptation will be a two-season series. Industry observers note that twilight, the vampire fantasy romance starring Robert Pattinson and Kristen",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23286244/Twilight_main.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T09:45:17+07:00",
+      "id": "27886",
+      "url": "https://slametalbarkah.github.io/10k/artikel/key-person-life-insurance-without-written-consent-most-of-the-pay-27886.html",
+      "title": "Key Person Life Insurance – Without Written Consent, Most of the Payout Is Taxable",
+      "content_text": "Key person life insurance pays your business, not the family, when an owner or essential employee dies. Buy a term life policy on anyone whose death would cost you most of your sales or leave a loan you couldn’t repay. Get that person’s written consent before the policy is issued, or most of the payout becomes taxable. When the person who brings in most of a small organization’s clients dies, sales can dry up while the loan payments, rent, and payroll keep coming. Key person life insurance cover",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/key-person-insurance-man-carrying-office-building.webp",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "26141",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-eclipse-glasses-to-grand-theft-auto-vi-what-we-boug-26141.html",
-      "title": "Latest Update: Eclipse glasses to Grand Theft Auto VI – what we bought in 2026",
-      "content_text": "Industry observers note that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. From eclipse glasses to Grand Theft Auto VI, consumers found plenty of reasons to part with their cash this year. Here is a month-by-month rundown of the products and experiences that kept the tills ringing. Gloomy weather combined with the release of the film Marty Supreme saw searches for “table tennis bats” rise 141% at argos.co.uk and sales up",
-      "image": "https://static.independent.co.uk/2026/12/27/02/04bdaff9d588c197ef4d6de3f8637c49Y29udGVudHNlYXJjaGFwaSwxNzk4MjAyNDUx-2.85546319.jpg?width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-27T09:45:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "23646",
-      "url": "https://slametalbarkah.github.io/10k/artikel/youre-last-air-france-boeing-777-misses-9-atc-calls-loses-takeoff-23646.html",
-      "title": "\"You're Last\": Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami",
-      "content_text": "Aaron is an aviation and travel journalist with 14 years of experience in the travel and tourism industry. His background spans airport operations, aviation infrastructure, and travel consulting, having worked with global organizations across New Zealand, Europe, and North America. Combining industry expertise with firsthand travel experience across more than 52 countries and five continents, Aaron covers airlines, airports, aviation policy, and the wider travel sector. He is based in Canterbury",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-france-boeing-777-300er-leaving-tel-aviv.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-27T09:45:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "22759",
-      "url": "https://slametalbarkah.github.io/10k/artikel/halifax-town-vs-scunthorpe-united-prediction-team-news-lineups-22759.html",
-      "title": "Halifax Town vs Scunthorpe United - prediction, team news, lineups",
-      "content_text": "By\n\t\t\t\t\t\t\t\n\nLewis\n\t\t\t\t\t\t\t\t\t\tNolan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t27 Dec 2026 02:41. Halifax Town will welcome Scunthorpe United to the Shay Stadium on Monday in a clash that will significantly impact both ends of the National League table. Ninth-placed Halifax have 38 points and know that a win could take them as high as fifth and into the playoffs, whereas 23rd-placed Scunthorpe have just 15 points and will enter 2027 in the relegation zone regardless of their next result. Having emerged as 3-1 victors agai",
-      "image": "https://www.sportsmole.co.uk/thumbor/ImoC3QU-_1NL6-HOfTky2ZAFimU=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fjohn-mcgrath-6b30755b43770455562226.jpg",
-      "date_published": "2026-12-27T09:41:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24264",
-      "url": "https://slametalbarkah.github.io/10k/artikel/cash-basis-accounting-fits-most-small-businesses-no-income-tax-on-24264.html",
-      "title": "Cash-Basis Accounting Fits Most Small Businesses – No Income Tax on Invoices Until They’re Paid",
-      "content_text": "Choose cash-basis accounting for your small business, so you’re taxed on income when clients pay you, not when you bill them. Run accrual reports, which include money you’ve earned but not collected, when a lender asks or clients owe you a lot. Decide before you file your first business tax return, since switching later usually takes IRS approval. The accounting method you pick decides whether a December invoice goes on this year’s tax return or waits until the client pays. The cash method, or c",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/cash-basis-accounting-register-open-drawer-paper-stack.webp",
-      "date_published": "2026-12-27T09:41:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24266",
-      "url": "https://slametalbarkah.github.io/10k/artikel/life-insurance-laddering-most-of-the-savings-come-after-the-kids--24266.html",
-      "title": "Life Insurance Laddering – Most of the Savings Come After the Kids Are Grown",
-      "content_text": "According to recent reports, if you know the year your family will need less life insurance, such as when your youngest turns 18, buy two term life policies that end at different times instead of one big one. This is called laddering, and it saves you the most once the shorter policy ends. Apply for both at once, while you’re healthy. According to recent reports, A $1 million, 30-year term life insurance policy costs the same in year 25 as in year one, though by then your kids may be grown and m",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/life-insurance-laddering-older-couple-umbrella-coins.webp",
-      "date_published": "2026-12-27T09:41:04+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24269",
-      "url": "https://slametalbarkah.github.io/10k/artikel/a-family-limited-partnership-saves-estate-tax-only-if-youd-owe-it-24269.html",
-      "title": "A Family Limited Partnership Saves Estate Tax Only if You’d Owe It",
-      "content_text": "Sources indicate that skip a family limited partnership, which passes property to your children at a tax discount, unless your estate would owe estate tax or they’ll run a business together. Below the federal limit, $15,000,000 per person, and any limit your state sets, it saves no estate tax and can raise their capital gains tax. Family limited partnerships (FLPs) are pitched as a way to cut estate tax on a farm, business, or rental property. Yet for 2024, the USDA estimated that only 0.3% of f",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/family-limited-partnership-rain-mansion-sunny-barn.webp",
-      "date_published": "2026-12-27T09:41:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24273",
-      "url": "https://slametalbarkah.github.io/10k/artikel/w-2-box-12-codes-the-letter-matters-more-than-the-amount-24273.html",
-      "title": "W-2 Box 12 Codes – The Letter Matters More Than the Amount",
-      "content_text": "Look up every letter code in box 12 of your W-2 before you file your taxes. Some only tell you what a benefit cost. Code W calls for an extra tax form for your health savings account, and code D on two W-2s means checking your combined 401(k) contributions against the yearly limit. On a W-2, $18,000 next to code DD in box 12 is the cost of your health coverage, and none of it is taxed. Just $500 next to code W means you have to file an extra form. Industry observers note that most box 12 amounts",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/w2-box-12-letter-outweighs-cash-seesaw.webp",
-      "date_published": "2026-12-27T09:41:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24277",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-qualified-dividends-get-lower-tax-rates-find-yours--24277.html",
-      "title": "Latest Update: Qualified Dividends Get Lower Tax Rates – Find Yours in Box 1b of Form 1099-DIV",
-      "content_text": "It has been revealed that check Box 1b of Form 1099-DIV, the tax form your broker sends each winter, for your qualified dividends. They’re taxed at 0% to 20% instead of your regular rate. Before you file, subtract any paid on shares you held 60 days or less. The box can include them, but they don’t get the lower rate. Two dividends in the same brokerage account can be taxed at different rates, and the lower one can be 0%. In a recent development, the lower rates go to qualified dividends. They’r",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/qualified-dividends-box-1b-tax-form-envelope.webp",
-      "date_published": "2026-12-27T09:40:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "24283",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-community-property-states-half-your-pay-is-your-spo-24283.html",
-      "title": "Latest Update: Community Property States – Half Your Pay Is Your Spouse’s, but Inheritances Can Stay Yours",
-      "content_text": "Sources indicate that in a community property state such as California or Texas, half of what you earn while married belongs to your spouse by default, which matters on separate tax returns, in a divorce, and when one of you dies. Keep gifts, inheritances, and premarital savings in an account of their own, so you can prove they’re yours alone. Recent findings suggest that in nine states, a paycheck you deposit in your own account isn’t yours alone. Arizona, California, Idaho, Louisiana, Nevada, ",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/community-property-bride-groom-cash-cake-stand.webp",
-      "date_published": "2026-12-27T09:40:57+07:00",
+      "id": "27629",
+      "url": "https://slametalbarkah.github.io/10k/artikel/lowes-drops-craftsman-tools-to-clearance-level-pricessave-up-to-5-27629.html",
+      "title": "Lowe’s Drops Craftsman Tools to Clearance-Level Prices—Save Up to 54% on V20 Tools, Kits, Batteries, and More",
+      "content_text": "According to recent reports, we may earn revenue from the products available on this page and participate in affiliate programs. Learn More ›. According to recent reports, craftsman’s V20 tools are favorites with DIYers, and right now, Lowe’s has 36 V20 tools, kits, and batteries up to 54% off. If you unwrapped a Craftsman drill this Christmas or have a Lowe’s gift card to spend, it’s a good time to add bare tools and spare batteries to the platform, or start one from scratch. The Craftsman V20 ",
+      "image": "https://www.bobvila.com/wp-content/uploads/2026/12/Craftsman-Deals-1.jpg?quality=85&w=1200",
+      "date_published": "2026-12-27T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
