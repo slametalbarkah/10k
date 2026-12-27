@@ -5,9 +5,37 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:25:32 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 04:25:32 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:24:32 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 10:24:32 +0700</pubDate>
     
+            <item>
+                <title>Not every ANR is your code: CPU starvation on cheap phones</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/not-every-anr-is-your-code-cpu-starvation-on-cheap-phones-24624.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/not-every-anr-is-your-code-cpu-starvation-on-cheap-phones-24624.html</guid>
+                <pubDate>Sun, 27 Dec 2026 10:02:08 +0700</pubDate>
+                <description>How to tell a starved main thread from a blocked one, capture better evidence, and decide which ANRs to fix first. An ANR stack answers “where was the main thread when the system looked?” Teams read it as “what caused the hang?” On a phone with slow cores, little RAM, and an upda...</description>
+            </item>
+            <item>
+                <title>Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-sho-23009.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-sho-23009.html</guid>
+                <pubDate>Sun, 27 Dec 2026 09:32:01 +0700</pubDate>
+                <description>By Keith Noonan – Dec 26, 2026 at 9:32PM EST. 10 stocks we like better than Nvidia ›. In a recent development, cathie Wood founded Ark Invest in 2014 and has since become a high-profile and influential figure in the investing world. While her tech giant's exchange-traded funds (E...</description>
+            </item>
+            <item>
+                <title>Xbox Game Pass Makes One Of Gaming's Greatest Trilogies 100% Free</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/xbox-game-pass-makes-one-of-gamings-greatest-trilogies-100-free-23129.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/xbox-game-pass-makes-one-of-gamings-greatest-trilogies-100-free-23129.html</guid>
+                <pubDate>Sun, 27 Dec 2026 08:01:18 +0700</pubDate>
+                <description>Xbox Game Pass has always drawn in some controversy, along with subscription services on other platforms, but there's no doubt it does offer plenty of value to those who are signed up. The catalog now features an enormous number of games, with more being added all the time, and t...</description>
+            </item>
+            <item>
+                <title>Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/prediction-nvidia-could-be-the-safest-semiconductor-investment-fo-23034.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/prediction-nvidia-could-be-the-safest-semiconductor-investment-fo-23034.html</guid>
+                <pubDate>Sun, 27 Dec 2026 06:45:02 +0700</pubDate>
+                <description>By Harsh Chauhan – Dec 26, 2026 at 6:45PM EST. 10 stocks we like better than Nvidia ›. Semiconductor stocks have pulled back significantly of late, as evidenced by the 30% drop in the PHLX Semiconductor Sector index over the past six months. Industry observers note that the secto...</description>
+            </item>
             <item>
                 <title>Your GPU container is Up but nvidia-smi states 'Failed to initialize NVML: Unknown Error' — cause and fix</title>
                 <link>https://slametalbarkah.github.io/10k/artikel/your-gpu-container-is-up-but-nvidia-smi-states-failed-to-initiali-20935.html</link>
@@ -84,34 +112,6 @@
                 <guid>https://slametalbarkah.github.io/10k/artikel/breaking-asus-proart-px13-gopro-edition-review-you-dont-need-a-go-20767.html</guid>
                 <pubDate>Sat, 26 Dec 2026 22:00:30 +0700</pubDate>
                 <description>Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. Owning a GoPro isn’t a reason to buy this laptop, nor vice versa. As a brand, GoPro is beleaguered. Throughout the months the Asus ProArt PX13 GoPr...</description>
-            </item>
-            <item>
-                <title>PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-19453.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-19453.html</guid>
-                <pubDate>Sat, 26 Dec 2026 21:00:00 +0700</pubDate>
-                <description>Industry observers note that intel Core Ultra 7 270K PlusIn a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see newly introduced Intel chips actually shaking things up. The Core Ultra 7 270K Plus has killed its Arrow L...</description>
-            </item>
-            <item>
-                <title>China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-21075.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-21075.html</guid>
-                <pubDate>Sat, 26 Dec 2026 20:30:00 +0700</pubDate>
-                <description>It has been revealed that china's Ministry of Industry and Information Technology (MIIT) has introduced nationwide standards for penalties against companies that violate the country's rare earth production quotas and supply chain traceability requirements. The new rules give Beij...</description>
-            </item>
-            <item>
-                <title>Best deals on gaming laptops</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/best-deals-on-gaming-laptops-19471.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/best-deals-on-gaming-laptops-19471.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:15:06 +0700</pubDate>
-                <description>In a recent development, as we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be f...</description>
-            </item>
-            <item>
-                <title>Latest Update: PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-pc-gamer-hardware-awards-the-best-gaming-handheld-o-19479.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-pc-gamer-hardware-awards-the-best-gaming-handheld-o-19479.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
-                <description>Acer Predator Atlas 8Okay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top performance, undercutting MSI's similarly specced handheld by hundreds ...</description>
             </item>
 </channel>
 </rss>
