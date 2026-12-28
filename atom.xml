@@ -3,216 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/10k/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/10k/"/>
-  <updated>2026-12-27T22:03:00Z</updated>
+  <updated>2026-12-28T04:03:06Z</updated>
   <id>https://slametalbarkah.github.io/10k/</id>
   <entry>
-    <title>Anand states international law must be respected amid U.S., Cuba tensions</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/anand-states-international-law-must-be-respected-amid-us-cuba-ten-33561.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/anand-states-international-law-must-be-respected-amid-us-cuba-ten-33561.html</id>
-    <updated>2026-12-27T22:02:13Z</updated>
-    <summary>It has been revealed that canada is weighing in on the growing tensions between the U.S. and Cuba, calling on “all parties” to find a diplomatic solution. Foreign Affairs Minister Anita Anand made the call on Sunday, saying the federal government was following the developments in...</summary>
+    <title>Breaking: Dialogue in Jiangxi: A Year of Conversations, A World of Possibilities</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-dialogue-in-jiangxi-a-year-of-conversations-a-world-of-p-36704.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-dialogue-in-jiangxi-a-year-of-conversations-a-world-of-p-36704.html</id>
+    <updated>2026-12-28T04:00:59Z</updated>
+    <summary>Sources indicate that NANCHANG, China, Dec. 27, 2026 /PRNewswire/ -- A report from Jiangxi International Communication Center (JXICC): What does Jiangxi look like through the eyes of the world? In 2026, Dialogue in Jiangxi brought together voices from different countries and back...</summary>
   </entry>
   <entry>
-    <title>Industry News: 5 ASX 200 shares to buy and hold forever (including Macquarie)</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/industry-news-5-asx-200-shares-to-buy-and-hold-forever-including--33035.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/industry-news-5-asx-200-shares-to-buy-and-hold-forever-including--33035.html</id>
-    <updated>2026-12-27T21:56:52Z</updated>
-    <summary>If I were told that I could buy five ASX 200 shares today but could never sell them, which would I choose? I would be looking for businesses with strong competitive advantages, plenty of opportunities to grow their earnings, and products or services that I believe will remain in ...</summary>
+    <title>Breaking: No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-no-anonymity-this-dystopian-bill-wants-your-name-phone-a-37005.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-no-anonymity-this-dystopian-bill-wants-your-name-phone-a-37005.html</id>
+    <updated>2026-12-28T04:02:00Z</updated>
+    <summary>In a recent development, A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number before you download certain models from China, home of DeepSeek and Qwen, and log your IP address whe...</summary>
   </entry>
   <entry>
-    <title>Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer (System Design)</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer--32034.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer--32034.html</id>
-    <updated>2026-12-27T21:45:33Z</updated>
-    <summary>Ordering per ticker symbol does not need one global queue — it needs every message for that symbol to land on the same partition and the same consumer. Sources indicate that A trading platform publishes stock price updates. Consumers must process the updates for a given ticker sy...</summary>
+    <title>The 4 Pre-Launch Checks Vibe-Coded Apps Skip Most: Email DNS, Supabase RLS SQL, Stripe Webhooks, and Token Costs</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/the-4-pre-launch-checks-vibe-coded-apps-skip-most-email-dns-supab-35720.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/the-4-pre-launch-checks-vibe-coded-apps-skip-most-email-dns-supab-35720.html</id>
+    <updated>2026-12-28T03:44:42Z</updated>
+    <summary>Your login page and checkout button can look finished in the browser while DMARC sits on p=none, a Supabase policy stays world-writable, a Stripe webhook dies on a 308 redirect, and raw HTML inflates your AI API bill by 25x. Then real people show up, and four invisible layers bre...</summary>
   </entry>
   <entry>
-    <title>The AI Box on My Desk Makes My Game's Assets</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/the-ai-box-on-my-desk-makes-my-games-assets-32039.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/the-ai-box-on-my-desk-makes-my-games-assets-32039.html</id>
-    <updated>2026-12-27T21:45:33Z</updated>
-    <summary>This is my zombie game on a Tuesday afternoon, and the same street that evening. The cracked asphalt, the rust and the peeling paint come from a computer that sits on my desk. The game is Scattered Lights. I direct and AI builds it; the first post tells how that started. This one...</summary>
+    <title>Evaluating Feature Flag Values in Node.js Staged Debuts (with Safe Fallbacks)</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/evaluating-feature-flag-values-in-nodejs-staged-debuts-with-safe--35727.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/evaluating-feature-flag-values-in-nodejs-staged-debuts-with-safe--35727.html</id>
+    <updated>2026-12-28T03:44:43Z</updated>
+    <summary>Treat a feature flag value as a decision with an expiry date, an owner, and a measurable safety condition. During a staged launch in a marketplace data pipeline, evaluate the value at the edge of the request, emit the chosen variant and reason as structured logs, and make the fal...</summary>
   </entry>
   <entry>
-    <title>Living Pseudocode: A Different Approach to AI-Assisted Software Development</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/living-pseudocode-a-different-approach-to-ai-assisted-software-de-32044.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/living-pseudocode-a-different-approach-to-ai-assisted-software-de-32044.html</id>
-    <updated>2026-12-27T21:45:34Z</updated>
-    <summary>According to recent reports, AI made writing code cheaper. Perhaps it’s time to rethink what we should actually write. I have been using AI coding tools the same way most of us do. I describe a task in a chat, the model writes TypeScript or Python or a Vue component, I read the d...</summary>
+    <title>Compensating Controls for CVE-2026-158536 While No Fixed Build Is Identified</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/compensating-controls-for-cve-2026-158536-while-no-fixed-build-is-35726.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/compensating-controls-for-cve-2026-158536-while-no-fixed-build-is-35726.html</id>
+    <updated>2026-12-28T03:44:43Z</updated>
+    <summary>CVE-2026-158536 is an OS command-injection flaw in TOTOLINK N300RT firmware. Securityonline reported on 26 December 2026 that it had found no fixed firmware for the seven-CVE TOTOLINK roundup. With no fix identified in the reviewed records, defenders need controls that reduce the...</summary>
   </entry>
   <entry>
-    <title>SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-32046.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-32046.html</id>
-    <updated>2026-12-27T21:45:35Z</updated>
-    <summary>According to recent reports, autonomous systems take consequential actions: changing records, invoking tools, deploying software and interacting with customers. When something goes wrong, evidence is often split across application logs, provider responses, chat transcripts and da...</summary>
+    <title>Latest Update: Delegating Everything to an AI Agent Wasted My Time. Three Questions Fixed It</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-delegating-everything-to-an-ai-agent-wasted-my-time-35730.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-delegating-everything-to-an-ai-agent-wasted-my-time-35730.html</id>
+    <updated>2026-12-28T03:44:43Z</updated>
+    <summary>For the last four posts I wrote mostly about what to hand over: the morning check, a replacement part, a form with a QR card, and then the shop work. The question I keep getting — and honestly the one I kept asking myself — is whether this actually saves time and money, or just m...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Are we deliberately applying the AI capabilities to the highest-priority planetary constraints?</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-are-we-deliberately-applying-the-ai-capabilities-to-32049.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-are-we-deliberately-applying-the-ai-capabilities-to-32049.html</id>
-    <updated>2026-12-27T21:45:35Z</updated>
-    <summary>Intense focus on AI has not broadly diverted attention or progress from environment, ecosystems, genetics, and related challenges; AI is frequently a force multiplier for them, though finite resources create real trade-offs in funding, talent, and media bandwidth. Attention and c...</summary>
+    <title>Tech Report: Jaguars vs. Cowboys live updates, inactives, where to watch: Trevor Lawrence returns from concussion for showdown with Dak Prescott &amp; Co.</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/tech-report-jaguars-vs-cowboys-live-updates-inactives-where-to-wa-34057.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/tech-report-jaguars-vs-cowboys-live-updates-inactives-where-to-wa-34057.html</id>
+    <updated>2026-12-28T03:39:01Z</updated>
+    <summary>Recent findings suggest that the Jacksonville Jaguars and Dallas Cowboys will close out the Sunday slate in Week 16, with kickoff set for 8:20 p.m. ET, airing on NBC. The Jaguars (10-4) clinched the AFC South and a top-four seed in the playoffs with a win over the Houston Texans ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: How to Remove Metadata From an RTF File</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-how-to-remove-metadata-from-an-rtf-file-32053.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-how-to-remove-metadata-from-an-rtf-file-32053.html</id>
-    <updated>2026-12-27T21:45:36Z</updated>
-    <summary>To remove metadata from an RTF file, remember what RTF actually is: formatted text written as readable markup code, not a sealed binary. Open a .rtf file in a plain text editor and you can read the control words yourself, including the author block, company name, editing time and...</summary>
+    <title>Latest Update: Fresh Aspirations Across Oceans: Young New Zealanders Find Connections in Jiangxi</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-fresh-aspirations-across-oceans-young-new-zealander-36706.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-fresh-aspirations-across-oceans-young-new-zealander-36706.html</id>
+    <updated>2026-12-28T04:00:59Z</updated>
+    <summary>NANCHANG, China, Dec. 27, 2026 /PRNewswire/ -- A report from Jiangxi International Communication Center (JXICC): What can bring people from two countries closer together? Sometimes, it starts with a shared classroom, a piece of porcelain, or even the journey of a migratory bird. ...</summary>
   </entry>
   <entry>
-    <title>Binary search looks easy. Here are 3 ways it breaks.</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/binary-search-looks-easy-here-are-3-ways-it-breaks-32062.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/binary-search-looks-easy-here-are-3-ways-it-breaks-32062.html</id>
-    <updated>2026-12-27T21:45:37Z</updated>
-    <summary>I'm thinking of a number from 1 to 100. You wouldn't ask "is it 1?". You'd ask about 50, because then half of them are gone, whatever I say. That's all binary search is. If a list is sorted, look in the middle, and one look tells you which half you can forget. According to recent...</summary>
+    <title>Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/joe-russo-explains-doomsday-end-credits-scene-things-are-going-to-34167.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/joe-russo-explains-doomsday-end-credits-scene-things-are-going-to-34167.html</id>
+    <updated>2026-12-28T03:39:17Z</updated>
+    <summary>Recent findings suggest that joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.”. Sources indicate that following the credits...</summary>
   </entry>
   <entry>
-    <title>Give your AI coding agent the missing context behind your code</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/give-your-ai-coding-agent-the-missing-context-behind-your-code-32067.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/give-your-ai-coding-agent-the-missing-context-behind-your-code-32067.html</id>
-    <updated>2026-12-27T21:45:38Z</updated>
-    <summary>Recent findings suggest that every pull request carries a story: why the change was made, what was tried and rejected, what to be careful about. The moment it merges, most of that story is gone — it was only ever in someone's head or a PR thread nobody re-reads. Newly introduced ...</summary>
+    <title>5 Comics That Are Must-Reads For Fans of Dark Fantasy</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/5-comics-that-are-must-reads-for-fans-of-dark-fantasy-34188.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/5-comics-that-are-must-reads-for-fans-of-dark-fantasy-34188.html</id>
+    <updated>2026-12-28T03:39:19Z</updated>
+    <summary>Industry observers note that dark fantasy only crystallized as a recognizable literary genre in the 1970s and 1980s, even though its roots extend back to the eighteenth-century Gothic tradition. Fingers can be pointed at the Vietnam War, the Watergate scandal, and Cold War anxiet...</summary>
   </entry>
   <entry>
-    <title>Latest Update: I Audited My 20 Micro-APIs Against 101 Competitors, Fixed Every Bug I Found, and Benchmarked 16,387 Prompt Injections</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-i-audited-my-20-micro-apis-against-101-competitors--32074.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-i-audited-my-20-micro-apis-against-101-competitors--32074.html</id>
-    <updated>2026-12-27T21:45:39Z</updated>
-    <summary>This week I stopped adding features and ran a ruthless competitive + security audit across all 20 deterministic micro-APIs I run on Cloudflare Workers + FastAPI (oracle-vps). I compared outputs side-by-side against 101 real competitors (Lakera Guard, Firecrawl, Redocly, Presidio,...</summary>
+    <title>Tech Report: Netflix's 13-Episode Sci-Fi Masterpiece Has One Of The Best TV Villains Of All Time</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/tech-report-netflixs-13-episode-sci-fi-masterpiece-has-one-of-the-34179.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/tech-report-netflixs-13-episode-sci-fi-masterpiece-has-one-of-the-34179.html</id>
+    <updated>2026-12-28T03:39:18Z</updated>
+    <summary>Netflix has created a lot of great villains, with one from a 13-episode sci-fi masterpiece being one of the best in the entire TV medium. The most-watched Netflix indicates of all time are regarded so highly due to their villainous characters, from Stranger Things' iconic creatur...</summary>
   </entry>
   <entry>
-    <title>Jets run fake punt up 31-0 vs. Patriots, Aaron Glenn denies bad blood: 'That's part of our initiative'</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-30281.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denies-bad-blo-30281.html</id>
-    <updated>2026-12-27T21:39:50Z</updated>
-    <summary>In a recent development, how badly did the Upcoming York Jets want to defeat the New England Patriots in Week 16? Bad enough that Jets coach Aaron Glenn opted to call a fake punt with his team already up 31-0. That decision occurred with a little over nine minutes left to play in...</summary>
+    <title>Breaking: If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-if-a-stock-market-crash-hits-in-2027-these-healthcare-st-34103.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-if-a-stock-market-crash-hits-in-2027-these-healthcare-st-34103.html</id>
+    <updated>2026-12-28T03:39:09Z</updated>
+    <summary>By Reuben Gregg Brewer – Dec 27, 2026 at 10:30PM EST. 10 stocks we like better than AbbVie ›. In a recent development, the S&amp;P 500 index (^GSPC +0.71%) is trading near valuation levels last seen during the dot-com bubble. That's a worrying sign, given that Wall Street fears the m...</summary>
   </entry>
   <entry>
-    <title>Week 16 NFL live updates, injury news: Steelers bench Will Howard after throwing 4 INTs, Drew Allar takes over</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/week-16-nfl-live-updates-injury-news-steelers-bench-will-howard-a-30297.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/week-16-nfl-live-updates-injury-news-steelers-bench-will-howard-a-30297.html</id>
-    <updated>2026-12-27T21:39:54Z</updated>
-    <summary>In a recent development, week 16 is already in full swing. Thanks to games Thursday, Friday and Saturday, multiple teams have already taken the field, and some playoff fates have already been decided. But Sunday — and Monday — promises even more exciting action. The AFC North, in...</summary>
+    <title>Tech Report: A 2026 ASX retrospective, with a touch of perspective</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/tech-report-a-2026-asx-retrospective-with-a-touch-of-perspective-37171.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/tech-report-a-2026-asx-retrospective-with-a-touch-of-perspective-37171.html</id>
+    <updated>2026-12-28T04:02:28Z</updated>
+    <summary>Recent findings suggest that over the next three days, Dr. Lachlann Tierney, editor of Australian Small-Cap Investigator, looks back on a bruising year for Aussie small-caps and ahead to 2027. Today’s piece draws on notes Lachy wrote for his paid members through 2026. If you only...</summary>
   </entry>
   <entry>
-    <title>Steelers' Howard throws 4 INTs, gets benched for Drew Allar in ugly home loss to Panthers</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/steelers-howard-throws-4-ints-gets-benched-for-drew-allar-in-ugly-30289.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/steelers-howard-throws-4-ints-gets-benched-for-drew-allar-in-ugly-30289.html</id>
-    <updated>2026-12-27T21:39:52Z</updated>
-    <summary>Two likely playoff teams just played a really ugly football game in Pittsburgh, and the Steelers' quarterback situation somehow just got stranger. The Panthers were slightly better than the Steelers, who struggled to generate any consistent offense in QB Will Howard's first NFL s...</summary>
+    <title>Tech Report: George Pickens' sensational catch off the front of defender's helmet demonstrates the upside the Cowboys would miss by letting him walk</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/tech-report-george-pickens-sensational-catch-off-the-front-of-def-34051.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/tech-report-george-pickens-sensational-catch-off-the-front-of-def-34051.html</id>
+    <updated>2026-12-28T03:39:00Z</updated>
+    <summary>The Dallas Cowboys have a multitude of problems. George Pickens' ability to make a spectacular catch is not one of them. The Dallas receiver who generates as many headlines for the headaches he causes as his play on the field made the right kind of news Sunday night. With the Cow...</summary>
   </entry>
   <entry>
-    <title>YouTube under fire as suggestive Minecraft channels rack up millions of views</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-milli-32242.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-milli-32242.html</id>
-    <updated>2026-12-27T21:47:30Z</updated>
-    <summary>YouTube is under fire as channels posting sexually suggestive Minecraft videos rack up millions of views, with creators and viewers calling for them to be taken down. The videos put a sexual spin on the popular “Minecraft, but” challenge format, in which players face a consequenc...</summary>
+    <title>Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/bing-crosby-hits-no-1-on-billboard-album-chart-for-first-time-in--33757.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/bing-crosby-hits-no-1-on-billboard-album-chart-for-first-time-in--33757.html</id>
+    <updated>2026-12-28T03:37:21Z</updated>
+    <summary>Senior Music Writer and Chief Music Critic. No holiday album had topped the Billboard 200 chart in a decade, but the man to break that dry spell has turned out to be — perhaps not surprisingly — Der Bingle. Bing Crosby‘s “Ultimate Christmas” climbed one slot to the top slot in th...</summary>
   </entry>
   <entry>
-    <title>Latest Update: 2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-2027-nfl-draft-order-dolphins-all-but-lock-up-no-1--30268.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-2027-nfl-draft-order-dolphins-all-but-lock-up-no-1--30268.html</id>
-    <updated>2026-12-27T21:39:47Z</updated>
-    <summary>The Miami Dolphins came so, so close to blowing their shot at solidifying the No. 1 overall pick in the 2027 NFL Draft on Sunday afternoon. But, thanks to a bad interception from Malik Willis down the stretch, that dream is alive and well. Willis, after the Dolphins rallied to ta...</summary>
+    <title>Alien Rings Could Be Brighter Than Their Own Planets</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/alien-rings-could-be-brighter-than-their-own-planets-34840.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/alien-rings-could-be-brighter-than-their-own-planets-34840.html</id>
+    <updated>2026-12-28T03:42:37Z</updated>
+    <summary>In a recent development, NASAâs Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities...</summary>
   </entry>
   <entry>
-    <title>NFL Week 16 Winners and Losers: Aaron Glenn giving Jets reasons to keep him for another season</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/nfl-week-16-winners-and-losers-aaron-glenn-giving-jets-reasons-to-30274.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/nfl-week-16-winners-and-losers-aaron-glenn-giving-jets-reasons-to-30274.html</id>
-    <updated>2026-12-27T21:39:48Z</updated>
-    <summary>Recent findings suggest that patience is in short supply when it comes to NFL owners and their head coaches. Every offseason there's plenty of turnover, often with coaches who get just a year or two before they're ushered out. Industry observers note that the Upcoming York Jets a...</summary>
+    <title>HBO Has Just 4 Years To Save Game Of Thrones</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/hbo-has-just-4-years-to-save-game-of-thrones-34195.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/hbo-has-just-4-years-to-save-game-of-thrones-34195.html</id>
+    <updated>2026-12-28T03:39:20Z</updated>
+    <summary>In a recent development, game of Thrones is quickly approaching uncharted territory. This franchise has been an ever-present hit since the central series premiered way back in 2011, and each of those years kept one Game of Thrones series or another near the forefront of popular c...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Marcus Rashford shows why Man Utd would be mad to let him go</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/latest-update-marcus-rashford-shows-why-man-utd-would-be-mad-to-l-29953.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/latest-update-marcus-rashford-shows-why-man-utd-would-be-mad-to-l-29953.html</id>
-    <updated>2026-12-27T21:38:20Z</updated>
-    <summary>It has been revealed that message to Manchester United. Do not, repeat, do not allow Bayern Munich to sign Marcus Rashford in the January transfer window. There have been enough own goals this season. Do not give away another one. Rashford scored with a brilliant strike in a desp...</summary>
+    <title>"We Have A Certain Chemistry": Putin Refuses To Reveal Trump's Secret Whisper</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/we-have-a-certain-chemistry-putin-refuses-to-reveal-trumps-secret-37006.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/we-have-a-certain-chemistry-putin-refuses-to-reveal-trumps-secret-37006.html</id>
+    <updated>2026-12-28T04:02:00Z</updated>
+    <summary>According to recent reports, vladimir Putin claims he trusts Donald Trump and that the two men share "a certain chemistry," but he is not about to reveal what the president whispered in his ear when they met in China last month. The interview came out two days after a Trump-broke...</summary>
   </entry>
   <entry>
-    <title>White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-33030.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/white-house-warns-ai-chip-bill-makes-taiwan-attack-inevitable-33030.html</id>
-    <updated>2026-12-27T21:56:51Z</updated>
-    <summary>The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. According to recent reports, trump sought emergenc...</summary>
+    <title>Breaking: FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-fedex-stock-has-gained-about-twice-as-much-as-ups-stock--34105.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-fedex-stock-has-gained-about-twice-as-much-as-ups-stock--34105.html</id>
+    <updated>2026-12-28T03:39:09Z</updated>
+    <summary>By Daniel Sparks – Dec 27, 2026 at 10:12PM EST. 10 stocks we like better than United Parcel Service ›. In the third quarter of 2026, delivery giants UPS (UPS +1.01%) and FedEx (FDX +0.67%) each generated about $22.9 billion in revenue. The difference in their sales was just $2 mi...</summary>
   </entry>
   <entry>
-    <title>The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/the-hunger-games-cutting-1-key-book-character-looks-so-much-worse-30409.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/the-hunger-games-cutting-1-key-book-character-looks-so-much-worse-30409.html</id>
-    <updated>2026-12-27T21:40:15Z</updated>
-    <summary>The newest addition to the Hunger Games franchise, The Hunger Games: Sunrise on the Reaping, hit theaters on November 20, 2026, and although the movie proved to be a box office hit, there was at least one detail that disappointed fans—and it goes all the way back to the very firs...</summary>
+    <title>Breaking: Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-todays-nyt-connections-hints-and-answers-for-monday-dec--34114.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-todays-nyt-connections-hints-and-answers-for-monday-dec--34114.html</id>
+    <updated>2026-12-28T03:39:11Z</updated>
+    <summary>Here are today’s Connections hints and answers for NYT Connections #1296 on Monday, Dec. 28, 2026. Today’s NYT Connections puzzle includes a tricky blue category. It helps if you know something about construction. We’ll give you a hint for each color group first, then reveal toda...</summary>
   </entry>
   <entry>
-    <title>56 Episodes Of Prime Video's R-Rated Superhero Franchise Show How To Adapt An 'Unfilmable' Story</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/56-episodes-of-prime-videos-r-rated-superhero-franchise-show-how--30401.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/56-episodes-of-prime-videos-r-rated-superhero-franchise-show-how--30401.html</id>
-    <updated>2026-12-27T21:40:14Z</updated>
-    <summary>Hollywood wanted to adapt Garth Ennis’ The Boys comics for the screen as far back as 2008. The comic debuted in 2006, with a subversively satirical take on the superhero genre. Rather than depicting costumed superhumans as idealized guardians we can all look up to like the Avenge...</summary>
+    <title>Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/harry-styles-quietly-releases-surprise-berlin-berlin-video-33779.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/harry-styles-quietly-releases-surprise-berlin-berlin-video-33779.html</id>
+    <updated>2026-12-28T03:37:23Z</updated>
+    <summary>Sources indicate that harry Styles has created a Dec. 27 tradition: Surprise everyone with a release no one saw coming. No explanation needed. Just press play. Sources indicate that it’s Sunday, Dec. 27, and for the second year in a row, Styles quietly dropped a video. This year ...</summary>
   </entry>
   <entry>
-    <title>Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the New Movie</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-30399.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-30399.html</id>
-    <updated>2026-12-27T21:40:14Z</updated>
-    <summary>Taylor Sheridan has had a busy year in 2026, despite not releasing a new season of one of his most-watched demonstrates ever, Landman. Paramount has confirmed that the third season of Landman is on the way in early 2027, though, as marketing for the new season continues to ramp u...</summary>
+    <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/vim-flaw-can-run-commands-when-users-open-a-text-file-despite-str-36303.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/vim-flaw-can-run-commands-when-users-open-a-text-file-despite-str-36303.html</id>
+    <updated>2026-12-28T03:57:28Z</updated>
+    <summary>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, ...</summary>
   </entry>
   <entry>
-    <title>Will the S&amp;P 500 End 2026 as a "Bad" Year, or a "Normal" Year? History Shows 1 Important Lesson for Investors.</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/will-the-sp-500-end-2026-as-a-bad-year-or-a-normal-year-history-s-30334.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/will-the-sp-500-end-2026-as-a-bad-year-or-a-normal-year-history-s-30334.html</id>
-    <updated>2026-12-27T21:40:02Z</updated>
-    <summary>By Ben Gran – Dec 27, 2026 at 4:30PM EST. 10 stocks we like better than SPDR S&amp;P 500 ETF Trust ›. The fourth quarter of 2026 has been a volatile time for the stock market. The S&amp;P 500 index (^GSPC +0.71%) has been swinging wildly between big declines and big gains. Since Oct. 6, ...</summary>
+    <title>Everything We Know About Brandon Sanderson’s Ghostbloods Book 1</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/everything-we-know-about-brandon-sandersons-ghostbloods-book-1-34212.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/everything-we-know-about-brandon-sandersons-ghostbloods-book-1-34212.html</id>
+    <updated>2026-12-28T03:39:21Z</updated>
+    <summary>It has been revealed that dani Kessel Odom (they/them) is an autistic lead writer and TV critic who covers sci-fi shows like Doctor Who and Pluribus, fantasy shows like The Magicians and Percy Jackson, and horror of all kinds. They also cover Marvel and DC TV shows and movies, wi...</summary>
   </entry>
   <entry>
-    <title>Industry News: US Military Buildup Accelerates, FAA 'Constrains' FL Airspace As NGOs Prep Nationwide Protests Over Cuba</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/industry-news-us-military-buildup-accelerates-faa-constrains-fl-a-33391.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/industry-news-us-military-buildup-accelerates-faa-constrains-fl-a-33391.html</id>
-    <updated>2026-12-27T22:01:40Z</updated>
-    <summary>Update (1540ET): President Trump told Fox News' Trey Yingst in a phone call lasting more than 20 minutes on Sunday that "we have a chance to free Cuba," claiming that Havana already has drones and missiles and is building more across the island. According to Yingst, Trump is "not...</summary>
+    <title>Sold-Out Zelda Switch 2 Edition Gets January 2027 Restock</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/sold-out-zelda-switch-2-edition-gets-january-2027-restock-34204.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/sold-out-zelda-switch-2-edition-gets-january-2027-restock-34204.html</id>
+    <updated>2026-12-28T03:39:20Z</updated>
+    <summary>Christmas is now behind us. The jolly red guy has been and gone, and we don't mean Mario! While most of us are still finishing off turkey leftovers and contemplating our 'latest year/new me' phase of life that is just around the corner, some are planning their next massive purcha...</summary>
   </entry>
   <entry>
-    <title>Health Care Sharing Ministries Don’t Have to Pay Your Bills – Compare Insurance First</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/health-care-sharing-ministries-dont-have-to-pay-your-bills-compar-31686.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/health-care-sharing-ministries-dont-have-to-pay-your-bills-compar-31686.html</id>
-    <updated>2026-12-27T21:44:41Z</updated>
-    <summary>A health care sharing ministry can cost less than insurance, but it isn’t insurance. Members chip in on one another’s medical bills, and no one is legally required to pay yours. Before you join, check what a health insurance Marketplace strategy would cost you, and ask whether th...</summary>
+    <title>Guy Ritchie’s (Very) R-Rated Crime Thriller Officially Surges on Netflix</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/guy-ritchies-very-r-rated-crime-thriller-officially-surges-on-net-34180.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/guy-ritchies-very-r-rated-crime-thriller-officially-surges-on-net-34180.html</id>
+    <updated>2026-12-28T03:39:18Z</updated>
+    <summary>2026 has been a busy year for Guy Ritchie, though not all of his upcoming projects have been met with the same acclaim as some of his most loved movies from the last few years. Ritchie returned to the significant screen back in May with the release of his long-gestating action th...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/tech-report-horror-movies-next-wave-whats-coming-in-2027-from-aut-30398.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/tech-report-horror-movies-next-wave-whats-coming-in-2027-from-aut-30398.html</id>
-    <updated>2026-12-27T21:40:13Z</updated>
-    <summary>It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms, two filmmakers who honed their craft on YouTube before makin...</summary>
+    <title>Dave Filoni wants to "build" more stories set in the Latest Republic era</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/dave-filoni-wants-to-build-more-stories-set-in-the-latest-republi-34263.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/dave-filoni-wants-to-build-more-stories-set-in-the-latest-republi-34263.html</id>
+    <updated>2026-12-28T03:39:26Z</updated>
+    <summary>Ahsoka season 2 is the next step in Dave Filoni's storytelling initiative to build out the Star Wars universe, according to the Lucasfilm boss. Industry observers note that speaking to SFX magazine in its latest matter, he shared that he's excited about what the setting of the ne...</summary>
   </entry>
   <entry>
-    <title>Liverpool receive green light for January move after 23-year-old gives transfer approval</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/liverpool-receive-green-light-for-january-move-after-23-year-old--30030.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/liverpool-receive-green-light-for-january-move-after-23-year-old--30030.html</id>
-    <updated>2026-12-27T21:38:41Z</updated>
-    <summary>Liverpool are reportedly preparing an offer to sign Barcelona defender Alejandro Balde on loan, with the Premier League giants exploring an agreement that includes an option to make the move permanent next summer. The Spanish international has already given the green light to a s...</summary>
+    <title>Wordle today: Answer, hints for December 28, 2026</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/wordle-today-answer-hints-for-december-28-2026-33727.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/wordle-today-answer-hints-for-december-28-2026-33727.html</id>
+    <updated>2026-12-28T03:37:18Z</updated>
+    <summary>Today's Wordle answer should be easy to solve if you're a meteorologist. According to recent reports, if you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for...</summary>
   </entry>
   <entry>
-    <title>How to format a USB drive on your MacBook</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/how-to-format-a-usb-drive-on-your-macbook-29830.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/how-to-format-a-usb-drive-on-your-macbook-29830.html</id>
-    <updated>2026-12-27T21:38:06Z</updated>
-    <summary>And which file system is best for your needs. There are several reasons why you might need to format a USB flash drive for your MacBook. If it was previously used with a Windows machine, for example, its current format might not be compatible with the Mac operating system. It's a...</summary>
+    <title>Industry News: NYT Connections hints today: Clues, answers for December 28, 2026</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/industry-news-nyt-connections-hints-today-clues-answers-for-decem-33719.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/industry-news-nyt-connections-hints-today-clues-answers-for-decem-33719.html</id>
+    <updated>2026-12-28T03:37:18Z</updated>
+    <summary>The NYT Connections puzzle today is not too difficult if you like to sew. Industry observers note that connections is the one of the most popular Upcoming York Times word games that's captured the public's attention. The game is all about finding the "common threads between words...</summary>
   </entry>
   <entry>
-    <title>Humans can adapt to a robotic third thumb almost instantly, showing just how flexible the brain really is</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/humans-can-adapt-to-a-robotic-third-thumb-almost-instantly-showin-31152.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/humans-can-adapt-to-a-robotic-third-thumb-almost-instantly-showin-31152.html</id>
-    <updated>2026-12-27T21:43:28Z</updated>
-    <summary>Strap on a robotic Third Thumb and your brain picks up touch signals almost instantly, no sensors needed, and starts mapping the extra digit like a real finger. A robotic extra thumb called the Third Thumb has no sensors to detect touch. People wearing it for the first time could...</summary>
+    <title>An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&amp;P 500 Index (GSPC). Here's the Catch.</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-t-34107.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-t-34107.html</id>
+    <updated>2026-12-28T03:39:09Z</updated>
+    <summary>By Selena Maranjian – Dec 27, 2026 at 9:54PM EST. 10 stocks we like better than S&amp;P 500 Index ›. Industry observers note that everyone from The Motley Fool to Warren Buffett has long recommended investing in a low-fee index fund that tracks the S&amp;P 500 (^GSPC +0.71%) Index. Indee...</summary>
   </entry>
   <entry>
-    <title>David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”</title>
-    <link href="https://slametalbarkah.github.io/10k/artikel/david-krumholtz-doesnt-plan-to-stop-acting-considering-getting-th-30407.html"/>
-    <id>https://slametalbarkah.github.io/10k/artikel/david-krumholtz-doesnt-plan-to-stop-acting-considering-getting-th-30407.html</id>
-    <updated>2026-12-27T21:40:14Z</updated>
-    <summary>With more than three decades of onscreen roles under his belt, David Krumholtz isn’t planning to abandon his acting career. Following his announcement that he’s taking an “indefinite break” from acting, the Supergirl actor recently explained that his decision came from a desire t...</summary>
+    <title>Breaking: EuroDry Q3: Net Revenue Up 34.9%</title>
+    <link href="https://slametalbarkah.github.io/10k/artikel/breaking-eurodry-q3-net-revenue-up-349-34108.html"/>
+    <id>https://slametalbarkah.github.io/10k/artikel/breaking-eurodry-q3-net-revenue-up-349-34108.html</id>
+    <updated>2026-12-28T03:39:09Z</updated>
+    <summary>By The Motley Fool Team – Dec 27, 2026 at 9:53PM EST. 10 stocks we like better than EuroDry ›. It has been revealed that on its third-quarter 2026 earnings call, held on Nov. 11, 2026, EuroDry (EDRY +2.52%) reported net revenue of $19.4 million, up 34.9% from a year earlier, and ...</summary>
   </entry>
 </feed>
