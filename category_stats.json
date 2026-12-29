@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-28T22:14:45+07:00",
-  "total_articles": 1723,
+  "generated_at": "2026-12-29T08:38:29+07:00",
+  "total_articles": 1988,
   "by_category": {
-    "Business & Policy": 140,
-    "General": 1321,
-    "Gadgets": 52,
-    "AI & Tech": 152,
-    "Hardware & Chips": 33,
-    "EV & Auto": 25
+    "General": 1500,
+    "Gadgets": 57,
+    "Business & Policy": 168,
+    "AI & Tech": 192,
+    "EV & Auto": 38,
+    "Hardware & Chips": 33
   },
   "top_sources": {
-    "Co": 171,
+    "Co": 126,
+    "Forbes": 54,
     "Moneycrashers": 45,
-    "Fool": 45,
-    "Forbes": 43,
-    "Zerohedge": 37,
-    "Cbssports": 32,
-    "Collider": 30,
-    "Engadget": 30,
+    "Prnewswire": 40,
+    "Fool": 37,
+    "Earth": 31,
+    "Cbc": 31,
+    "Zerohedge": 31,
+    "Cbssports": 30,
     "Screenrant": 29,
-    "Earth": 29,
-    "Usmagazine": 29,
-    "Prnewswire": 26,
-    "Cbc": 25,
-    "Tomshardware": 25,
-    "Cinemablend": 25
+    "Collider": 27,
+    "Com": 27,
+    "Investinglive": 27,
+    "Tomshardware": 27,
+    "Football365": 25
   }
 }
