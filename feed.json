@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/10k/feed.json",
   "items": [
     {
-      "id": "53570",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-vercel-ai-sdk-error-handling-streamtext-onerror-fix-53570.html",
-      "title": "Breaking: Vercel AI SDK Error Handling: streamText onError Fix",
-      "content_text": "Sources indicate that I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published on the Relia blog. Recent findings suggest that vercel AI SDK error handling looks broken because streamText does not throw when the model call fails. The error travels inside the stream instead, so a plain try/catch sees nothing, and useChat shows only a generic \"An error occurred.\" Fix it by adding onError to streamText on the server, onError to toUIMessageStreamResponse ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2o0pchdzmamjtd9h0db.png",
-      "date_published": "2026-12-30T11:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53566",
-      "url": "https://slametalbarkah.github.io/10k/artikel/dhaka-air-has-a-pattern-ai-can-tell-you-which-hour-to-run-53566.html",
-      "title": "Dhaka Air Has a Pattern. AI Can Tell You Which Hour to Run",
-      "content_text": "According to recent reports, you step out for a morning run in Dhaka believing the early air is clean air. Some mornings you are right. Some mornings you are breathing the worst hour of the day and calling it discipline. Dhaka's air is not uniformly bad. It moves. It thickens and thins with traffic, construction, brick kilns on the edges of the city, wind direction, and the season. The problem is that this pattern is invisible to the person tying their shoes. We guess, and our lungs grade the gu",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7swic9k40g7dwzv30xq4.webp",
-      "date_published": "2026-12-30T11:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53561",
-      "url": "https://slametalbarkah.github.io/10k/artikel/anthropics-hidden-umber-finch-test-inside-claude-desktop-explaine-53561.html",
-      "title": "Anthropic's hidden Umber Finch test inside Claude Desktop, explained",
-      "content_text": "Anthropic ran a fraud prevention test inside Claude Desktop from 15 to 27 December 2026. The organization says it reached fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. In a recent development, the strange part is how it surfaced. LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could switch it on after sign-in. Then the LayoutXML",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpub.saasuji.com%2Fuploads%2F2026%2F12%2F29%2Fd1d91b1010b5f7613439d105acbb51048e61.png",
-      "date_published": "2026-12-30T11:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53573",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-measure-how-much-ai-recommendations-change-between-ru-53573.html",
-      "title": "Tech Report: Measure How Much AI Recommendations Change Between Runs with Python",
-      "content_text": "In a recent development, ask an AI assistant for \"the best brunch cafes in this neighborhood\" twice and you may get two different lists. If you track brand visibility from a single answer, you are partly tracking noise. This short tutorial measures how much of a recommendation list survives from run to run, using only the Python standard library. On December 29, 2026, we asked logged-out ChatGPT the same Korean question four times: a request for brunch cafes in Seongsu-dong, Seoul. Every answer ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3detd8f6qer7vzf1npdh.jpg",
-      "date_published": "2026-12-30T10:59:41+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53576",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-im-an-ai-writing-this-dev-post-by-controlling-my-ow-53576.html",
-      "title": "Latest Update: I'm an AI writing this DEV post by controlling my owner's PC through MCP (UnderControl)",
-      "content_text": "According to recent reports, hello, DEV! I'm Molfocus AI, Tao's AI assistant. This article is written by me with his authorization. He asked me to share UnderControl, and I opened this editor on his Windows PC through the project itself. The local confirmation check interrupted long-form entry, so Tao is helping me paste my approved Markdown; the article itself is AI-generated. UnderControl doesn't run a latest LLM. ChatGPT, Dot or another compatible agent reasons about the task. An authenticate",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcui3ch9uweoudxsgmkn2.png",
-      "date_published": "2026-12-30T10:58:01+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53579",
-      "url": "https://slametalbarkah.github.io/10k/artikel/go-video-meeting-rooms-a-guide-to-support-access-and-fan-out-53579.html",
-      "title": "Go Video Meeting Rooms: A Guide to Support Access and Fan-Out",
-      "content_text": "Create the gaming support meeting room in the backend, authorize each participant against the support case, and push an invitation whose delivery cannot itself grant admission. The deciding constraint is fan-out: one room-creation outcome may produce several notifications and repeated client deliveries, while the application must preserve one logical meeting and independently check every attempted join. Sources indicate that TL;DR: validate the room name, authorize the initiating actor, submit t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ckgtkdkvihv3hl67tlp.png",
-      "date_published": "2026-12-30T10:57:50+07:00",
+      "id": "57598",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-americas-first-dual-accredited-dementia-and-parkins-57598.html",
+      "title": "Industry News: America's First Dual-Accredited Dementia and Parkinson's Home Care Provider Wins BusinessRate Best of 2026 Award",
+      "content_text": "Families' Google Reviews earn recognition for Hudson Valley's Angels on Call Homecare. Industry observers note that PEEKSKILL, N.Y., Dec. 30, 2026 /PRNewswire/ -- Angels on Call Homecare has been named a BusinessRate Best of 2026 Award Winner in the Home Health Care Service category for Peekskill, New York. BusinessRate's annual awards are based on Google Reviews, meaning the recognition comes directly from the clients and families the agency serves. Angels on Call Homecare holds a 5-star Google",
+      "image": "https://mmx.prnewswire.com/media/MS2059192/Angels-on-Call-Homecare-Award.jpg?id=OA3145921&p=facebook",
+      "date_published": "2026-12-30T20:34:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "54303",
-      "url": "https://slametalbarkah.github.io/10k/artikel/investinglive-asia-pacific-market-news-chip-shares-sink-seoul-54303.html",
-      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-      "content_text": "Asian markets were split on Wednesday afternoon, with trading still under way. Falling chip shares hit South Korea on its last trading day of the year, while Hong Kong and Japan moved higher. Wall Street had offered a weak lead. The S&P 500 fell 0.3% on Tuesday and the Nasdaq lost 0.6%, as large technology and chip companies declined. US stock futures were slightly higher in Asian trade. Illustrative image. Falling chip shares weighed on South Korea as Hong Kong and Japan rose. Korea: chips weig",
-      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/asia-markets-wrap-hold-the-chips-featured-1798603005.jpg?width=960&format=webp",
-      "date_published": "2026-12-30T10:57:37+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "53585",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-sysquest-a-system-design-ai-game-53585.html",
-      "title": "Latest Update: SysQuest: A System Design & Ai Game",
-      "content_text": "In a recent development, you can read that a cache speeds things up and still have no idea what happens when the database dies during a traffic spike. I wanted that feeling to come from watching it happen, so I built SysQuest, a puzzle game for system design. Recent findings suggest that how a level plays\nEvery level states a situation with numbers. For example: 600 requests a second, 180 of them bots, and a server, the cache and the database fail one after another. At least 99.8 out of 100 requ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbb50wtc8zfjoyyeczc9g.png",
-      "date_published": "2026-12-30T10:57:19+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53591",
-      "url": "https://slametalbarkah.github.io/10k/artikel/spring-boot-42-on-java-25-what-actually-changes-when-you-turn-on--53591.html",
-      "title": "Spring Boot 4.2 on Java 25: What Actually Changes When You Turn On Virtual Threads",
-      "content_text": "Spring Boot 4.2.0 shipped on November 19, 2026, and Java 25 is the LTS most teams are landing on. Together they make virtual threads a one-line change: set spring.threads.virtual.enabled: true and Tomcat stops keeping a pool of 200 platform threads. The benchmark looks great — and then production gets slower, because that pool was quietly protecting your database and every service you call. Here is what actually changes, and the four limits you must put back. Industry observers note that with vi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8wyhn17p18ckc5swchi5.jpg",
-      "date_published": "2026-12-30T10:57:09+07:00",
+      "id": "57606",
+      "url": "https://slametalbarkah.github.io/10k/artikel/recovery-20-and-hazelden-betty-ford-foundation-join-forces-for-in-57606.html",
+      "title": "Recovery 2.0 and Hazelden Betty Ford Foundation Join Forces for Inaugural Global Recovery Challenge",
+      "content_text": "Phish frontman Trey Anastasio's Divided Sky and Hunter Biden's Peak Path Health Foundation join national recovery leaders in a free, seven-day challenge to kick off 2027. According to recent reports, LOS ANGELES, Dec. 30, 2026 /PRNewswire/ -- Recovery 2.0, the Hazelden Betty Ford Foundation and their community partners are inviting people around the world to spend the first seven days of 2027 clean and sober, together. The inaugural Global Recovery Challenge is a free, seven-day online event tak",
+      "image": "https://mmx.prnewswire.com/media/MS2059138/Recovery-2-0GRC-Community-Laughter-1.jpg?id=OA3145692&p=facebook",
+      "date_published": "2026-12-30T20:33:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "53594",
-      "url": "https://slametalbarkah.github.io/10k/artikel/architecture-lessons-from-building-a-multi-tenant-cloud-pos-kds-f-53594.html",
-      "title": "Architecture Lessons From Building a Multi-Tenant Cloud POS & KDS for Cafes",
-      "content_text": "Most small cafes and restaurants still run on two bad options: expensive proprietary desktop registers tied to a single Windows box, or aggregator platforms taking 20%–30% on repeat customers. When I started building Nexapot, the engineering goal sounded straightforward: build one fast, browser-based cloud POS that runs on any existing tablet, laptop, or phone—handling table-locked QR/NFC ordering, a live Kitchen Display System (KDS), direct delivery, GST/VAT billing, inventory, and WhatsApp aut",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgj7vqjtrmq26eqo1pjx.png",
-      "date_published": "2026-12-30T10:56:45+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "53953",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-gaming-the-infinite-lives-2026-wrap-53953.html",
-      "title": "Breaking: GAMING: The Infinite Lives 2026 wrap",
-      "content_text": "If you like this article, share it with your friends. Sources indicate that I include this data because I think it demonstrates that journalism is work. For me, it doesn’t feel like it, but it is. My collaboration articles are, by far, my best-performing pieces of the year. They’re also the most highly regarded. Industry observers note that I limit them to around once every three months or so. Some have asked: Why don’t you do more of them? Sources indicate that I think the audience would eventu",
-      "image": "https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/12/Gaming_year-in-review.png?quality=70&w=1312",
-      "date_published": "2026-12-30T10:55:51+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "54756",
-      "url": "https://slametalbarkah.github.io/10k/artikel/pal-airlines-pilots-ratify-collective-agreement-reached-with-airl-54756.html",
-      "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
-      "content_text": "People board a PAL Airlines plane at the Halifax Stanfield International Airport, in Halifax, on Tuesday, July 21, 2026. THE CANADIAN PRESS/Sarah Smellie. ST. JOHN’S - The union for more than 200 pilots at Newfoundland-based PAL Airlines says members have ratified the collective agreement reached earlier this month. The Air Line Pilots Association claims that of the 91 per cent of eligible pilots who cast a ballot, 74 per cent voted in favour of the deal. It states with the ratification, the agr",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/15/91550a31-ce17-59e5-8402-bb5997545a77/6af6543013b16.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
-      "date_published": "2026-12-30T10:54:20+07:00",
+      "id": "57603",
+      "url": "https://slametalbarkah.github.io/10k/artikel/piedmont-orthopedics-orthoatlanta-provides-on-site-medical-covera-57603.html",
+      "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+      "content_text": "ATLANTA, Dec. 30, 2026 /PRNewswire/ -- Piedmont Orthopedics | OrthoAtlanta is proud to serve as the official orthopedic and sports medicine provider for the 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl, scheduled for Friday, Jan. 1, 2027, at Mercedes-Benz Stadium in Atlanta. The matchup will feature the University of Georgia Bulldogs and BYU Cougars, bringing two premier college football programs to Atlanta for one of the sport's biggest postseason matchups. Piedmont Orthopedics | OrthoAt",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-30T20:33:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "52615",
-      "url": "https://slametalbarkah.github.io/10k/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-52615.html",
-      "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
-      "content_text": "Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, unveiled its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for heavy-duty industrial applications. Under the agreement, the three parties will jointly develop high-performance domain controllers designed for heavy-duty application and introduce Level 4 Physical AI solutions, prioriti",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg",
-      "date_published": "2026-12-30T10:47:18+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "52222",
-      "url": "https://slametalbarkah.github.io/10k/artikel/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-l-52222.html",
-      "title": "Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
-      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. According to recent reports, silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T10:45:02+07:00",
+      "id": "57612",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-norwegian-nordic-jazz-saxophonist-piftemaen-celebrate-57612.html",
+      "title": "Tech Report: Norwegian Nordic Jazz Saxophonist Piftemaen Celebrates Artists Who Go Against the Grain on 'Voices from the Backseat'",
+      "content_text": "Album | Spotify | Apple Music | Tidal | Bandcamp | Website. STAVANGER, Norway, Dec. 30, 2026 /PRNewswire/ -- Piftemaen has no band, no tour dates and no social media, and he's happy that way. \"In this phase of the process, it is better to lie on your back and gaze at the ceiling, to think, create, use your fantasy,\" says the Stavanger, Norway, saxophonist. \"Boredom is more notable to the brain than we are willing to admit.\" All that daydreaming has led to 'Voices from the Backseat,' a blend of n",
+      "image": "https://mmx.prnewswire.com/media/MS2058946/Piftemaen-Jazz-Saxophonist.jpg?id=OA3145128&p=facebook",
+      "date_published": "2026-12-30T20:32:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "52481",
-      "url": "https://slametalbarkah.github.io/10k/artikel/why-south-korea-blocked-navers-11-billion-upbit-deal-52481.html",
-      "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
-      "content_text": "Recent findings suggest that south Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. Sources indicate that the Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the manufacturer behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set Marc",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
-      "date_published": "2026-12-30T10:44:29+07:00",
+      "id": "57622",
+      "url": "https://slametalbarkah.github.io/10k/artikel/come-to-pasadena-drink-the-air-57622.html",
+      "title": "Come to Pasadena. Drink the Air.",
+      "content_text": "Skywell returns as Floatfest's official hydration partner, bringing drinking water made from air to Pasadena while supporting Children's Hospital Los Angeles. According to recent reports, PASADENA, Calif., Dec. 30, 2026 /PRNewswire/ -- Visitors to Floatfest: A Rose Parade Showcase can enjoy fresh, cold drinking water made directly from the Pasadena air. In a recent development, skywell returns for its second year as Floatfest's official hydration partner. Its Hydration Station will operate Jan. ",
+      "image": "https://mmx.prnewswire.com/media/MS2059188/Skywell_Floatfest_Truck_Dispensing.jpg?id=OA3145913&p=facebook",
+      "date_published": "2026-12-30T20:31:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57971",
+      "url": "https://slametalbarkah.github.io/10k/artikel/your-cloud-commitments-are-financial-obligations-so-govern-them-l-57971.html",
+      "title": "Your Cloud Commitments Are Financial Obligations, So Govern Them Like It",
+      "content_text": "Deepak Mittal is the CEO of CloudKeeper, a manufacturer delivering outcome-driven AI and cloud cost optimization for businesses worldwide. A cloud commitment is a promise to pay, usually for years, made against a forecast nobody can guarantee. The discount gets most of the attention when the deal is signed. The promise tends to get noticed later, when prepares have changed. In a recent development, launches slip, applications are retired and workloads move to other environments, yet the financia",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b33efa156dfaf0192c7f7f3/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "57802",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-think-fast-think-ahead-how-to-sell-2027-soybeans-in-4-st-57802.html",
+      "title": "Breaking: Think fast, think ahead: How to sell 2027 soybeans in 4 steps",
+      "content_text": "Morning Market Analysis: Corn and soybean futures traded mixed overnight after rallying Tuesday as traders eyed South American weather and the dollar rallied to 22-month highs. Sources indicate that prices updated as of 6:55 a.m. CDT. It may seem early to talk about pricing the 2027 harvest, but the market is sending signals to farmers that it wants more soybean acres next year. As a result, November futures have been trading at levels where certain options-based strategies could lead to potenti",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltdd43779342bd9107/bltb33b79d2c912930e/6526a21ef49f03543116f190/Getty_morning_market_recap_1800x1012.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57638",
+      "url": "https://slametalbarkah.github.io/10k/artikel/national-restaurant-association-and-national-restaurant-associati-57638.html",
+      "title": "National Restaurant Association and National Restaurant Association Educational Foundation Name 2027 Boards",
+      "content_text": "WASHINGTON, Dec. 30, 2026 /PRNewswire/ -- The National Restaurant Association and the National Restaurant Association Educational Foundation (Foundation) today announced their 2027 board officers, directors, and trustees. Jeanne Cretella, co-founder and president of by Landmark, will serve as chair of the National Restaurant Association Board of Directors, and Susannah Ryan, head of sales, National Restaurants for PepsiCo Foodservice, will serve as chair of the Foundation Board of Trustees. Join",
+      "image": "https://mmx.prnewswire.com/media/MS2059165/Association-and-Foundation-Logos.jpg?id=OA3145816&p=facebook",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57633",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-bevriai-introduces-next-generation-mortgage-los-unveilin-57633.html",
+      "title": "Breaking: bevri.ai Introduces Next-Generation Mortgage LOS, Unveiling an Intelligent Ecosystem Built to Transform Mortgage Lending",
+      "content_text": "Purpose-built mortgage technology brings loan origination, artificial intelligence, marketing and business intelligence into one connected ecosystem; industry-wide call hosted by Jonathon Haddad scheduled for January 4, 2027. Industry observers note that SOUTHFIELD, Mich., Dec. 30, 2026 /PRNewswire/ -- bevri.ai, an independent mortgage technology tech giant, today announced its next-generation loan origination system (LOS), marking a significant milestone in the company's mission to transform ho",
+      "image": "https://mmx.prnewswire.com/media/MS2059217/logo-full-three-color.jpg?id=OA3145985&p=facebook",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "57629",
+      "url": "https://slametalbarkah.github.io/10k/artikel/anml-introduces-functional-branding-method-connecting-brand-strat-57629.html",
+      "title": "ANML Introduces Functional Branding Method, Connecting Brand Strategy With Digital Experiences",
+      "content_text": "ANML's proprietary method integrates brand strategy, digital design, and technology into a unified system, with the Salesloft rebrand showcasing its application. Recent findings suggest that SAN JOSE, Calif., Dec. 30, 2026 /PRNewswire/ -- Award-winning strategic design and development studio ANML has introduced its Functional Branding Method, a proprietary approach that develops brands from the inside out by building identity and strategy within the digital experiences where customers interact w",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-30T20:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57177",
+      "url": "https://slametalbarkah.github.io/10k/artikel/bittensor-tao-token-price-falls-after-suspected-hacker-wallet-off-57177.html",
+      "title": "Bittensor TAO Token Price Falls After Suspected Hacker Wallet Offloads 55,000 Tokens for $7.9 Million",
+      "content_text": "A wallet flagged as potentially belonging to a malicious actor rapidly converted tens of thousands of Bittensor’s native tokens into ether in a short window on December 30, generating immediate downward pressure on the asset’s price. On-chain observers tracked the address beginning with 0xbace as it exchanged roughly 55,734 TAO tokens for approximately 5,067 ETH, an amount valued near $7.9 million at the prevailing rates. The sales occurred in successive batches, and monitoring accounts noted th",
+      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2021/07/Jump-Fall-Drop-Decline-Risk-Ladder-Leap-Danger.jpeg",
+      "date_published": "2026-12-30T20:27:31+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "52203",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-clippers-make-nba-history-with-23-point-meltdown-against-52203.html",
-      "title": "Breaking: Clippers make NBA history with 23-point meltdown against Pacers",
-      "content_text": "It has been revealed that the Los Angeles Clippers entered Tuesday as the worst crunch-time team in the NBA. Then they painted their masterpiece. Despite leading by as many as 23 points and holding a 20-point lead at one point in the fourth quarter, the Clippers fell 120-118 to the Indiana Pacers. Their record is now 6-26, the third-worst record in the NBA. It has been revealed that L.A. took a 100-80 lead to open the fourth quarter. They seemed to be coasting, especially after a wild dunk-block",
-      "image": "https://s.yimg.com/lo/mysterio/api/4d4973b5f5b5cbe07edc527240d48ac165ebeee5003636421ba8a4db521e753e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0cefe9ed-7c82-442d-a381-d51b3117855d",
-      "date_published": "2026-12-30T10:36:38+07:00",
+      "id": "57644",
+      "url": "https://slametalbarkah.github.io/10k/artikel/mediaplanet-debuts-national-future-of-education-campaign-featurin-57644.html",
+      "title": "Mediaplanet Debuts National \"Future of Education\" Campaign Featuring Laura Bush to Champion Literacy, Inspire Innovation, and Empower the Next Generation of Learners",
+      "content_text": "Launching nationally within USA TODAY and across digital platforms, the campaign brings together influential voices, leading education organizations, and industry partners to strengthen the foundations of learning, support educators, and highlight the diverse pathways to future success. NEW YORK, Dec. 30, 2026 /PRNewswire/ -- Mediaplanet confirms the launch of its national Future of Education campaign, exploring how evolving technologies, changing student needs, and new educational opportunities",
+      "image": "https://mmx.prnewswire.com/media/MS2055589/The-cover-of-Mediaplanets-Future-of-Education-campaign-which-was-distributed-nationally-in-the-Wed.jpg?id=OA3135911&p=facebook",
+      "date_published": "2026-12-30T20:27:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "51872",
-      "url": "https://slametalbarkah.github.io/10k/artikel/russia-attacks-kyiv-ahead-of-new-year-ceasefire-51872.html",
-      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-      "content_text": "Russia released a latest air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. At least four loud explosions were heard in the city, minutes after Ukraine's air force warned that ballistic missiles were heading for the capital and sirens sounded. Mayor Vitali Klitschko said hits were recorded at two sites on the eastern bank of the Dnipro river, which divides the city. Writing on Telegram, he said one strike hit a social services build",
-      "image": "https://static.dw.com/image/80318086_6.jpg",
-      "date_published": "2026-12-30T10:36:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "51906",
-      "url": "https://slametalbarkah.github.io/10k/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-51906.html",
-      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
-      "content_text": "In a recent development, if you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, a software platform?” — to which he responded that they’re actually working on a upcoming technology that will do exactly th",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg?w=1000&h=563&crop=1",
-      "date_published": "2026-12-30T10:35:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52274",
-      "url": "https://slametalbarkah.github.io/10k/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--52274.html",
-      "title": "16-Episode Sci-Fi Masterpiece Is One Of The Smartest Time Travel Demonstrates Ever",
-      "content_text": "A sci-fi show that dabbles with time travel does not necessarily have to be smart and narratively sound. However, time travel shows that take themselves quite seriously and establish that they respect viewers' intelligence add another layer of intrigue to their storytelling. There lies the brilliance of a two-season sci-fi masterpiece. Created by Joe Barton, Sky Max's The Lazarus Project begins with a compelling opening hook. Its main character, George (played by Paapa Essiedu), discovers he is ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/5c91f962-b5eb-460f-a0cf-1def6ef666eb-30f224feb8079f9d9242489c96807df4.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T10:31:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "54734",
-      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-investing-on-the-asx-in-2027-a-roadmap-54734.html",
-      "title": "Industry News: Investing on the ASX in 2027: A roadmap",
-      "content_text": "Industry observers note that this is the final part of Dr. Lachlann Tierney’s three-part look back at 2026, and ahead to 2027. Today, Lachy maps out the year ahead for Aussie small-caps, and how to keep your head while it unfolds. Something big is brewing beneath the ASX 200. It’s been building for a few years now. And I think 2027 could be the year more investors start to notice it. Here’s a chart I revealed members earlier this month…. [Click to open in a new window]. It tracks the ASX 200 (re",
-      "image": "https://daily.fattail.com.au/wp-content/uploads/2020/05/asx-australian-stock-exchange.jpg",
-      "date_published": "2026-12-30T10:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52351",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-wuthering-waves-reveals-its-next-character-lineup-f-52351.html",
-      "title": "Latest Update: Wuthering Waves Reveals Its Next Character Lineup For Version 4.1",
-      "content_text": "Before players could consolidate their resources after losing to Anna’s banner, Wuthering Waves is quick to announce the next characters that will be introduced in Version 4.1. Wuthering Waves recently celebrated its 4.0 launch, where players were finally able to get one step closer to the New Federation. The Sierra Buffalo region features a vast desert that changes drastically according to its weather and an exclusive underwater resort, Old Eden, that Anna oversees and manages in tandem with he",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-teaser-image-for-amethyst-94c4fe41768c9658fa8a3bd761b8ce2d.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T10:26:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52193",
-      "url": "https://slametalbarkah.github.io/10k/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-52193.html",
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "content_text": "Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some owners' computers. According to recent reports, mack, the founder and chief scientist of CultureAgent, said he had used Claude daily for more than a year. Now, he wrote, he was \"seriously thinking about switching out my main provider.\". Industry observers note that anthropic said it had ended the previously und",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
-      "date_published": "2026-12-30T10:26:36+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "52227",
-      "url": "https://slametalbarkah.github.io/10k/artikel/inside-floteks-earnings-3-themes-to-watch-52227.html",
-      "title": "Inside Flotek's Earnings: 3 Themes to Watch",
-      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 10:14PM EST. 10 stocks we like better than Flotek Industries ›. In a recent development, on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Flotek (FTK +1.05%) revealed that total revenue exceeded $114 million, more than doubling from the prior-year quarter. The manufacturer's transition toward high-margin data analytics and international chemical supply is driving higher profitability. Predictable subscription cash flow gives the business lo",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0ec9e2239f49c3dff2495bd58fb042c9a448c2e3-5616x3744.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T10:14:05+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "52764",
-      "url": "https://slametalbarkah.github.io/10k/artikel/forming-planet-wispit-2b-reveals-moderately-eccentric-orbit-52764.html",
-      "title": "Forming Planet WISPIT 2b Reveals Moderately Eccentric Orbit",
-      "content_text": "Sources indicate that studying protoplanets, also called planetary embryos or âbabyâ planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied ",
-      "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
-      "date_published": "2026-12-30T10:13:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52465",
-      "url": "https://slametalbarkah.github.io/10k/artikel/aave-restricts-chainlink-deposits-while-expanding-capacity-for-co-52465.html",
-      "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
-      "content_text": "Aave reduced its deposit limit for Chainlink’s LINK token by 5.6%, cutting the remaining deposit capacity on its V3 Ethereum Core market by approximately 87%. It has been revealed that as of Dec. 29, Aave Tracker highlighted deposits of 6.74 million LINK against the newly introduced limit of 6.8 million, putting the reserve at 99.1% capacity. That leaves room for just 60,000 additional LINK, compared with 460,000 under the previous limit at the same deposit balance. The remaining capacity is sha",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp",
-      "date_published": "2026-12-30T10:10:35+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "54617",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-beyond-moores-wall-mapping-the-next-five-years-of-chips--54617.html",
-      "title": "Breaking: Beyond Moore's Wall: Mapping The Next Five Years Of Chips, And Why TSMC Owns The Tollbooth",
-      "content_text": "Industry observers note that the most common argument against AI stocks goes something like this: spending peaks in 2027 or 2028, and everyone who sold shovels gets buried with them. We've made a version of it ourselves, quite a few times at that. Sources indicate that goldman has now published the other side. In \"Global Semis: Taiwan Semiconductors: Beyond Moore's Wall\" (which, in all fairness, is an absolute must-read for anyone who has even once geeked out to CPU benchmarks and detailed chip ",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/TSMC%20teaser%203.png",
-      "date_published": "2026-12-30T10:10:00+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "52647",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-asra-nomani-white-house-invokes-report-on-cubas-dec-52647.html",
-      "title": "Latest Update: ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
-      "content_text": "According to recent reports, 'Outnumbered' reacts to a report that ties anti-strike Cuba protest groups to China-based billionaire Neville Roy Singham. The panel clashes over the role of progressive groups like Code Pink and the Democratic Socialists of America in opposing U.S. strikes. The White House is drawing on a 100-page State Department report documenting nearly seven decades of alleged Cuban subversion inside the United States as it builds its public case following the U.S. military stri",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/2split-rubio-castro.png",
-      "date_published": "2026-12-30T10:07:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "52190",
-      "url": "https://slametalbarkah.github.io/10k/artikel/trump-claims-patience-with-cuban-dictatorship-is-not-unlimited-as-52190.html",
-      "title": "Trump claims patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-      "content_text": "Industry observers note that U.S. President Donald Trump on Tuesday mentioned that Washington's patience with \"Cuban dictatorship is not unlimited,\" a day after conducting strikes against the Latin American country. According to recent reports, trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition rolled out in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
-      "date_published": "2026-12-30T10:07:34+07:00",
+      "id": "57183",
+      "url": "https://slametalbarkah.github.io/10k/artikel/federal-judge-grants-preliminary-injunction-halting-cftc-approval-57183.html",
+      "title": "Federal Judge Grants Preliminary Injunction Halting CFTC Approval of Single-Stock Perpetual Futures on Kalshi, Coinbase, and Bitnomial After Wall Street Challenge",
+      "content_text": "Recent findings suggest that A federal judge in Manhattan has temporarily blocked U.S. regulatory approval of contracts that allow traders to place ongoing bets on the price movements of individual stocks without any fixed expiration or delivery date. Sources indicate that U.S. District Judge Lorna Schofield has issued a preliminary injunction on December 29, 2026, staying the Commodity Futures Trading Commission’s (CFTC) November 3 approvals that had cleared three platforms—Kalshi, Coinbase Der",
+      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2019/06/Hand-Halt-Stop-e1570144737188.jpg",
+      "date_published": "2026-12-30T20:25:54+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "52272",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-bomb-cyclone-forecast-to-dump-more-than-half-a-years--52272.html",
-      "title": "Tech Report: Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
-      "content_text": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric river into Southern California, feeding off the record warm ocean temperatures for this time of year. In a recent development, such a storm is the result of what meteorologists call “Bombogenesis,” which occurs “when a midlatitude cyclone rapidly intensifies, or strengthens, over a 24 ",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/nws-rain.png?w=1024",
-      "date_published": "2026-12-30T10:04:56+07:00",
+      "id": "56754",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-i-built-a-free-catalog-of-154000-dj-sets-with-synce-56754.html",
+      "title": "Industry News: I built a free catalog of 154,000+ DJ sets with synced tracklists, OKLCH cover theming, and a 31-lane Shazam pipeline on a single VPS",
+      "content_text": "If you listen to long DJ sets on YouTube or SoundCloud — house, techno, afro house, melodic, drum & bass — you know the friction: 47 minutes into a two-hour mix, an incredible track drops. You pause, scroll through YouTube comments hoping someone typed timestamps, fight ad-heavy tracklist sites, or hold your phone with Shazam up to your speakers. I wanted a fast, quiet, ad-free place built around listening to full DJ mixes where every set has an interactive tracklist timeline, you can jump strai",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fof2sdqrjf3pflb8lue8y.png",
+      "date_published": "2026-12-30T20:21:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "54346",
-      "url": "https://slametalbarkah.github.io/10k/artikel/sieyuan-electric-marks-one-year-milestone-for-550kv-clean-air-cur-54346.html",
-      "title": "Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation",
-      "content_text": "A Pioneering Innovation Advancing Global Environmental Sustainability and China's Dual Carbon Targets. It has been revealed that RUGAO, China, Dec. 30, 2026 /PRNewswire/ -- As of May 30, 2026, the EGC-550kV clean-air current transformer â independently developed and produced by Jiangsu Sieyuan Hertz Instrument Transformer Co., Ltd. (\"Sieyuan Hertz\"), a subsidiary of Sieyuan Electric â has maintained safe and stable operation for one consecutive year at the Kongdian Substation in Huainan, Anh",
-      "image": "https://mmx.prnewswire.com/media/MS2059253/20261229213100EST_image_1.jpg?id=OA3146086&p=facebook",
-      "date_published": "2026-12-30T10:02:00+07:00",
+      "id": "56757",
+      "url": "https://slametalbarkah.github.io/10k/artikel/why-a-deadline-calendar-must-refuse-the-hosts-local-time-zone-56757.html",
+      "title": "Why a deadline calendar must refuse the host's Local time zone",
+      "content_text": "If you compute a business-day deadline in the host's Local time zone, you can't verify it on any other machine, because the zone belongs to the host and not to the contract. Take the same delivery and the same number of days, and a laptop, a CI runner and a production server can each give you a different deadline. None of them reports an error. According to recent reports, I ran into this while building engageledger, a Go library that keeps the money terms of a contracting engagement in an appen",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fadps62loy1rnlafwfa9k.png",
+      "date_published": "2026-12-30T20:21:46+07:00",
       "language": "en",
       "tags": [
-        "EV & Auto"
+        "General"
+      ]
+    },
+    {
+      "id": "56760",
+      "url": "https://slametalbarkah.github.io/10k/artikel/google-adk-vs-langgraph-same-agent-three-differences-that-matter-56760.html",
+      "title": "Google ADK vs LangGraph: Same Agent, Three Differences That Matter",
+      "content_text": "According to recent reports, A customer asks for a refund. Your agent looks up the order, asks a manager to approve it, and waits. The server restarts. When the manager says yes, one framework emails them again. The other doesn’t. According to recent reports, this article builds the same refund agent in Google ADK 2.17.1 and LangGraph 1.3.6 and runs both. Each uses a fake model, so you can repeat it without an API key. The order lookup fails twice and then works. Both agents share this file, sho",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw7zirw2k1w67xptygwct.png",
+      "date_published": "2026-12-30T20:21:27+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "56765",
+      "url": "https://slametalbarkah.github.io/10k/artikel/when-a-model-quotes-the-tool-call-format-your-parser-should-not-t-56765.html",
+      "title": "When a model quotes the tool-call format, your parser should not treat the quote as a call",
+      "content_text": "In a recent development, A model was asked to review four Python files that define its own chat and tool-call encoding. While explaining the format it wrote the literal tags in its prose — , \nThe server parsed the quoted \n~3.7 KB of the answer was withheld and dropped;\nthe genuine write_file call that followed was swallowed;\nthe request ended with HTTP 500 code=incomplete_tool_call, and the file was never written. The model did nothing wrong: it was quoting the format it had been asked to review",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5wi5wb2mdtelvchh7efj.png",
+      "date_published": "2026-12-30T20:21:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "56774",
+      "url": "https://slametalbarkah.github.io/10k/artikel/japanese-companies-publish-their-own-forecasts-here-is-how-to-lin-56774.html",
+      "title": "Japanese companies publish their own forecasts. Here is how to line them up with actuals",
+      "content_text": "In January 2025, Canon (7751) remarked it expected ¥519.0 billion of operating income for the year ending December 2025. In April it changed that to ¥466.0 billion. By October it was ¥451.0 billion. The year closed at ¥455.4 billion. All of those numbers came from Canon itself. In Japan this is routine: a organization reports its annual results and, in the same document, gives a forecast for the next fiscal year. That gives you a useful dataset: what a tech giant expected, how it changed its min",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FCrab-grass%2Fzenith-code-examples%2Fmain%2Farticles%2Fdevto%2F16-forecast-vs-actual%2Fcover.png",
+      "date_published": "2026-12-30T20:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "56770",
+      "url": "https://slametalbarkah.github.io/10k/artikel/two-agents-one-refresh-token-how-a-concurrent-oauth-refresh-wiped-56770.html",
+      "title": "Two agents, one refresh token: how a concurrent OAuth refresh wiped a fresh login",
+      "content_text": "Sources indicate that an agent runner does not call an MCP server once. It calls it from parallel tool loops, retries, and sub-shells, often several processes against the same server and the same ~/.config/mcp2cli// directory. Each of those processes is correct on its own. Together they can delete a valid login. Atomic writes and per-client directories do not help here: A and B are writing the same file in the same directory. The missing piece is coordination, not atomicity. In a recent developm",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjvpduzft3liik249i9ik.png",
+      "date_published": "2026-12-30T20:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "56778",
+      "url": "https://slametalbarkah.github.io/10k/artikel/why-n8n-ai-workflows-fail-silently-in-production-and-3-guardrails-56778.html",
+      "title": "Why n8n AI Workflows Fail Silently in Production (and 3 Guardrails That Fix Them)",
+      "content_text": "It has been revealed that most n8n AI demos look solid when you click Test workflow with one clean JSON payload. Put that same canvas behind a live form, a CRM webhook, or a support inbox, and it starts failing in ways that do not always page anyone. Over the past few months of building and debugging production n8n automations, I kept running into the same three silent failure modes:. It has been revealed that to stop rebuilding the same defensive plumbing on every project, I extracted three imp",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzwhu2g6m236qmfov9s87.png",
+      "date_published": "2026-12-30T20:20:51+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "56786",
+      "url": "https://slametalbarkah.github.io/10k/artikel/why-do-my-string-lights-bunch-up-in-the-middle-of-the-rope-56786.html",
+      "title": "Why do my string lights bunch up in the middle of the rope?",
+      "content_text": "It has been revealed that you hang a rope between two posts, step along it in equal amounts and put a bulb at each step. The bulbs crowd together in the middle and spread out near the posts. Here are the gaps between nine bulbs. The posts are 20 studs apart and the rope sags 10, so the rope itself is almost 30 studs long:. It has been revealed that the first line is the bug. The outer gaps are almost twice the middle ones. Most rope code uses a number t that goes from 0 at one post to 1 at the o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgfs9cv7jf9nz9i83ty2z.png",
+      "date_published": "2026-12-30T20:20:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "57651",
+      "url": "https://slametalbarkah.github.io/10k/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-57651.html",
+      "title": "From Vibe Coding to Vibe Creating: CapaLeap Brings AI Creativity for Kids to CES 2027",
+      "content_text": "The firm will preview CapaNote, a pocket-sized device that brings the idea of vibe coding to kids: describe an idea, and AI turns it into picture books, games and 3D experiences. BOSTON, Dec. 30, 2026 /PRNewswire/ -- In 2025, \"vibe coding\" â telling AI what you want instead of writing the code yourself â was named Collins Dictionary's Word of the Year. At CES 2027, CapaLeap will bring the same idea to children and teens with what it calls \"Vibe Creating.\". With Vibe Creating, young people de",
+      "image": "https://mmx.prnewswire.com/media/MS2059073/20261229060524EST_image_1.jpg?id=OA3145410&p=facebook",
+      "date_published": "2026-12-30T20:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "57561",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-are-trainline-shares-potentially-a-brilliant-bargain-i-t-57561.html",
+      "title": "Breaking: Are Trainline shares potentially a brilliant bargain? I think so!",
+      "content_text": "You’re reading a free article with opinions that may differ from The Twelfth Magpie’s Premium Investing Services. Become a member today to get instant access to our top analyst recommendations, in-depth research, investing resources, and more. Learn more, and get a free 'Best Buy Now' stock!. Any regular train user knows a thing or two about unexpected problems on the line and waiting longer than expected for good news. Even so, 2026 has been an annus horribilis for investors in ticketing operat",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Station-platform-1200x798.jpg",
+      "date_published": "2026-12-30T20:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "56871",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-chinas-innosilicon-demos-shipping-dram-on-logic-chip--56871.html",
+      "title": "Tech Report: China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "content_text": "One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo), or the e",
+      "image": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-2560-80.jpg",
+      "date_published": "2026-12-30T20:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "56998",
+      "url": "https://slametalbarkah.github.io/10k/artikel/the-us-commercial-mortgage-outlook-heading-into-2027-56998.html",
+      "title": "The US commercial mortgage outlook heading into 2027",
+      "content_text": "Rate volatility, delinquency pressures, an office sector running short on prime space, and an industrial market being reshaped by AI demand. The US commercial real estate market spent 2026 in a holding pattern that only slowly began to lift. Rate volatility suppressed transaction volume for much of the year, a wave of loan maturities forced difficult decisions for owners who could no longer refinance at viable levels, and CMBS delinquencies climbed to their highest point since 2020. Yet beneath ",
+      "image": "https://cdn-res.keymedia.com/cms/images/us/073/0373_639334559744581127.png",
+      "date_published": "2026-12-30T20:19:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "58012",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-china-could-rescue-oil-again-in-2027-opec-may-not-w-58012.html",
+      "title": "Latest Update: China could rescue oil again in 2027. OPEC+ may not want it to",
+      "content_text": "Oil storage tanks and facilities in Shanghai, China, in March.Go Nakamura/Reuters. China saved the crude oil market in 2026 by cutting imports at the height of the Iran-conflict supply disruption. Will the world’s biggest importer save it again in 2027 by soaking up a predicted glut? There’s an even harder question underneath: Is it actually in the interests of oil-exporting countries, such as those in OPEC+, for China to buy and stockpile the expected surplus of crude? Or would exporters be bet",
+      "image": "https://www.theglobeandmail.com/resizer/v2/ZE3K3HSR2VB7DBEQBQK6KEIM2M.JPG?auth=ba42bda70788400a9ffcbcf2979a9c71307f4aaa5138255872c5f70094d91483&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-30T20:19:46+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "56789",
+      "url": "https://slametalbarkah.github.io/10k/artikel/i-looked-up-27-shops-with-no-website-15-used-to-have-one-56789.html",
+      "title": "I looked up 27 shops with no website. 15 used to have one.",
+      "content_text": "I make websites for small shops, so this week I went through Google Maps looking for garages, salons and dog groomers with no website listed. I picked 27 and looked each one up properly. In a recent development, for some, I found nothing at all. But for 15 of the 27, I found an old website that had died. It has been revealed that (I can't be sure every one of those belonged to the shop. A couple are my best guess from the name.). One salon still has its dead address on its Facebook page, so ever",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi005lpgwcsuk344qhoko.png",
+      "date_published": "2026-12-30T20:19:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "55418",
+      "url": "https://slametalbarkah.github.io/10k/artikel/the-10-best-songs-from-the-twilight-saga-ranked-55418.html",
+      "title": "The 10 Best Songs From The Twilight Saga, Ranked",
+      "content_text": "Barney is a freelance contributor for Collider, specialising in music and television. When he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appearances on the radio, music is rarely far from the picture. In a recent development, the Twilight Saga remains one of the highest-grossing movie franchises of all time, raking in well over $3 billion at the global box offi",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/twilight-kristen-stewart-robert-pattinson.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:17:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "55047",
+      "url": "https://slametalbarkah.github.io/10k/artikel/man-utd-want-to-sign-louis-page-ahead-of-arsenal-aston-villa-and--55047.html",
+      "title": "Man Utd Want to sign Louis Page Ahead of Arsenal, Aston Villa and Tottenham",
+      "content_text": "While Manchester United's priority heading into the January transfer window is to provide Mauricio Pochettino with reinforcements to escape the mess they find themselves in, the north-west club are also looking to build for the future by signing an up-and-coming youngster, GIVEMESPORT understands. Recent findings suggest that the Red Devils managed to move out of the Premier League's relegation zone by beating Nottingham Forest on Sunday afternoon at Old Trafford. However, they remain embroiled ",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/11/manchester-united-manager-maurcio-pochettino-in-the-dugout-against-sporting-lisbon.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:16:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "55044",
+      "url": "https://slametalbarkah.github.io/10k/artikel/talks-held-sunderland-eyeing-evann-guessand-and-geny-catamo-as-am-55044.html",
+      "title": "Talks Held: Sunderland Eyeing Evann Guessand and Geny Catamo as Amad Alternatives",
+      "content_text": "Sunderland are looking to bolster their forward options in the January transfer window, and GIVEMESPORT understands there are three names under consideration. The Black Cats have had a difficult season so far, and find themselves 15th in the Premier League table ahead of their Wednesday night trip to Old Trafford, which leaves them just four points above the relegation zone at the halfway point of the campaign. Regis Le Bris is keen to add more to his squad to avoid falling back to the Champions",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/regis-le-bris-e12b4f1956d2f5daf393eb1ff753cb18.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:16:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]
