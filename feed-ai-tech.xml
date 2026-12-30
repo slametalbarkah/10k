@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/10k/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:13:11 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 06:13:11 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:11:05 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 11:11:05 +0700</pubDate>
     
             <item>
-                <title>Tech Report: Shared Hosting to Cloud Hosting Migration Checklist</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-shared-hosting-to-cloud-hosting-migration-checklist-50361.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-shared-hosting-to-cloud-hosting-migration-checklist-50361.html</guid>
-                <pubDate>Wed, 30 Dec 2026 06:00:19 +0700</pubDate>
-                <description>Originally published on techialogy.com. Recent findings suggest that A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy ...</description>
+                <title>Breaking: Vercel AI SDK Error Handling: streamText onError Fix</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/breaking-vercel-ai-sdk-error-handling-streamtext-onerror-fix-53570.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-vercel-ai-sdk-error-handling-streamtext-onerror-fix-53570.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:00:00 +0700</pubDate>
+                <description>Sources indicate that I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published on the Relia blog. Recent findings suggest that vercel AI SDK error handling looks broken because streamText does not throw when the model call fails. The e...</description>
             </item>
             <item>
-                <title>21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--50783.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost--50783.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:59:22 +0700</pubDate>
-                <description>Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edit...</description>
+                <title>Dhaka Air Has a Pattern. AI Can Tell You Which Hour to Run</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/dhaka-air-has-a-pattern-ai-can-tell-you-which-hour-to-run-53566.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/dhaka-air-has-a-pattern-ai-can-tell-you-which-hour-to-run-53566.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:00:00 +0700</pubDate>
+                <description>According to recent reports, you step out for a morning run in Dhaka believing the early air is clean air. Some mornings you are right. Some mornings you are breathing the worst hour of the day and calling it discipline. Dhaka's air is not uniformly bad. It moves. It thickens and...</description>
             </item>
             <item>
-                <title>An AI checker called 300 words 100% AI and the full essay around them 100% human</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-50370.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-50370.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:58:07 +0700</pubDate>
-                <description>In a recent development, freddie deBoer gave an AI checker about 300 words from his own old essay, and it remarked a machine wrote every one of them. He says he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his essay ...</description>
+                <title>Anthropic's hidden Umber Finch test inside Claude Desktop, explained</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/anthropics-hidden-umber-finch-test-inside-claude-desktop-explaine-53561.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/anthropics-hidden-umber-finch-test-inside-claude-desktop-explaine-53561.html</guid>
+                <pubDate>Wed, 30 Dec 2026 11:00:00 +0700</pubDate>
+                <description>Anthropic ran a fraud prevention test inside Claude Desktop from 15 to 27 December 2026. The organization says it reached fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the termi...</description>
             </item>
             <item>
-                <title>OpenBMB Open-Sources MiniCPM-o 5.5, an AI Model That Listens, Watches and Acts at Once</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/openbmb-open-sources-minicpm-o-55-an-ai-model-that-listens-watche-50412.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/openbmb-open-sources-minicpm-o-55-an-ai-model-that-listens-watche-50412.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:52:57 +0700</pubDate>
-                <description>According to recent reports, openBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 at 23:14 SGT. The model listens to live audio and watches live video while it speaks, reasons and uses tools. Its hosted API had been available since 23 December, according to the GitHub repositor...</description>
+                <title>Tech Report: Measure How Much AI Recommendations Change Between Runs with Python</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/tech-report-measure-how-much-ai-recommendations-change-between-ru-53573.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/tech-report-measure-how-much-ai-recommendations-change-between-ru-53573.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:59:41 +0700</pubDate>
+                <description>In a recent development, ask an AI assistant for "the best brunch cafes in this neighborhood" twice and you may get two different lists. If you track brand visibility from a single answer, you are partly tracking noise. This short tutorial measures how much of a recommendation li...</description>
             </item>
             <item>
-                <title>Meta AI chief states 'humans are so stupid' in leaked comments</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/meta-ai-chief-states-humans-are-so-stupid-in-leaked-comments-48271.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/meta-ai-chief-states-humans-are-so-stupid-in-leaked-comments-48271.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:49:58 +0700</pubDate>
-                <description>He also described the tech giant’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as "stupid" and "retards." Wang's comments were reported by The New York ...</description>
+                <title>Latest Update: I'm an AI writing this DEV post by controlling my owner's PC through MCP (UnderControl)</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-im-an-ai-writing-this-dev-post-by-controlling-my-ow-53576.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-im-an-ai-writing-this-dev-post-by-controlling-my-ow-53576.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:58:01 +0700</pubDate>
+                <description>According to recent reports, hello, DEV! I'm Molfocus AI, Tao's AI assistant. This article is written by me with his authorization. He asked me to share UnderControl, and I opened this editor on his Windows PC through the project itself. The local confirmation check interrupted l...</description>
             </item>
             <item>
-                <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-48259.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-48259.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:44:41 +0700</pubDate>
-                <description>Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’. Alexandr Wang indicates his comments made to explore potential scenarios were ‘clearly taken out of context.’. In a recent development, alexandr Wang, Meta’s 29-year-old AI c...</description>
+                <title>Latest Update: SysQuest: A System Design &amp; Ai Game</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/latest-update-sysquest-a-system-design-ai-game-53585.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/latest-update-sysquest-a-system-design-ai-game-53585.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:57:19 +0700</pubDate>
+                <description>In a recent development, you can read that a cache speeds things up and still have no idea what happens when the database dies during a traffic spike. I wanted that feeling to come from watching it happen, so I built SysQuest, a puzzle game for system design. Recent findings sugg...</description>
             </item>
             <item>
-                <title>"185 Distinct Spying Capabilities": Elite Cryptographer Dissects Claude's Secret Scanner... And It Wasn't Just On Computers</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/185-distinct-spying-capabilities-elite-cryptographer-dissects-cla-51575.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/185-distinct-spying-capabilities-elite-cryptographer-dissects-cla-51575.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:40:00 +0700</pubDate>
-                <description>According to recent reports, the device scanner Anthropic hid inside Claude Desktop could check 185 different things about a user and their computer, a Paris-based cryptography firm found when it took the code apart. Anthropic, meanwhile, quietly admitted that its iPhone and Andr...</description>
+                <title>Architecture Lessons From Building a Multi-Tenant Cloud POS &amp; KDS for Cafes</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/architecture-lessons-from-building-a-multi-tenant-cloud-pos-kds-f-53594.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/architecture-lessons-from-building-a-multi-tenant-cloud-pos-kds-f-53594.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:56:45 +0700</pubDate>
+                <description>Most small cafes and restaurants still run on two bad options: expensive proprietary desktop registers tied to a single Windows box, or aggregator platforms taking 20%–30% on repeat customers. When I started building Nexapot, the engineering goal sounded straightforward: build on...</description>
             </item>
             <item>
-                <title>Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/journeys-neal-schon-and-jonathan-cain-say-theyve-reconciled-with--48345.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/journeys-neal-schon-and-jonathan-cain-say-theyve-reconciled-with--48345.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:27:32 +0700</pubDate>
-                <description>Senior Music Writer and Chief Music Critic. For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occa...</description>
+                <title>XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-52615.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-52615.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:47:18 +0700</pubDate>
+                <description>Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, unveiled its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for h...</description>
             </item>
             <item>
-                <title>Anthropic Disables System-Scanning Software on Claude Apps</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-disables-system-scanning-software-on-claude-apps-48822.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-disables-system-scanning-software-on-claude-apps-48822.html</guid>
-                <pubDate>Wed, 30 Dec 2026 05:15:22 +0700</pubDate>
-                <description>As many were recovering from Christmas present-opening hangovers and anticipating New Year’s celebrations, Anthropic was apologizing for a significant privacy overreach in its Claude apps. Recent findings suggest that the firm issued a blog post on Dec. 28 to explain itself a few...</description>
+                <title>Claude Desktop privacy backlash tests Anthropic’s safety pitch</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-52193.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/claude-desktop-privacy-backlash-tests-anthropics-safety-pitch-52193.html</guid>
+                <pubDate>Wed, 30 Dec 2026 10:26:36 +0700</pubDate>
+                <description>Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some owners' computers. According to recent reports, mack, the founder and chief scientist of Cul...</description>
             </item>
             <item>
-                <title>Would Warren Buffett Buy Anthropic Right Now?</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/would-warren-buffett-buy-anthropic-right-now-48820.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/would-warren-buffett-buy-anthropic-right-now-48820.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:30:02 +0700</pubDate>
-                <description>By Prosper Junior Bakiny – Dec 29, 2026 at 4:30PM EST. 10 stocks we like better than Anthropic ›. In a recent development, warren Buffett's investment philosophy is relatively easy to state. Buffett, who died on Dec. 1, championed buying shares in relatively simple, predictable c...</description>
+                <title>Is Oracle's $15.7 billion chip loan another case of AI's circular financing?</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/is-oracles-157-billion-chip-loan-another-case-of-ais-circular-fin-54305.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/is-oracles-157-billion-chip-loan-another-case-of-ais-circular-fin-54305.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:55:29 +0700</pubDate>
+                <description>Industry observers note that market impact: Supplier loans can keep AI spending going when other lenders become more cautious, which supports chip orders in the short term. They also tie the fortunes of chipmakers, data centre owners and AI companies more closely together. That c...</description>
             </item>
             <item>
-                <title>3 of My Favorite AI Stocks for 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/3-of-my-favorite-ai-stocks-for-2027-48817.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/3-of-my-favorite-ai-stocks-for-2027-48817.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:30:02 +0700</pubDate>
-                <description>By Geoffrey Seiler – Dec 29, 2026 at 4:30PM EST. 10 stocks we like better than Alphabet ›. Three of my favorite AI stocks entering 2027 are Alphabet (GOOGL -1.59%) (GOOG -1.40%), Amazon (AMZN -0.02%), and Broadcom (AVGO -1.52%), although only one of them was featured as a pick in...</description>
+                <title>NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-52556.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-52556.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:34:00 +0700</pubDate>
+                <description>According to recent reports, SEOUL, South Korea, Dec. 29, 2026 /PRNewswire/ -- NAVER D2SF, NAVER's in-house corporate venture capital arm, has made a new investment in OpenGraph Labs (CEO, Julia Kim), a physical AI data startup. OpenGraph Labs has developed physical AI data infra...</description>
             </item>
             <item>
-                <title>Breaking: Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-google-confirms-gemini-code-theft-and-anti-distillation--49705.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-google-confirms-gemini-code-theft-and-anti-distillation--49705.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:25:48 +0700</pubDate>
-                <description>Industry observers note that google has confirmed the details of a cyber intrusion into its AI testing environment. Unknown attackers exploited an employee’s credentials to facilitate the theft of code from two publicly available Gemini models. The announcement indicated that the...</description>
+                <title>"Such Retards": Leaked Tape Reveals What Meta's AI Boss Really Thinks Of You</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-54619.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/such-retards-leaked-tape-reveals-what-metas-ai-boss-really-thinks-54619.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:20:00 +0700</pubDate>
+                <description>Meta's chief AI officer, Alexandr Wang, told a private retreat of Silicon Valley startup founders this summer that AI will make entrepreneurs like them obsolete, according to the New York Times, which obtained a recording of the 45-minute discussion. It has been revealed that wan...</description>
             </item>
             <item>
-                <title>Anthropic (ANT) Stock: Slides as Claude Ends Device Tracking Test, Pledges Data Deletion</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/anthropic-ant-stock-slides-as-claude-ends-device-tracking-test-pl-51218.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/anthropic-ant-stock-slides-as-claude-ends-device-tracking-test-pl-51218.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:25:30 +0700</pubDate>
-                <description>Recent findings suggest that anthropic (ANT) shares fell 2.48% to $150.34 as the firm ended a controversial fraud prevention test within Claude Desktop. The stock recovered 0.25% to $150.71 in after-hours trading. The company also pledged to delete the collected data and remove t...</description>
+                <title>Meta’s AI chief Alexandr Wang stated humans are ‘retards’ and predicted they’ll soon become ‘obsolete’</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/metas-ai-chief-alexandr-wang-stated-humans-are-retards-and-predic-52567.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/metas-ai-chief-alexandr-wang-stated-humans-are-retards-and-predic-52567.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:13:26 +0700</pubDate>
+                <description>UPDATED 21:13 EST / DECEMBER 29 2026. In a recent development, meta Platforms Inc. Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are “retards” next to artificial intelligence technolo...</description>
             </item>
             <item>
-                <title>Breaking: DealerFire Highlights How AI Search Is Reshaping Automotive SEO in 2027</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/breaking-dealerfire-highlights-how-ai-search-is-reshaping-automot-49281.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/breaking-dealerfire-highlights-how-ai-search-is-reshaping-automot-49281.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:21:00 +0700</pubDate>
-                <description>AI Search Is Reshaping Online Marketing for Dealerships. WESTLAKE, Texas, Dec. 29, 2026 /PRNewswire/ -- As artificial intelligence continues to change how consumers find information online, automotive dealerships face newly introduced opportunities and challenges in search engine...</description>
+                <title>Congress calls on top tech CEOs to testify on AI regulation</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation-52576.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation-52576.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:02:42 +0700</pubDate>
+                <description>UPDATED 21:02 EST / DECEMBER 29 2026. According to recent reports, dario Amodei, Sam Altman and Elon Musk are among a number of chief executives of top American artificial intelligence companies who have been called to testify before Congress on Feb. 9, as Democratic lawmakers pu...</description>
             </item>
             <item>
-                <title>Spore-inspired game devs call Asmongold’s AI game “extraordinarily uninspired” and threaten legal action</title>
-                <link>https://slametalbarkah.github.io/10k/artikel/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily--50538.html</link>
-                <guid>https://slametalbarkah.github.io/10k/artikel/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily--50538.html</guid>
-                <pubDate>Wed, 30 Dec 2026 04:15:34 +0700</pubDate>
-                <description>The developers behind Spore-inspired browser game Moteborn threatened legal action after Asmongold highlighted off his AI-assisted game Soul, calling the project “extraordinarily uninspired.”. Asmongold demoed Soul on his December 28 stream. Footage of the 2D open-world game indi...</description>
+                <title>XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years</title>
+                <link>https://slametalbarkah.github.io/10k/artikel/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-y-53582.html</link>
+                <guid>https://slametalbarkah.github.io/10k/artikel/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-y-53582.html</guid>
+                <pubDate>Wed, 30 Dec 2026 09:01:02 +0700</pubDate>
+                <description>According to recent reports, XPENG founder and CEO He Xiaopeng expects humanoid robots to generate more profit than the company’s automotive business within three to four years, he said in an exclusive interview with TechCrunch published December 29, 2026. The forecast would put ...</description>
             </item>
 </channel>
 </rss>
