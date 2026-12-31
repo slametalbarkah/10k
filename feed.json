@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/10k/feed.json",
   "items": [
     {
-      "id": "61420",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-this-tiny-asian-country-is-set-to-be-the-first-to-fly-to-61420.html",
-      "title": "Breaking: This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "content_text": "BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis. Industry observers note that the island-nation off the coast of India on Wednesday gave Chinese manufacturer Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month. By the end of Jun",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&w=1920&h=1080",
-      "date_published": "2026-12-31T06:13:14+07:00",
+      "id": "63514",
+      "url": "https://slametalbarkah.github.io/10k/artikel/how-to-make-text-to-speech-sound-natural-before-and-after-with-au-63514.html",
+      "title": "How to make text to speech sound natural: before and after, with audio",
+      "content_text": "To make text to speech sound natural, edit the script before you touch the voice. Write numbers, dates and abbreviations the way you'd say them, put headings on their own line, and break up long sentences. Then choose a voice whose normal pace suits the job. Industry observers note that we tested this instead of guessing. We ran more than 50 short lines through Heart, one of the English voices on Voiceen, and checked which words the software sent to the voice. It got plenty right on its own. It ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fodvrzmriitdbkmyq5pef.png",
+      "date_published": "2026-12-31T11:01:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "61115",
-      "url": "https://slametalbarkah.github.io/10k/artikel/how-much-dividend-income-could-i-make-from-coles-shares-in-10-yea-61115.html",
-      "title": "How much dividend income could I make from Coles shares in 10 years?",
-      "content_text": "With Australians spending billions of dollars on groceries each year, it isn't hard to see why income investors might be drawn to Coles Group Ltd (ASX: COL) shares. But how much passive income could investors generate by owning a slice of the supermarket giant over the next decade? Let's see what a $10,000 investment could deliver. With the Coles share price trading at around $24.90 on Upcoming Year's Eve, a $10,000 investment would allow me to purchase 401 shares. CommSec consensus forecasts sh",
-      "image": "https://www.fool.com.au/wp-content/uploads/2022/05/macquarie-1200x675.jpg",
-      "date_published": "2026-12-31T06:10:09+07:00",
+      "id": "63517",
+      "url": "https://slametalbarkah.github.io/10k/artikel/my-agent-approved-the-refund-and-ignored-the-stitches-63517.html",
+      "title": "My Agent Approved the Refund and Ignored the Stitches",
+      "content_text": "I gave an AI agent 78 refund requests and asked it to call a person when one was needed. It calculated the refunds almost without mistakes. It let through about a quarter of the cases that needed a human, and stopped a third of the ones that did not. On 24 newly introduced cases, a separate checklist asked before the decision caught 23. \"It broke in my hand and I needed two stitches.\" That was the customer's note on a $39 refund request in my test. The agent approved $39 and put its confidence a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbesk.tech%2Farticles%2Fhuman-in-the-loop%2Fcover-devto.png",
+      "date_published": "2026-12-31T11:01:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60305",
-      "url": "https://slametalbarkah.github.io/10k/artikel/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-ti-60305.html",
-      "title": "Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)",
-      "content_text": "With New Year's Eve hitting tomorrow, we audited the single page driving 90% of our organic search clicks on ExifTravelMap: our 2026 Travel Recap Map Maker (pure browser-local EXIF GPS reading, zero photo uploads, no account). We skipped adding fresh features and focused strictly on conversion breakpoints. Here are the three real bugs we caught and fixed before Jan 1:. Industry observers note that the recap page already shipped with a built-in 8-stop Europe demo route (window.TravelFootprint.loa",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1dgfj6l3udfnbu8vgsjk.png",
-      "date_published": "2026-12-31T06:08:36+07:00",
+      "id": "63528",
+      "url": "https://slametalbarkah.github.io/10k/artikel/how-i-build-science-quiz-questions-that-link-every-answer-to-wiki-63528.html",
+      "title": "How I build science quiz questions that link every answer to Wikipedia",
+      "content_text": "I'm the developer of PubQuizLab, a tool that assembles pub quiz packs by round: you pick a theme, a region and a crowd, and it produces a host sheet, team answer sheets, slides and a CSV. This post is about the pipeline behind one round type — the science round — and why \"generate a trivia question\" turned out to be the easy part while \"prove the answer\" was the actual engineering problem. In a recent development, the target use case is science quiz questions, but the same machinery runs for eve",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw2ohc3v1yba08giul3vm.png",
+      "date_published": "2026-12-31T11:01:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60310",
-      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-offshore-wind-hydrogen-epcom-unit-economics-in-js-c-60310.html",
-      "title": "Industry News: Offshore wind & hydrogen EPC/O&M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star",
-      "content_text": "An offshore-wind or hydrogen fuel-cell contractor rarely loses money on one bad order. It loses it slowly: monthly wind-farm O&M and monitoring retainers keep renewing while the dispatch, spare-parts and insurance cost per client is never re-quoted; EPC and turbine/stack replacement orders spill into a rented work vessel, crane and technicians at a day rate nobody re-checked; the contract gets hit by curtailment and schedule-delay liquidated damages (LD) at 0.5 to 0.9 percent of revenue; and a 5",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fca3thunlkrq7fzygo47h.png",
-      "date_published": "2026-12-31T06:08:18+07:00",
+      "id": "63532",
+      "url": "https://slametalbarkah.github.io/10k/artikel/building-a-cueprompter-alternative-how-voice-follow-scrolling-wor-63532.html",
+      "title": "Building a CuePrompter Alternative: How Voice-Follow Scrolling Works Under the Hood",
+      "content_text": "I'm the developer of PrompterCue. When I set out to build a browser-based teleprompter, the hardest part wasn't the UI or the recording pipeline — it was making the script scroll in sync with natural speech in both English and Chinese, without a backend, without sign-up, and without asking the user to install anything. This post walks through how that voice-follow engine works, the trade-offs I made, and what I'd change if I started over. Traditional teleprompters scroll at a constant rate. You ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxufdc200vaj5mtg2od1p.png",
+      "date_published": "2026-12-31T11:00:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60313",
-      "url": "https://slametalbarkah.github.io/10k/artikel/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-the-60313.html",
-      "title": "5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them",
-      "content_text": "According to recent reports, this post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found, and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 2026 we at Wevosoft audited 114 pages of our own website, including 40 articles in two languages, and found five mistakes. None was visible to the eye. Sources indicate that our opinion: treat these as bugs and test for",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhctfzyf44qmay3uqds8f.png",
-      "date_published": "2026-12-31T06:08:00+07:00",
+      "id": "63536",
+      "url": "https://slametalbarkah.github.io/10k/artikel/go-3-stage-policy-handoff-for-event-notification-email-and-sms-ap-63536.html",
+      "title": "Go 3-Stage Policy Handoff for Event Notification Email and SMS APIs",
+      "content_text": "In a recent development, short answer: put a policy-owned outbox between the business event and the provider, then choose the API whose handoff matches the evidence you must retain. For a B2B SaaS compliance notice, that usually means SendGrid for email-heavy delivery controls, Twilio for SMS-first reach, or Brevo (formerly Sendinblue) when a small team needs both channels in one account. Infrai is worth testing when integration effort is the limiting factor: 295 routes across 20 modules are exp",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8y4vkvpz6ard1ek5ka7k.png",
+      "date_published": "2026-12-31T11:00:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60320",
-      "url": "https://slametalbarkah.github.io/10k/artikel/grant-handoff-schema-top-level-additionalproperties-false-isnt-en-60320.html",
-      "title": "Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough",
-      "content_text": "It has been revealed that A grant handoff can pass schema validation while carrying a misspelled or editor-style key inside authorization. If your review step relies on that record, the reader decision is not “did the outer fields validate?” but “did the inner object accept keys the schema never declared?”. It has been revealed that the JSON Schema object reference is precise: declaring a property does not require its presence, unmatched properties are accepted by default, and additionalProperti",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn4zigam5inxrht2elfv1.png",
-      "date_published": "2026-12-31T06:07:38+07:00",
+      "id": "63538",
+      "url": "https://slametalbarkah.github.io/10k/artikel/my-few-shot-prompt-with-15-examples-lost-to-five-plain-rules-63538.html",
+      "title": "My Few-Shot Prompt With 15 Examples Lost to Five Plain Rules",
+      "content_text": "Recent findings suggest that I invented a support queue of 40 messages with one rule that the label names do not reveal. Fifteen worked examples took the model from 28 right answers to about 33. Five written lines took it to 38. Three examples of the hidden rule were in the prompt, and the model still missed it. \"Send the money back or I'm reporting you to the consumer protection office.\". In my test queue such a message is marked priority, because the customer threatens to go to a regulator. My",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbesk.tech%2Farticles%2Ffew-shot-prompting%2Fcover-devto.png",
+      "date_published": "2026-12-31T11:00:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "61110",
-      "url": "https://slametalbarkah.github.io/10k/artikel/bittensor-hackers-178m-mistake-reveals-ties-to-six-defi-hacks-61110.html",
-      "title": "Bittensor Hacker’s $1.78M Mistake Reveals Ties to Six DeFi Hacks",
-      "content_text": "An apparent mistake by the Bittensor hacker has helped blockchain analytics firm Chainalysis uncover links to at least six recent decentralized finance (DeFi) hacks. A $1.78 million cryptocurrency transfer provided the first direct connection between the Bittensor attack and the December 21 SynFutures exploit. Industry observers note that further investigations revealed coordinated fund movements across six cryptocurrency wallets on two separate occasions. In a December 31 post on X, Chainalysis",
-      "image": "https://blockonomi.com/wp-content/uploads/2023/12/hack-1.jpg",
-      "date_published": "2026-12-31T06:06:52+07:00",
+      "id": "63543",
+      "url": "https://slametalbarkah.github.io/10k/artikel/my-goals-for-2027-ten-years-of-engineering-finally-in-public-63543.html",
+      "title": "My Goals for 2027: Ten Years of Engineering, Finally in Public",
+      "content_text": "DEV Upcoming Year Challenge Writing Submission 🎉. This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027. It has been revealed that I'm Mujtaba Amin, a software engineer and AI/ML specialist from Shopian in Jammu & Kashmir. On paper, my 2026 looks settled: an M.Tech in Computer Science, ten-plus years across engineering, data and IT, 22+ projects shipped, 9+ ML models in production, teaching computer science since 2018, freelance development alongside. My current wo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5b6ldclx3kcdqe9hzdpr.png",
+      "date_published": "2026-12-31T11:00:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60323",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-how-an-emr-progress-bar-can-reach-100-with-nothing-se-60323.html",
-      "title": "Tech Report: How an EMR progress bar can reach 100% with nothing sent",
-      "content_text": "In a recent development, A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?”. Sources indicate that the bar is accurate if it measures review decisions. It tells you nothing about sending. According to recent reports, the public Diagnify EMR example makes an interesting distinction. In the sample consultation, five drafts await review and the page separately states that no orders h",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqbpguos8t50w7nfxazs.png",
-      "date_published": "2026-12-31T06:06:34+07:00",
+      "id": "63547",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-my-cosine-similarity-scores-preferred-the-wrong-question-63547.html",
+      "title": "Breaking: My Cosine Similarity Scores Preferred the Wrong Question",
+      "content_text": "According to recent reports, I took 30 support questions and gave each one two partners, the same question in other words and a different question that looks alike. One embedding model scored the wrong partner higher 18 times out of 30, another 29 times. Search still worked. Trusting the score as a yes or no did not. A customer asks \"Do you ship to Canada?\" Another one asks \"Do you ship to Mexico?\" The embedding model I use most gives that pair a cosine similarity of 0.90. The first customer's q",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbesk.tech%2Farticles%2Fcosine-similarity%2Fcover-devto.png",
+      "date_published": "2026-12-31T11:00:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60326",
-      "url": "https://slametalbarkah.github.io/10k/artikel/alibabas-qwen-image-35-promises-100-consistent-edits-for-2-heres--60326.html",
-      "title": "Alibaba's Qwen-Image-3.5 Promises 100 Consistent Edits for $2 — Here's How to Build a Multi-Model Image Pipeline That Actually Holds Up",
-      "content_text": "Sources indicate that if you have ever tried to wire an AI image model into a real e-commerce or game asset pipeline, you already know the dirty secret nobody puts in the launch demo. Generating one gorgeous picture from a text prompt is the easy part. The moment a designer asks you to swap the cap color, tweak the lighting, localize the headline into German, and keep the exact bottle label intact across ten rounds of revisions, the whole thing starts melting. Faces drift, tiny legal text turns ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.acedata2.cloud%2Fgpt-image%2Fdf1c1366dacaad5f76247d40e39467feb4cae5c94cd151dc5c69a6448d784420.png",
-      "date_published": "2026-12-31T06:05:44+07:00",
+      "id": "62404",
+      "url": "https://slametalbarkah.github.io/10k/artikel/xrp-price-prediction-oi-down-by-89-but-there-may-be-good-news-in--62404.html",
+      "title": "XRP price prediction — OI down by 89%, but there may be good news in 2027!",
+      "content_text": "It has been revealed that XRP has been trending south on the price charts since late October. At the time of writing, it was trading 11.6% below its 50-day moving average and 31% below its 100-day moving average, which were at $0.855 and $1.10, respectively. A sizeable distance between moving averages and market price is evidence of the strong wave of selling and bearish momentum seen since November. According to AMBCrypto, the Open Interest has been in steady decline, with spot taker demand dee",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/XRP-Featured-4-e1798635069272.webp",
+      "date_published": "2026-12-31T11:00:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60329",
-      "url": "https://slametalbarkah.github.io/10k/artikel/claude-desktop-device-check-7-checks-after-the-patch-sift-stays-g-60329.html",
-      "title": "Claude Desktop Device Check: 7 Checks After the Patch — Sift Stays, Glistening Summit Is Gone",
-      "content_text": "Industry observers note that updating Claude Desktop removes two device checks. It does not remove Sift. Graphic: Tech Frontline, data: Anthropic, Sulat and Sysnote teardowns. Contents: 1. Three checks, not one · 2. What Sift collects · 3. What Glistening Summit was · 4. The 7 checks · 5. Save this checklist · 6. What this means for you · 7. FAQ. Most of the confusion comes from treating three different mechanisms as one scandal. They differ in who wrote them, whether they ran, and whether updat",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj5yu0eltdz0gfqnjemv.png",
-      "date_published": "2026-12-31T06:05:42+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "60334",
-      "url": "https://slametalbarkah.github.io/10k/artikel/a-fresh-year-resolution-for-data-files-open-one-in-a-text-editor--60334.html",
-      "title": "A Fresh Year resolution for data files: open one in a text editor first",
-      "content_text": "Most binary data files ask for blind trust. You cannot see the schema, the row count, or even whether the file is what its name claims until a library opens it. KORE takes a different approach: a columnar file format with a human-readable text header, followed by compact binary data. Open a .kore file in any text editor and the header tells you the format version, rows, and columns before you load a single value. That small courtesy matters when a file arrives from another team, an old pipeline,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5twc8nxiraxh9qjgjn9f.png",
-      "date_published": "2026-12-31T06:05:29+07:00",
+      "id": "62177",
+      "url": "https://slametalbarkah.github.io/10k/artikel/clint-eastwood-revealed-a-side-of-him-we-never-saw-in-this-50s-we-62177.html",
+      "title": "Clint Eastwood Revealed a Side of Him We Never Saw in This ’50s Western Series",
+      "content_text": "Industry observers note that with the news of Clint Eastwood's passing, folks are likely rushing to revisit his greatest performances in Western pictures like Unforgiven and The Good, the Bad and the Ugly. Those more inclined to television have probably already binged several episodes of Rawhide in the star's honor. But if you're looking for a short Western where Eastwood tackles a more unconventional role, we'd steer you in a different direction toward Maverick. Eastwood only ever appeared on t",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/a-fistful-of-dollars-1964-2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:59:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "60336",
-      "url": "https://slametalbarkah.github.io/10k/artikel/a-measured-13-win-and-why-we-still-ship-the-switch-60336.html",
-      "title": "A measured 1.3% win, and why we still ship the switch",
-      "content_text": "According to recent reports, we added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-tap march along the ray with a single texture fetch. Fewer steps in the inner loop, less work per pixel. According to recent reports, the measured gain was 1.3%. The frame-to-frame spread was 94 ms. Here is how we measure",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png",
-      "date_published": "2026-12-31T06:05:24+07:00",
+      "id": "62171",
+      "url": "https://slametalbarkah.github.io/10k/artikel/pedro-pascal-fires-back-at-online-haters-mocking-box-office-bomb-62171.html",
+      "title": "Pedro Pascal Fires Back at Online ‘Haters’ Mocking Box Office Bomb",
+      "content_text": "Pedro Pascal had choice words for online trolls mocking the box office numbers of Tony Gilroy‘s drama Behemoth!, starring Pascal as a former child prodigy and current professional cellist at a crossroads in his life. It has been revealed that the film fell significantly short of expectations — grossing only $9 million globally following its Dec. 4 release against a production budget estimated at $36 million. Despite the disappointing box office performance, the film has garnered three Golden Glo",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/pedro-pascal-behemoth-haters.jpg?w=1600&h=900&crop=1",
+      "date_published": "2026-12-31T10:56:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58796",
-      "url": "https://slametalbarkah.github.io/10k/artikel/10-best-thriller-books-of-2026-ranked-58796.html",
-      "title": "10 Best Thriller Books of 2026, Ranked",
-      "content_text": "There's no shortage of thriller books on shelves in 2026, and readers have plenty of reasons to keep turning the pages. High-stakes stories are gripping, particularly when a protagonist faces a clear and immediate threat. Even when the subject matter is difficult to stomach, a well-placed twist can make a book hard to put down. This year's standout titles range from fresh releases by fan-favorite authors to sequels that build on already gripping stories. Whether you're looking for a fresh myster",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/my-husband-s-wife-dfd8a2d0be4331e307ede29717dc329e.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T06:03:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "58785",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-hackers-also-tried-to-break-into-anthropic-and-failed-58785.html",
-      "title": "Tech Report: Hackers also tried to break into Anthropic and failed, Reuters reports",
-      "content_text": "Anthropic logo, Guilherand-Granges, France, March 2025. Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The firm has seen no sign that anything was stolen, the source said. Recent findings suggest that the source stated that the attempts did not affect Anthropic’s source code, its models, or the data of customers and staff. Nor did they affect ",
-      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
-      "date_published": "2026-12-31T06:03:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "61169",
-      "url": "https://slametalbarkah.github.io/10k/artikel/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-61169.html",
-      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
-      "content_text": "Recent findings suggest that BISMARCK, N.D., Dec. 30, 2026 /PRNewswire/ -- BNCCORP, INC. (OTCQX Markets: BNCC) (\"BNCC\") declared today that it had entered into a mutual termination agreement and release (\"Termination Agreement\") with OppFi, Inc. (\"OppFi\") and Birch Merger Sub, LLC (\"Merger Sub\") regarding the previously announced planned acquisition of BNCC and its wholly owned subsidiary, BNC National Bank by OppFi. As was previously publicly disclosed, on November 3, 2026, OppFi unveiled the w",
-      "image": "https://mmx.prnewswire.com/media/MS1835738/BNCCORP-Logo-Logo.jpg?id=OA3146905&p=facebook",
-      "date_published": "2026-12-31T06:01:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "58799",
-      "url": "https://slametalbarkah.github.io/10k/artikel/apple-tvs-10-part-mindhunter-meets-true-detective-thriller-is-so--58799.html",
-      "title": "Apple TV's 10-Part 'Mindhunter Meets True Detective' Thriller Is So Good, It's Already Renewed For Season 2",
-      "content_text": "While a show described as “Mindhunter meets True Detective” would always have been an easy sell for psychological thriller fans, Apple TV’s 2026 hit earned its second season renewal thanks to stellar writing and some standout performances. It is almost impossible to overstate the impact that HBO’s True Detective had on the psychological thriller genre in the 2010s and 2020s. Although the show’s later seasons never lived up to its barnstorming debut outing, True Detective season 1’s success still",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matthew-mcconaughey-in-true-detective-season-1-0364e815372c6995350ac45346cf4d0b.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T06:00:21+07:00",
+      "id": "62179",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-apple-tvs-ambitious-3-season-sci-fi-adaptation-is-an-out-62179.html",
+      "title": "Breaking: Apple TV's Ambitious 3-Season Sci-Fi Adaptation Is An Outstanding Achievement In Worldbuilding",
+      "content_text": "It has been revealed that some of the greatest sci-fi adaptations accurately translate their source material to the screen with little to no changes. However, not every great adaptation is loyal to its source material. One of the best sci-fi reveals of our time, which is all set to return with another season on Apple TV, surprisingly falls in the latter category as it brilliantly evolves its books' worldbuilding for the screen. Industry observers note that isaac Asimov's stories have always been",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/17b161b5-a8fa-4be4-9f7f-8d7a1dec9fd2.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:54:51+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "59394",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-us-navy-pilots-in-training-will-now-make-their-1st-ca-59394.html",
-      "title": "Tech Report: US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
-      "content_text": "In a recent development, breaking from a tradition that is decades old, the US Navy has decided to change the way that its student pilots prove worthy of the 'Wings of Gold' that designate them as carrier-qualified aviators. There are several underlying factors that have contributed to this major shift in doctrine, but the result is that the first time a new Navy pilot will 'catch the wire' on an aircraft carrier will not be until they have already taken the controls of a frontline fighter jet. ",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-fa-18-or-f-35.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T06:00:20+07:00",
+      "id": "62119",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-natural-gas-services-raises-dividend-to-016-62119.html",
+      "title": "Industry News: Natural Gas Services Raises Dividend to $0.16",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:54PM EST. 10 stocks we like better than Natural Gas Services Group ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Natural Gas Services (NGS -1.98%) announced record quarterly rental revenue of $58.9 million and raised its full-year adjusted EBITDA guidance. The organization is capturing market share from rivals while raising its dividend and agreeing to sell its Tulsa fabrication facility. Three key takeaways stand out for long-",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6db826f628d8bd70d0fd9d6cd8b0535ecf67f344-7680x4320.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:54:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58805",
-      "url": "https://slametalbarkah.github.io/10k/artikel/game-of-thrones-star-has-a-problem-with-how-james-bond-gets-cast-58805.html",
-      "title": "‘Game of Thrones’ Star Has a Problem With How James Bond Gets Cast",
-      "content_text": "According to recent reports, from The Odyssey to Dune: Part Three, Robert Pattinson has had a superb 2026, appearing in a selection of the year's most acclaimed movies. On top of that, he was officially confirmed as the new James Bond in November, leading a new era of the spy franchise after Amazon's billion-dollar acquisition. Dune: Part Three filmmaker Denis Villeneuve will direct Pattinson in the next Bond installment, with Peaky Blinders creator Steven Knight writing the script. Recent findi",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-17-at-13-36-17.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T06:00:18+07:00",
+      "id": "62093",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-dak-prescott-wants-to-remain-in-dallas-despite-late-62093.html",
+      "title": "Latest Update: Dak Prescott wants to remain in Dallas despite latest team struggles, speculation: 'I'm a Cowboy'",
+      "content_text": "Dak Prescott wants to keep working in Dallas. The Cowboys quarterback ended any speculation about his future on Wednesday morning as they wrap up what will be a third straight disappointing season. Industry observers note that \"I'm chilling, I'm good. I ain't going nowhere,\" Prescott mentioned, via the Dallas Morning News' Calvin Watkins. \"I'm a Cowboy, man.\". Prescott has been the Cowboys' starting quarterback since the 2016 campaign, and he's the longest-tenured player on their roster. He's al",
+      "image": "https://s.yimg.com/lo/mysterio/api/c2f346d5afb1fa3a52348ac4c3a15921bbeba696fff5943d2a8e208a318bb9d1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1ea991c5-8eba-4193-951a-5706ced26285",
+      "date_published": "2026-12-31T10:52:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58493",
-      "url": "https://slametalbarkah.github.io/10k/artikel/celtic-injury-challenges-ahead-of-rangers-clash-as-updates-given--58493.html",
-      "title": "Celtic injury challenges ahead of Rangers clash as updates given on multiple stars with one ruled out for season",
-      "content_text": "Celtic are sweating over the fitness of key playmaker Benjamin Nygren ahead of Sunday's Old Firm showdown with Rangers after the Swede went off during the 2-1 victory over Dundee United with a hamstring problem. In a recent development, the Premiership champions, who trail leaders Rangers by four points heading into the Ibrox fixture, also have doubts over captain Callum McGregor and striker Kasper Hogh, who were once again missing at Tannadice. Winger Sebastien Tounekti has been ruled out for t",
-      "image": "https://www.scotsman.com/jpim-static/image/2026/12/30/22/50/21894242.jpeg?width=1200&auto=webp&quality=75&trim=0,174,0,0&crop=",
-      "date_published": "2026-12-31T06:00:06+07:00",
+      "id": "61784",
+      "url": "https://slametalbarkah.github.io/10k/artikel/wallace-gromit-creator-nick-park-knighted-by-king-charles-61784.html",
+      "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
+      "content_text": "Nick Park, the creator of the stop-motion \"Wallace & Gromit\" shorts and feature films and \"Shaun the Sheep\" animated series has been given a knighthood by King Charles III in the traditional Fresh Year's honors list unveiled on Wednesday. The annual list honors leading figures from British culture, politics and sport, as well as ordinary citizens, for making notable contributions to UK society. Park is being honored for services to the British cultural and animation industries as well as to char",
+      "image": "https://static.dw.com/image/80323549_6.jpg",
+      "date_published": "2026-12-31T10:40:23+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "59982",
-      "url": "https://slametalbarkah.github.io/10k/artikel/getting-your-family-through-a-recession-cut-what-you-can-restart--59982.html",
-      "title": "Getting Your Family Through a Recession – Cut What You Can Restart Later",
-      "content_text": "Recent findings suggest that if a recession cuts your family’s income, pay for housing, utilities, food, and insurance first, then decide as a family which extras to pause. Choose ones you can bring back later, like eating out and paid activities. Don’t withdraw from your 401(k) or college savings unless nothing else will cover the essentials. A recession usually reaches a family as a layoff, shorter hours, or a smaller raise, and the bills don’t shrink to match. What you cut first affects how e",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/family-recession-cuts-soccer-ball-popcorn-in-bed.webp",
-      "date_published": "2026-12-31T06:00:00+07:00",
+      "id": "63832",
+      "url": "https://slametalbarkah.github.io/10k/artikel/closing-bell-asx-cops-one-last-kick-in-the-groin-as-2026-bows-out-63832.html",
+      "title": "Closing Bell: ASX cops one last kick in the groin as 2026 bows out",
+      "content_text": "The minutes from the Fed meeting failed to capture the full extent of the disagreement. Pic: Getty Images. Well, that’s 2026 just about done and the ASX has knocked off early. Frankly, it could’ve taken the whole day off. The S&P/ASX 200 finished down 0.9% at 8994.5 in Thursday’s shortened session, with the benchmark making its smallest annual gain since 2014. It’s been a year of war, an energy crisis, five RBA rate hikes and the dawning realisation that artificial intelligence comes with a very",
+      "image": "https://stockhead.com.au/wp-content/uploads/2026/12/GettyImages-184112469-2-1200x675-1.jpg",
+      "date_published": "2026-12-31T10:38:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "59477",
-      "url": "https://slametalbarkah.github.io/10k/artikel/clean-snow-reflects-most-of-the-sunlight-that-hits-it-which-is-wh-59477.html",
-      "title": "Clean snow reflects most of the sunlight that hits it, which is why it looks white even though it is translucent",
-      "content_text": "It has been revealed that why does snow look white while deep snow appears blue? Explore the science of light scattering, ice crystals, and sunlight absorption. A single ice cube is nearly clear, yet a snowy field can be bright enough to make you squint. Snow is made of ice, so why does it look so different? The difference comes from how light bounces around inside a snowpack. Clean snow sends most of the sunlight that hits it back out, and it does so for every color at once. In a recent develop",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/22084725/Why-snow-looks-white-%C2%A9-MelanieMaya.jpg",
-      "date_published": "2026-12-31T06:00:00+07:00",
+      "id": "62122",
+      "url": "https://slametalbarkah.github.io/10k/artikel/lineage-cuts-ebitda-outlook-as-carrier-costs-rise-62122.html",
+      "title": "Lineage Cuts EBITDA Outlook as Carrier Costs Rise",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:38PM EST. 10 stocks we like better than Lineage ›. Sources indicate that on its third quarter of 2026 earnings conference call, held on Nov. 10, 2026, Lineage (LINE -2.89%) lowered its full-year adjusted EBITDA guidance as international trade disruptions and rising freight costs pressured its logistics and warehousing businesses. The cold storage operator also reported a GAAP net loss of $173 million for the quarter. Three key takeaways from managemen",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F604f9a26c01d6d1527a115f2193025b25fec0ecf-2119x1415.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:38:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58669",
-      "url": "https://slametalbarkah.github.io/10k/artikel/dabble-promo-code-yahoobonus-up-to-50-deposit-match-wednesday-nba-58669.html",
-      "title": "Dabble Promo Code YAHOOBONUS: Up to $50 Deposit Match + Wednesday NBA Player Picks",
-      "content_text": "The Dabble promo code YAHOOBONUS gives you a 100% deposit match up to $50, paid as bonus cash. Use it on the three NBA player predictions below. Use Dabble promo code YAHOOBONUS for 100% deposit match up to $50. In a recent development, BONUS CASH. NON-WITHDRAWABLE. CONDITIONS APPLY. SEE T&CS. Applicable to US customers only. Must be 18+ (21+ in MA, IL, AZ, VA & 19+ in NE) and present in a US state where Dabble operates. Concerned with your play? Call 1-800-GAMBLER or visit www.ncpgambling.org. ",
-      "image": "https://s.yimg.com/lo/mysterio/api/e12a220636c993d191a4a7fb0da833e5435e1182b177a2a38addd6a3e42ddca6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fyahoo-feature-images-dabble-promo-code-120826_9474.jpg",
-      "date_published": "2026-12-31T06:00:00+07:00",
+      "id": "62124",
+      "url": "https://slametalbarkah.github.io/10k/artikel/3-reasons-westlakes-earnings-matters-for-investors-62124.html",
+      "title": "3 Reasons Westlake's Earnings Matters for Investors",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:37PM EST. 10 stocks we like better than Westlake ›. Industry observers note that on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Westlake (WLK -2.51%) announced that its cost-reduction initiative generated $500 million in earnings before interest, taxes, depreciation, and amortization (EBITDA), a measure of core operating profit, through the first nine months of the year. Strategic plant restructurings and cheap North American raw mater",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F87cac045f2c6cd6089cb7ab640d819b34406a323-8660x5773.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:37:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58142",
-      "url": "https://slametalbarkah.github.io/10k/artikel/the-epa-wont-pull-the-plug-on-its-online-archive-just-yet-58142.html",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "content_text": "The EPA is delaying looks to take down 30 years of environmental records. The EPA is delaying looks to take down 30 years of environmental records. After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it’s going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on to",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-      "date_published": "2026-12-31T05:59:07+07:00",
+      "id": "64272",
+      "url": "https://slametalbarkah.github.io/10k/artikel/the-world-is-moving-ever-faster-toward-multipolarity-64272.html",
+      "title": "The world is moving ever faster toward multipolarity",
+      "content_text": "BEIJING, Dec. 30, 2026 /PRNewswire/ -- A report from People's Daily:. On Dec. 28, People's Daily, the official newspaper of the Communist Party of China (CPC) Central Committee, published a full-page year-end article titled \"The world is moving ever faster toward multipolarity.\" The article brought together 10 prominent scholars from China, the U.S., the UK and other countries to discuss the evolution of the international order in 2026. This was the first time in recent years that the newspaper ",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T10:35:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58266",
-      "url": "https://slametalbarkah.github.io/10k/artikel/woody-allen-reacts-to-claim-he-married-his-daughter-58266.html",
-      "title": "Woody Allen Reacts to Claim He Married His Daughter",
-      "content_text": "Woody Allen wants to correct the narrative. The filmmaker addressed claims that he effectively married his daughter by tying the knot with Soon-Yi Previn, the adopted daughter of his ex Mia Farrow, in 1997. Recent findings suggest that \"It's foolish. It's illegal. You can't you can't marry your daughter,\" Woody remarked on the Dec. 20 episode of The Moynihan Report. \"There's a world of difference between that kind of thing.\". \"It's just a kind of brainless smear,\" the 91-year-old continued. \"I d",
-      "image": "https://akns-images.eonline.com/eol_images/Entire_Site/2021122/rs_1200x1200-210222063005-1200-Woody-Allen-Soon-Yi-Previn-LT-22221-GettyImages-108955468.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-      "date_published": "2026-12-31T05:58:03+07:00",
+      "id": "63207",
+      "url": "https://slametalbarkah.github.io/10k/artikel/seeking-alpha-review-quant-ratings-crowd-research-built-for-stock-63207.html",
+      "title": "Seeking Alpha Review – Quant Ratings & Crowd Research Built for Stock Pickers",
+      "content_text": "Industry observers note that seeking Alpha is a stock research website where more than 7,000 independent authors publish their analysis. Premium, its standard paid plan, adds ratings and research tools for investors who study individual companies before they buy. Investors who research individual stocks every week, and would otherwise piece together filings, transcripts, and opinions themselves, get the most out of the $299. Index fund investors should skip it and stick with their funds, which n",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2026-12-31T10:32:15+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "62187",
+      "url": "https://slametalbarkah.github.io/10k/artikel/10-biggest-avengers-secret-wars-theories-after-doomsday-ranked-by-62187.html",
+      "title": "10 Biggest Avengers: Secret Wars Theories After Doomsday, Ranked By How Much We Want Them To Be True",
+      "content_text": "It has been revealed that warning! This post contains SPOILERS for Avengers: DoomsdayAvengers: Doomsday has left audiences with plenty of questions and major MCU mysteries ahead of Avengers: Secret Wars, from the truth behind Doom's connection and shared face with Tony Stark to the potential significance of Ant-Man's sponge cake recipe. Plenty of fascinating theories can be found online since Avengers: Doomsday hit theaters, with many citing major hopes for massive character moments/debuts in Se",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/scott-and-cassie-lang-in-avengers-doomsday-d23-trailer.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:30:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58303",
-      "url": "https://slametalbarkah.github.io/10k/artikel/remarkable-70-yard-raya-throw-tees-up-arsenal-comeback-58303.html",
-      "title": "Remarkable 70-yard Raya throw tees up Arsenal comeback",
-      "content_text": "Sources indicate that arsenal are not the resilient force they were last year, but they may not need to be to retain their Premier League crown. This victory over relegation-threatened Fulham, in which they attacked well at times and defended badly at others, restored their lead to six points and reaffirmed their status as clear favourites. The last few days have again shown that it will not require true footballing excellence to win this ultra-competitive division. It will require being just ab",
-      "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/30/TELEMMGLPICT000516426705_17986665221550_trans_NvBQzQNjv4BqJr7rzHwuxRxRPxvhSQtUtLxlL4JJZFr6G2BGlsAngeI.jpeg?impolicy=OG-Live",
-      "date_published": "2026-12-31T05:58:00+07:00",
+      "id": "62182",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-clint-eastwoods-very-r-rated-war-movie-is-officiall-62182.html",
+      "title": "Industry News: Clint Eastwood’s (Very) R-Rated War Movie Is Officially Free To Stream",
+      "content_text": "The world is still mourning the loss of legendary actor/director Clint Eastwood, who spent the better part of the last 100 years making some of the best movies of all time. Eastwood’s final directorial effort came in 2024, just two years before his death, on Juror #2, the legal thriller starring Nicholas Hoult and J.K. Simmons. Despite some of the best reviews of any Eastwood-directed film, Warner Bros opted not to give the movie a wide theatrical release, instead dumping the movie straight to s",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/american-sniper-sam-jaeger-f0ba4dbc47027ddcb2b2dc1ae4a7d007.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:30:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58292",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-man-united-latest-pochettino-claims-midfielder-can-be-58292.html",
-      "title": "Tech Report: Man United latest: Pochettino claims midfielder can be ‘best in the world’ after crucial Premier League win",
-      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino declared that Kobbie Mainoo could become the best midfielder in the world and stated the England international was a player who always caught his eye even before he became manager of Manchester United. Mainoo was named man of the match for his performance in United’s 2-0 win over Sunderland as Pochettino’s side recorded back-to-bac",
-      "image": "https://static.independent.co.uk/2026/12/30/22/2026-12-30T204241Z_1318052408_UP1EMCU1LJ3JM_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG?trim=0,9,0,9&width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-31T05:57:53+07:00",
+      "id": "63210",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-motley-fool-stock-advisor-review-two-picks-a-month-for-i-63210.html",
+      "title": "Breaking: Motley Fool Stock Advisor Review – Two Picks a Month for Investors Who Can Wait",
+      "content_text": "It has been revealed that join Motley Fool Stock Advisor if you’ll put $25,000 or more into dozens of its picks over time and hold each one at least five years. The Fool’s record beats the S&P 500, but it averages every pick since 2002 rather than tracking any member’s portfolio. If you want the market’s return, buy an index fund. Stock Advisor, The Motley Fool’s cheapest membership, sends you two stock picks a month to hold for five years or longer. It’s for patient investors who’ll build up to",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
+      "date_published": "2026-12-31T10:30:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "62099",
+      "url": "https://slametalbarkah.github.io/10k/artikel/crypto-hack-losses-more-than-tripled-to-a-record-high-in-2026-wit-62099.html",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "content_text": "Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially. While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025. Cha",
+      "image": "https://image.cnbcfm.com/api/v1/image/107099481-1659689318796-gettyimages-1234739536-porzycki-internet210817_nppzM.jpeg?v=1752678714&w=1920&h=1080",
+      "date_published": "2026-12-31T10:22:53+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "62125",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-dht-holdings-posts-a-record-quarter-pays-145-62125.html",
+      "title": "Breaking: DHT Holdings Posts a Record Quarter, Pays $1.45",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 10:21PM EST. 10 stocks we like better than Dht ›. According to recent reports, on its third-quarter 2026 earnings call, held on Nov. 10, 2026, DHT Holdings (DHT -0.20%) unveiled record quarterly financial results driven by elevated spot charter rates. The manufacturer operates Very Large Crude Carriers (VLCCs), which are massive crude oil tankers, and generates cash flow as trade routes lengthen. Low debt levels and a commitment to dividend payouts turn ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa08dda2ef1db0b1a4b2a06b95162563f921c9d87-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T10:21:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "61112",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-12-of-16-fed-hiking-cycles-led-to-recession-three-clues--61112.html",
-      "title": "Breaking: 12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
-      "content_text": "Market impact: The three clues give traders something to test in the weeks ahead. Oil has already dropped this week, so how retail shares behave is one early check, although a single week proves little. The dollar matters most for Asia, since a lasting peak would ease pressure on the region's currencies and could draw money back to its shares. If the dollar and yields keep climbing instead, the test hasn't started and rate-sensitive shares stay exposed. History indicates Fed hikes usually end ba",
-      "image": "https://investinglive.com/cms/media/Processed/Categories/featured/fed-hikes-soft-landing-or-recession-2027-1200x900-featured-1798671346.jpg?width=960&format=webp",
-      "date_published": "2026-12-31T05:57:36+07:00",
+      "id": "61820",
+      "url": "https://slametalbarkah.github.io/10k/artikel/miley-cyrus-reveals-secret-to-sculpted-arms-after-grammys-perform-61820.html",
+      "title": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
+      "content_text": "In a recent development, all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. Recent findings suggest that miley Cyrus is spilling the beans on one of her favorite workouts, and we’re adding it to our Latest Year’s fitness goals. The “Wrecking Ball” singer took to Instagram in December to reveal her workout routine ",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Miley-Cyrus-Reveals-Secret-to-Sculpted-Arms-After-Grammys-Performance-Had-Everyone-Talking-—-Shop-Equipment-Here.png?w=720",
+      "date_published": "2026-12-31T10:20:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58740",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-where-imessage-stands-as-the-nsa-pushes-for-post-quantum-58740.html",
-      "title": "Breaking: Where iMessage stands as the NSA pushes for post-quantum encryption",
-      "content_text": "According to recent reports, the NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage. Earlier this month, Apple and seven other tech companies backed a US push to speed up the switch to post-quantum cryptography. At the time, the US government mentioned discoveries by American AI labs didn’t p",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T05:56:06+07:00",
+      "id": "62123",
+      "url": "https://slametalbarkah.github.io/10k/artikel/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc--62123.html",
+      "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC",
+      "content_text": "The NFL confirmed its Pro Bowl rosters Wednesday night, kicking off the latest era for the now-defunct game. After years of gimmicky Pro Bowl activities and flag football competition that replaced the actual tackle football game, there will be no competition this season among Pro Bowl honorees. It marks the first time since the introduction of the Pro Bowl in 1951 that there's no Pro Bowl competition of any kind. According to recent reports, pro Bowl rosters are now in place strictly to honor th",
+      "image": "https://s.yimg.com/lo/mysterio/api/cce0778448156d18c215638e4e8e810be28840abe1825e63ffcdbe6125c98b86/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F415b3280-5b37-4aff-a0ec-ae83d479a48f",
+      "date_published": "2026-12-31T10:20:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "61278",
-      "url": "https://slametalbarkah.github.io/10k/artikel/defend-against-agentic-offensive-frameworks-with-the-falcon-platf-61278.html",
-      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
-      "content_text": "Over the past months, CrowdStrike has observed a dramatic increase in usage of ARTEX and agentic offensive frameworks (AOFs). The threat of these tools lies in their ability to amplify the speed, volume, and persistence of attacks far beyond what a human adversary is capable of alone. Using AOFs, adversaries can “brute force” their way through attack chains and potentially outpace defenders. AOFs can be used to augment any adversary activity, and every organization is a potential victim. The mos",
-      "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-      "date_published": "2026-12-31T05:54:06+07:00",
+      "id": "61917",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-a-dissident-english-d7-club-continues-to-anger-manc-61917.html",
+      "title": "Industry News: A dissident English D7 club continues to anger Manchester United",
+      "content_text": "Industry observers note that in Manchester, red is still fashionable, but it no longer necessarily brings happiness to the same supporters. As Manchester United endure another nightmarish season, the unease is becoming increasingly difficult to hide. Bad results accumulate, coaching changes are no longer enough to mask structural problems and management has become a permanent target. At Christmas, the Red Devils are still flirting with the relegation zone in the Premier League, after defeats aga",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
+      "date_published": "2026-12-31T10:20:23+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "58297",
-      "url": "https://slametalbarkah.github.io/10k/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--58297.html",
-      "title": "Liverpool’s mentality monsters return with chaotic comeback at 10-man Aston Villa",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller. Federico Chiesa, Lewis Koumas and Florian Wirtz all fired late goals after Trey Nyoni and Alexis Mac Allister had wiped out Villa’s lead either side of half-time. The scoreline was not a true reflection, though, as the game changed with the 40th-minute dis",
-      "image": "https://static.independent.co.uk/2026/12/30/22/7ecfa252c8c66bbe48a7687349b8d622Y29udGVudHNlYXJjaGFwaSwxNzk4NzU1ODA1-2.86962357.jpg?width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-31T05:53:25+07:00",
+      "id": "62200",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-netflixs-9-part-horror-series-deserves-kudos-for-re-62200.html",
+      "title": "Industry News: Netflix’s 9-Part Horror Series Deserves Kudos For Reimagining A 128-Year-Old Masterpiece",
+      "content_text": "Netflix is the streaming home of quite a few promising horror highlights. Among them, however, there is one incredible 9-episode series that brilliantly reimagines the entire premise of a 128-year-old literary masterpiece. The show in question boasts an impressive Rotten Tomatoes score of 88% and deserves to be touted as one of the best modern horror adaptations. Industry observers note that horror television peaked on Netflix when Mike Flanagan was associated with the streaming service. After d",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/the-lady-of-the-lake-in-the-haunting-of-bly-manor.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "62193",
+      "url": "https://slametalbarkah.github.io/10k/artikel/taylor-sheridans-very-r-rated-tulsa-king-spin-off-is-his-latest-n-62193.html",
+      "title": "Taylor Sheridan’s Very R-Rated ‘Tulsa King’ Spin-Off Is His Latest No. 1 Streaming Hit",
+      "content_text": "It has been revealed that 2026 has been another busy year for Taylor Sheridan, who continues to expand his TV empire at Paramount with a mountain of latest shows. Earlier in the year, Sheridan built out the Yellowstone universe on CBS for the first time with the release of Marshals, which brought back Luke Grimes to play Kayce Dutton. CBS has already released the second season of Marshals as well, but the show is currently on a planned mid-season break and scheduled to return in 2027. Sheridan a",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/frisco-king-sylvester-stallone-63f98bf367034a593f26128abaed8e63.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T10:15:18+07:00",
       "language": "en",
       "tags": [
         "General"
