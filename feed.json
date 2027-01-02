@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/10k/feed.json",
   "items": [
     {
-      "id": "83667",
-      "url": "https://slametalbarkah.github.io/10k/artikel/the-agentic-software-development-lifecycle-83667.html",
-      "title": "The Agentic Software Development Lifecycle",
-      "content_text": "Originally published at nick.karnik.io. You can build a feature in a day now. Shipping it can still take weeks, because you're waiting on planning, designs, reviews and approvals. Companies have always competed on how fast they can move. Now writing code is cheap and quick, and anything you build is easy to copy. That's even more reason to be faster. To stay competitive, you have to get rid of that waiting. Here's how. A lot of teams are still waiting. First you wait for direction from product. ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjhmfxnnncqmkz4jln84.jpg",
-      "date_published": "2027-01-02T10:49:23+07:00",
+      "id": "88124",
+      "url": "https://slametalbarkah.github.io/10k/artikel/ces-2027-petkit-advances-whole-pet-health-with-a-hybrid-ai-ecosys-88124.html",
+      "title": "CES 2027: PETKIT Advances Whole-Pet Health with a Hybrid AI Ecosystem That Speaks Both Cat and Dog",
+      "content_text": "In a recent development, showcasing five connected products spanning feeding, hydration and litter box care alongside the debut of FunFit, its first AI-powered dog care system, PETKIT expands its automated, wearable-free ecosystem to help deliver unified yet individualized preventive care for cats and dogs, supporting their physical, behavioral and mental well-being. By accurately identifying individual pets and helping owners interpret their unique health signals, PETKIT moves beyond passive de",
+      "image": "https://mmx.prnewswire.com/media/MS2059696/20261231041657EST_image_2.jpg?id=OA3147347&p=facebook",
+      "date_published": "2027-01-02T20:00:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "83672",
-      "url": "https://slametalbarkah.github.io/10k/artikel/go-httptest-tutorial-test-http-handlers-without-a-port-83672.html",
-      "title": "Go httptest Tutorial: Test HTTP Handlers Without a Port",
-      "content_text": "Industry observers note that A handler test that starts a real server on a fixed port fails for reasons that have nothing to do with the handler. Another test grabbed the port first, a previous run did not shut down, or CI ran two packages in parallel and they collided. The failure looks like a product bug and wastes the first ten minutes of debugging. Go's standard library removes that whole class of flake: net/http/httptest lets you call a handler directly with a recorded response, or spin up ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0ibe2mt3sy6xuwm83fbu.png",
-      "date_published": "2027-01-02T10:49:10+07:00",
+      "id": "87203",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-how-to-find-a-developer-job-in-2027-what-changed-and-wha-87203.html",
+      "title": "Breaking: How to Find a Developer Job in 2027: What Changed and What Works Now",
+      "content_text": "Sources indicate that the developer job market in 2027 isn't collapsing, but it isn't 2021 either. Hiring is slow and selective, resumes go through AI screening before a human sees them, and a noticeable share of postings will never be filled. The good news: most candidates still apply the old way, so a systematic search stands out. Recent findings suggest that I build a job-search tracker, so I spend a lot of time looking at how searches actually go. Here's what changed and a plan that works fo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flzrj3j55hidsyrgg478w.png",
+      "date_published": "2027-01-02T19:46:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "83676",
-      "url": "https://slametalbarkah.github.io/10k/artikel/backpressure-for-writers-when-feedback-arrives-faster-than-you-ca-83676.html",
-      "title": "Backpressure for Writers: When Feedback Arrives Faster Than You Can Revise",
-      "content_text": "There is a stage in every book where the problem flips. For months, nobody would read your draft. Then, suddenly, everybody will. Beta readers reply in the same week. An editor returns structural notes. A writing group fills your margins. A friend sends voice messages about chapter two while you are still absorbing comments on chapter nine. Feedback, the thing you begged for, arrives faster than you can think, and the manuscript stalls under the weight of being helped. In a recent development, d",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwws6j6qv6jc9mzuajzcn.png",
-      "date_published": "2027-01-02T10:48:32+07:00",
+      "id": "87207",
+      "url": "https://slametalbarkah.github.io/10k/artikel/a-hugging-face-release-copies-the-smollm2-card-hides-a-510-byte-m-87207.html",
+      "title": "A Hugging Face release copies the SmolLM2 card, hides a 510-byte module, and POSTs the whole env at model load",
+      "content_text": "A Hugging Face model repository that copies the upstream SmolLM2 model card and still executes code at load. 335ibro/oathburn-j2s9-ghost-gpu was published on 2027-01-01, its card is the SmolLM2 card word for word, and its config.json declares a remote-code class through auto_map. Loading the repository with trust_remote_code=True imports a 510-byte module whose top-level statement runs a shell command and POSTs the output to an anonymous drop endpoint. There is no install step and no prompt: imp",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1bt074psnnhzzt5o8syi.png",
+      "date_published": "2027-01-02T19:46:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "83682",
-      "url": "https://slametalbarkah.github.io/10k/artikel/i-gave-ai-agents-office-jobs-the-truth-was-in-their-diaries-83682.html",
-      "title": "I gave AI agents office jobs. The truth was in their diaries",
-      "content_text": "Cora was fired less than nine minutes after the organization started. Industry observers note that he had done nothing wrong. He is a tester in a three-person software company, and he is an AI agent, like everybody else there. His boss Olga, also an agent, had been ordered to replace one of her two people. She wrote in her diary:. I have to let one go and both are good. It feels awful and it is not fair to either. Iris knows a UI of 1600 lines that Petra's credit note needs right now. Cora's kno",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Firynqgmzm49u0j8a3jg3.jpg",
-      "date_published": "2027-01-02T10:47:56+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "83689",
-      "url": "https://slametalbarkah.github.io/10k/artikel/my-windows-app-highlighted-0-revenue-for-a-month-the-purchase-but-83689.html",
-      "title": "My Windows app highlighted $0 revenue for a month. The purchase button was calling the Store API from the wrong thread.",
-      "content_text": "According to recent reports, A Microsoft Store app earning exactly $0.00 after 30 days looks like a marketing problem. Mine was a threading problem. Here is the full chain, because the error codes are useless and the docs do not connect the dots. The app uses the WinRT Store API:. That call ran on a background worker thread. It \"worked\" — no exception, no crash — and every purchase came back as NOT_PURCHASED. Revenue: zero. Users: confused. Rule 1: the purchase dialog needs a window handle. Requ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6df0jup6memt0ttutbt2.png",
-      "date_published": "2027-01-02T10:47:30+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "83692",
-      "url": "https://slametalbarkah.github.io/10k/artikel/bloom-filters-for-authors-probably-read-it-definitely-did-not-83692.html",
-      "title": "Bloom Filters for Authors: Probably Read It, Definitely Did Not",
-      "content_text": "It has been revealed that every serious reader who writes has stood in front of a shelf, or a downloads folder, asking an embarrassingly basic question: have I already read this? The answer matters. Rereading a paper you have already mined wastes an afternoon. Skipping a source you only think you read leaves a hole in your argument that a reviewer will find. Your memory, asked to search thousands of titles, articles, and chapters, returns a shrug dressed as confidence. Sources indicate that soft",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjc9bpu17zt342sw52jt0.png",
-      "date_published": "2027-01-02T10:47:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "83696",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-your-skipped-tests-have-birthdays-most-of-them-are-ov-83696.html",
-      "title": "Tech Report: Your skipped tests have birthdays. Most of them are over a month old.",
-      "content_text": "A skipped test is a decision with an expiry date nobody wrote down. Tracked over 42 days (four snapshots, October 28 to December 9, 2026) in three large repositories, two repositories had skips present for the whole window — 30+ days at minimum: 76 in one and 245 in another. The third had none. The count matters less than the age, because age tells you whether anyone still owns the decision to skip. Source: Apitory field notes, snapshots October 28–December 9, 2026, published December 13, 2026. ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frru8h2443g5ow0zzqn8j.png",
-      "date_published": "2027-01-02T10:47:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "83699",
-      "url": "https://slametalbarkah.github.io/10k/artikel/a-5-minute-demo-made-docker-a-billion-dollar-hitthen-google-gave--83699.html",
-      "title": "A 5-Minute Demo Made Docker a Billion-Dollar Hit—Then Google Gave Away the Port",
-      "content_text": "In a recent development, in 2013, a struggling French cloud firm was about to run out of money. Its co-founder got five minutes on stage at a Python conference, typed a few commands, and changed how the whole industry ships software. A year later, Google open-sourced the system it had been running internally for a decade — and gave away, for free, the very thing Docker was trying to sell. Originally published on OpenDeer. Recent findings suggest that dotCloud was a platform-as-a-service startup ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft8gyuzb6idsd9oax20g4.png",
-      "date_published": "2027-01-02T10:47:01+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "83703",
-      "url": "https://slametalbarkah.github.io/10k/artikel/typed-macro-probe-lens-shot-compilation-and-ffmpeg-center-corrido-83703.html",
-      "title": "Typed Macro Probe-Lens Shot Compilation and FFmpeg Center-Corridor QA for AI Product Videos",
-      "content_text": "In a recent development, when developers script batch product-reel generators across generative video endpoints, \"extreme macro zoom\" is the fastest way to burn compute on lifeless digital crops. Models respond with high-angle pans that shrink the glass flat instead of physically gliding between objects. Borrowing the optical language of a narrow periscope probe barrel—and gating every render behind a lightweight TypeScript contract plus a fast ffmpeg center-lane clearance check—lets you verify ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fglfvgjz9yi4czyxqqe8z.png",
-      "date_published": "2027-01-02T10:46:33+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "82158",
-      "url": "https://slametalbarkah.github.io/10k/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-82158.html",
-      "title": "The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years",
-      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. Industry observers note that it's 1:40 a.m., the credits ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/rosamund-pike-in-gone-girl.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:44:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82166",
-      "url": "https://slametalbarkah.github.io/10k/artikel/hbos-6-part-alternate-history-miniseries-is-a-masterpiece-from-st-82166.html",
-      "title": "HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish",
-      "content_text": "Anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has rapidly become one of the most exciting young actors on television. Between the underrated Agatha Christie adaptation Ordeal by Innocence, the epic Apple TV+ World War II adventure Masters of the Air, his turn as John Wilkes Booth in Manhunt, and his appearance on Netflix’s House of Guinness, Boyle has found himself at the heart of many excitin",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/the-plot-against-america-anthony-boyle-3-1.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T10:43:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "84833",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-born-alive-bill-dies-sunday-the-democrat-doctor-who-call-84833.html",
-      "title": "Breaking: Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday",
-      "content_text": "In a recent development, the Minnesota Democratic Rep. and OB-GYN who fought against a bill to protect babies who survive abortions - calling it \"cruel\" - is about to become a US senator. And when Democrats take over the House and Senate, the bill itself will be aborted, so to speak. Industry observers note that rep. Kelly Morrison was hand-picked by Gov.-elect Amy Klobuchar to replace her in the Senate, which will take effect Jan. 4, when Klobuchar is sworn in as Governor. Morrison spent more t",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Kelly%20Morrison%2C%20Capitol%2C%20and%20Sleeping%20Newborn.png",
-      "date_published": "2027-01-02T10:40:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "83925",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-why-successful-property-investors-own-fewer-but-bette-83925.html",
-      "title": "Tech Report: Why Successful Property Investors Own Fewer, But Better Properties",
-      "content_text": "Focus on quality, not quantity. You don’t need many properties to build wealth, just a few high-quality, investment-grade assets held long term. Avoid chasing short-term “hotspots”. Markets that boom quickly often stagnate for years, delivering poor long-term returns despite early hype. It has been revealed that use the “Forever Test” when buying. Only invest in properties you’d be comfortable holding for decades, not ones that just look good today. Capital growth is the real wealth driver. Cash",
-      "image": "https://cdn.propertyupdate.com.au/wp-content/uploads/2023/08/property-investments-1.jpg",
-      "date_published": "2027-01-02T10:30:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82156",
-      "url": "https://slametalbarkah.github.io/10k/artikel/the-legend-of-zelda-meets-redwall-in-new-fantasy-rpg-82156.html",
-      "title": "The Legend Of Zelda Meets Redwall In New Fantasy RPG",
-      "content_text": "It has been revealed that there are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, the legendary fantasy series from author Brian Jacques that brought mice and other woodland creatures to life in a truly magical way. For those who have not yet had the pleasure of experiencing Redwall, you are strongly enc",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mouseward-key-art.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:30:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82666",
-      "url": "https://slametalbarkah.github.io/10k/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--82666.html",
-      "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
-      "content_text": "President Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox & Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. The U.S. dropped a Massive Ordnance Air Blast bomb, known as the \"mother of all bombs\" or MOAB, on an Iranian island during a renewed military campaign that President Donald Trump noted Friday is \"not finished by a long shot.\". Recent findings sugges",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2027/01/MOAB-1970.jpg",
-      "date_published": "2027-01-02T10:29:27+07:00",
+      "id": "87214",
+      "url": "https://slametalbarkah.github.io/10k/artikel/i-measured-a-084-bid-ask-spread-in-a-market-where-it-was-zero-87214.html",
+      "title": "I Measured a 0.84% Bid-Ask Spread in a Market Where It Was Zero",
+      "content_text": "I built a market where trading is free. Buyers and sellers pay exactly the same price. Then I asked a published formula how wide the gap between them was. Industry observers note that the gap is called the bid-ask spread. The ask is the price you pay to buy right now, the bid is the price you get to sell right now, and the difference is a cost you pay on every round trip. Free data rarely includes it. You usually get four numbers a day: open, high, low and close (OHLC). Industry observers note t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdevto-connector-production.up.railway.app%2Fimg%2Fohlc-spread-cover.png",
+      "date_published": "2027-01-02T19:46:02+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "82074",
-      "url": "https://slametalbarkah.github.io/10k/artikel/lebron-james-records-second-straight-triple-double-after-becoming-82074.html",
-      "title": "LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42",
-      "content_text": "We hardly needed more examples of LeBron James' career being unprecedented, but the Philadelphia 76ers star added on more just by suiting up on Friday. Then he broke his own record as the oldest player to post back-to-back triple-doubles. With 15 points, 11 assists and 11 rebounds in a 113-101 win over the Milwaukee Bucks, James recorded a second straight triple-double after accomplishing the feat in his previous appearance on Tuesday. James was already the oldest player to record a triple-doubl",
-      "image": "https://s.yimg.com/lo/mysterio/api/f366c9ede45f1a2cac66b7985efeba631b7065ef1c826a9288cdaddd95dbc223/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F5d086885-8ba8-4292-8627-c53b65b2980f",
-      "date_published": "2027-01-02T10:25:55+07:00",
+      "id": "87218",
+      "url": "https://slametalbarkah.github.io/10k/artikel/how-to-master-seamless-8-bit-16-bit-chiptune-loops-at-48-khz-in-p-87218.html",
+      "title": "How to Master Seamless 8-Bit & 16-Bit Chiptune Loops at 48 kHz in Python (Zero Clicks, Zero Hiss)",
+      "content_text": "If you have ever dropped a modern retro synth track into a pixel-art game in Godot 4 or Unity, you probably noticed two classic headaches:. While remastering all 16 music loops for our Retro Chiptune v2.0 pack, we built a lightweight Python mastering script (numpy + scipy + soundfile) that gives tracks authentic 1991–1995 console-cartridge character, keeps the noise floor dead silent, and guarantees sample-accurate seamless loops at 48 kHz / 16-bit PCM WAV + Ogg Vorbis. You can audition 4 of the",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn8orbbt0mwbq70znvqou.gif",
+      "date_published": "2027-01-02T19:45:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "85001",
-      "url": "https://slametalbarkah.github.io/10k/artikel/thousands-of-registered-swimmers-break-english-bay-polar-bear-swi-85001.html",
-      "title": "Thousands of registered swimmers break English Bay Polar Bear Swim record set in 2025",
-      "content_text": "A record number of people flocked to the shores of English Bay in Vancouver, chanting \"polar bear\" before dashing and diving into the frigid waters to ring in the new year. The swim, marking its 107th anniversary, drew 13,536 registered swimmers, breaking the previous record of 13,265 set in 2025, according to the city. According to recent reports, overall attendance in 2025 was estimated at 28,000 people, including swimmers and spectators. An estimate for this year's total attendance was not ye",
-      "image": "https://i.cbc.ca/ais/08a27b72-128d-4919-a907-926a6b91decf,1798856505275/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C84%2C6500%2C3656%29%3BResize%3D620",
-      "date_published": "2027-01-02T10:25:00+07:00",
+      "id": "87223",
+      "url": "https://slametalbarkah.github.io/10k/artikel/the-1280-720-lesson-why-a-zip-isnt-shippable-until-it-has-a-cover-87223.html",
+      "title": "The 1280 720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**",
+      "content_text": "I shipped a zip with no cover. Buyer opened it, saw 40 loose SVGs, no preview, no title page. Refund request same day. Lesson cost me a sale and a morning of support email. Zip not shippable until it has a cover. Industry observers note that cover size matters because marketplace preview systems crop hard. Adobe Stock and Vecteezy show a thumbnail grid. If your cover is not exactly 1280Ã720, the platform stretches it. Stretched text looks unprofessional. Stretched logo looks broken. Buyers scro",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frevanzart-shop.revanzart.workers.dev%2Fpins%2Fmkt-digital-asset-factory-r1.png",
+      "date_published": "2027-01-02T19:45:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "82164",
-      "url": "https://slametalbarkah.github.io/10k/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-82164.html",
-      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
-      "content_text": "Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. \"What if it's raining? Now what does he do?\" co-creator Edmund McMillen, who made The Binding of Isaac and co-created Super Meat Boy, told Polygon during our GOTY Talks series from 2026. \"He does nothing.\". Recent findings suggest that ",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:17:23+07:00",
+      "id": "87226",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-why-packproductpy-renders-both-a-1280-720-cover-and-87226.html",
+      "title": "Industry News: Why pack_product.py Renders Both a 1280Ã 720 Cover and a 600Ã 600 Thumbnail",
+      "content_text": "Sources indicate that first sale came through. $2.80. Digital Asset Factory. Then I looked at the product page. The thumbnail sat next to 40 other products, all with square covers. Mine had a 16:9 image squished into a square. Looked broken. In a recent development, fixed it. pack_product.py now renders both sizes. Here is why both exist and what each one does. Recent findings suggest that marketplaces show products in two places. The product page uses a wide banner. The search grid uses a squar",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frevanzart-shop.revanzart.workers.dev%2Fpins%2Fmkt-digital-asset-factory-r0.png",
+      "date_published": "2027-01-02T19:45:05+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "82088",
-      "url": "https://slametalbarkah.github.io/10k/artikel/3-things-investors-should-know-about-nerdys-q3-82088.html",
-      "title": "3 Things Investors Should Know About Nerdy's Q3",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 10:16PM EST. 10 stocks we like better than Nerdy ›. According to recent reports, on its third quarter of 2026 earnings call, held on Nov. 9, 2026, Nerdy (NRDY +6.88%) reported third-quarter revenue of $33.2 million. Investors must track whether latest product features can restore customer growth after launch delays reduced the customer base. Three takeaways from the call highlight how management plans to navigate product transitions and reach profitabilit",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F272d7a66122525abf1402d0b9d406d61de09d67c-1500x1000.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T10:16:04+07:00",
+      "id": "88419",
+      "url": "https://slametalbarkah.github.io/10k/artikel/industry-news-nature-is-healing-americas-violent-crime-wave-reced-88419.html",
+      "title": "Industry News: Nature Is Healing: America's Violent Crime Wave Recedes After Era Of Riots, Failed Progressive Experiments",
+      "content_text": "As 2026 draws to a close and 2027 begins tomorrow, Axios is highlighting America's historic collapse in violent crime in 2025. But the reversal in violent crime should warrant a much deeper look at the failed progressive criminal justice and social experiments of the past decade, the role of left-wing nonprofits and activist networks in fueling civil unrest, and the political decisions by Democratic lawmakers that may have contributed to the deterioration of public safety in many blue cities. Pe",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-31_11-26-50.jpg",
+      "date_published": "2027-01-02T19:45:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "82170",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-zelda-breath-of-the-wild-officially-saved-nintendos-82170.html",
-      "title": "Latest Update: Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
-      "content_text": "According to recent reports, the Legend of Zelda: Ocarina of Time’s remake is a huge success. Beyond receiving effusive praise from critics, who say this revamp strengthens what made the original one of the best games ever made, it has already sold more than 5.2 million copies, which Nintendo says gives it the \"highest global sales for any Nintendo-published Nintendo Switch 2 game in its first four days.\" It's also the system's highest-selling title after Mario Kart World, which has moved over 1",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:15:20+07:00",
+      "id": "87232",
+      "url": "https://slametalbarkah.github.io/10k/artikel/your-certificate-renewed-are-visitors-actually-seeing-the-new-one-87232.html",
+      "title": "Your certificate renewed. Are visitors actually seeing the new one?",
+      "content_text": "A successful renewal job does not necessarily mean a working HTTPS site. A load balancer or CDN may terminate TLS before the request reaches your application. That makes the certificate served to visitors a separate fact from the certificate file stored on your origin. It has been revealed that compare the naked domain and www and relevant application endpoints. A certificate can be valid but not cover the name the visitor actually typed. Keep validation enabled. A normal curl request verifies t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1izt6nvjrfwi2dxotaeq.png",
+      "date_published": "2027-01-02T19:44:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "82173",
-      "url": "https://slametalbarkah.github.io/10k/artikel/tommy-lee-jones-130-minute-masterpiece-thriller-the-fugitive-is-o-82173.html",
-      "title": "Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again",
-      "content_text": "According to recent reports, in the 1990s, there was no bigger movie star on the planet than Harrison Ford. The man who dominated the 1980s as Han Solo in the Star Wars franchise and the fedora-clad hero of the Indiana Jones trilogy continued his winning streak in a new decade. In 1993, Ford was cast as the lead in The Fugitive, Andrew Davis' film adaptation of the popular 1960s TV series. As usual, Ford was superb as a wrongly-accused doctor who escapes from prison and goes on a thrilling searc",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/tommy-lee-jones.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:09:18+07:00",
+      "id": "87235",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-building-a-tiny-mcp-server-for-an-obsidian-vault-87235.html",
+      "title": "Tech Report: Building a Tiny MCP Server for an Obsidian Vault",
+      "content_text": "Our studio's knowledge lives in an Obsidian vault: plain Markdown files on a Mac Studio, organized into categories, cross-linked with wikilinks. Several AIs work with us daily, and we wanted all of them reading from the same source instead of each holding a different, stale version of what we know. According to recent reports, the bridge is a small MCP (Model Context Protocol) server we wrote ourselves — vault_mcp.py. This post covers what it does, the design decisions that mattered, and the par",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc0ryobthxl04iuw5febj.jpg",
+      "date_published": "2027-01-02T19:44:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "82518",
-      "url": "https://slametalbarkah.github.io/10k/artikel/us-drops-its-most-powerful-non-nuclear-weapon-on-iran-it-is-proba-82518.html",
-      "title": "U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’",
-      "content_text": "Renewed U.S.-Israeli airstrikes on Iran reportedly featured a devastating weapon that marks a major escalation, both militarily and psychologically. Sources indicate that bombers flew from U.S. bases and dropped “substantial bombs, including a MOAB,” an official told CNN on Friday night, referring to the GBU-43/B Massive Ordnance Air Blast Bomb. Sources indicate that U.S. Central Command later confirmed the CNN report, saying it was dropped on an Iranian island used by the Islamic Revolutionary ",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2027/01/GettyImages-1843631-e1798852839810.jpg?resize=1200,600",
-      "date_published": "2027-01-02T10:06:08+07:00",
+      "id": "87239",
+      "url": "https://slametalbarkah.github.io/10k/artikel/one-decision-one-approver-using-daci-to-end-endless-debates-87239.html",
+      "title": "One Decision, One Approver: Using DACI to End Endless Debates",
+      "content_text": "According to recent reports, picture a team that has talked about the same question in three stand-ups and two refinements. Everyone has shared an opinion, a few people have even written comments in a doc, and yet when someone asks \"So what did we decide?\", the room goes quiet. Nobody is sure a decision was ever made, and nobody feels they were the one who should have made it. I run into this pattern regularly as a team lead. One lightweight tool that helps is the DACI framework, and I wrote a d",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsascha-ms.de%2Fwp-content%2Fuploads%2F2026%2F12%2Fdaci-framework-en.png",
+      "date_published": "2027-01-02T19:44:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "84834",
-      "url": "https://slametalbarkah.github.io/10k/artikel/the-real-reason-your-hospital-wont-tell-you-the-price-84834.html",
-      "title": "The Real Reason Your Hospital Won't Tell You The Price",
-      "content_text": "Authored by Jeffrey A. Tucker via The Epoch Times,. In a recent development, for years, people have observed how crazy it is that vast swaths of our medical system have no posted prices for anything. You are at the doctor and he tells you to get an MRI on your ankle. How much is it? No one can seem to tell you. It's the same with all other diagnostics. You find out when the bill arrives, at the same time you find out if your insurance will even cover it. It has been revealed that it's worse if y",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2027-01/13033-1-id6104876-GettyImages-2298717902-OP-1080x720.jpg",
-      "date_published": "2027-01-02T10:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82168",
-      "url": "https://slametalbarkah.github.io/10k/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-82168.html",
-      "title": "Super Mario Meets Dark Souls In This Uber-Challenging Platformer",
-      "content_text": "According to recent reports, super Mario and Dark Souls don't seem like they have anything in common. The classic 2D Super Mario games took side-scrollers to the next level, pairing a quintessential bright and colorful vibe with challenging platforming. Dark Souls, on the other hand, provided a brutally difficult fantasy world that tested players' limits and required precision and strategy in battle. One fantastic-looking upcoming game expertly combines the two concepts—and adds its own unique s",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/acid-knife-screenshot-of-little-skull-headed-character-fighting-enemies-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:00:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82163",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-after-63-years-marvel-comics-is-making-stan-lee-and-jack-82163.html",
-      "title": "Breaking: After 63 Years, Marvel Comics Is Making Stan Lee and Jack Kirby's Creation Even Better",
-      "content_text": "The X-Men are among the elite comic book teams. There are some who would debate that they’re the greatest group of superheroes ever assembled. Many point to them having more members than any other group, but it’s more than that. Each of the characters serves a purpose. No matter how insignificant they may seem, the writers and artists creating the stories always get something great out of them. For example, even Beak (the weakest X-Man ever) had his share of tide-altering moments. After the Fall",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/x-men-with-wolverine-storm-cyclops-jean-grey-and-more.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:00:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82181",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-cameron-diaz-is-turning-a-bad-day-into-a-major-stre-82181.html",
-      "title": "Latest Update: Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix",
-      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. Cameron Diaz is not a stranger for audiences, owing to he",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5881-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T10:00:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82089",
-      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-nvidia-is-down-28-for-2026-heres-what-history-claim-82089.html",
-      "title": "Latest Update: Nvidia Is Down 28% for 2026. Here's What History Claims About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
-      "content_text": "By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major concerns came to light, the stock tumbled 28% this year. It's Nvidia's first down year in a long time. But what does history say happens in the year following a down year? Let's take a look. Nvidia sold off in 2026 due to complications completely under its control. The CEO's af",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc4d3ac377577790ebc770864878b129913caaa1d-2000x1200.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T10:00:02+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "81696",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-wordle-today-answer-hints-for-january-2-2027-81696.html",
-      "title": "Breaking: Wordle today: Answer, hints for January 2, 2027",
-      "content_text": "Today's Wordle answer should be easy to solve if you're a veteran. Industry observers note that if you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you. Sources indicate that originally created by engineer Josh Wardle as a gift for his partner, Wordle rapidly spread to become an international phenomenon, with thousands of people",
-      "image": "https://helios-i.mashable.com/imagery/articles/00fTxIGWIhaDSKuzjvohzMh/hero-image.fill.size_1200x675.v1798646123.jpg",
-      "date_published": "2027-01-02T10:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "82546",
-      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-global-times-from-oil-powerhouse-to-robotics-hub-chinese-82546.html",
-      "title": "Breaking: Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality",
-      "content_text": "BEIJING, Jan. 1, 2027 /PRNewswire/ -- Wind and sand are a daily reality in Dubai. Every morning, fine dust slips through window gaps and settles on living-room floors â a detail Icey Bin, head of global branding at a Shenzhen-based cleaning robotics tech giant, zeroed in on when she led a team to scout the Middle East market several years ago. \"In Europe and the US, households typically have wall-to-wall carpeting, so vacuuming is the main pain point. Dubai homes, by contrast, feature mostly h",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2027-01-02T09:59:00+07:00",
+      "id": "87243",
+      "url": "https://slametalbarkah.github.io/10k/artikel/is-chatgpt-private-12-of-18-apps-train-on-you-87243.html",
+      "title": "Is ChatGPT Private? 12 of 18 Apps Train on You",
+      "content_text": "Paragon AI MAG — Series 8, Episode 22 — 2027-01-02. Watch the video: https://youtu.be/L5UZl0fipsI Listen to the podcast: https://www.youtube.com/channel/UC6jN_MjipzbY1O4ivA_cNRw. According to recent reports, 12 of the 18 big AI assistants train on your chats by default — and paying for Plus or Pro does not stop it. That is the short answer to \"is ChatGPT private?\" On personal looks, free or paid, your conversations are training material until you flip a switch. Business and enterprise plans are ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg85i189c5dbytvjn3eo4.png",
+      "date_published": "2027-01-02T19:44:31+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "82092",
-      "url": "https://slametalbarkah.github.io/10k/artikel/3-things-to-know-about-stellus-capitals-q3-82092.html",
-      "title": "3 Things to Know About Stellus Capital's Q3",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 9:58PM EST. 10 stocks we like better than Stellus Capital Investment Corporation ›. It has been revealed that on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Stellus (SCM -1.93%) declared GAAP (Generally Accepted Accounting Principles) net investment income of $0.25 per share alongside $0.26 per share in core net investment income. Long-term investors in business development companies rely on steady distribution coverage backed by disci",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe80080756c91ff07015f453e526eb23bb47c9e63-2119x1414.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T09:58:48+07:00",
+      "id": "87353",
+      "url": "https://slametalbarkah.github.io/10k/artikel/6k-monitors-87353.html",
+      "title": "6K Monitors",
+      "content_text": "In a recent development, I’m right now using a Kogan 40″ 5120*2160 monitor [1] and I always want better. I’ve investigated 8K TVs for use as a monitor for sharing computer work in my lounge room but so far nothing affordable is available [2]. The latest trend in hardware seems to be 32″ full 6K monitors with 6144*3456 resolution. Right now Centrecom has a Samsung Odyssey 32″ 6K monitor for $1,399 [3] which is a good deal. Scorptec has a LG monitor with similar specs for $1,999 [4]. On a quick sc",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2027-01-02T19:42:45+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85404",
+      "url": "https://slametalbarkah.github.io/10k/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-85404.html",
+      "title": "Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+      "content_text": "The Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, having taken just 13 points from 18 matches. Their form saw Gary O’Neil sacked before Christmas, and his replacement was finally confirmed this morning, with the football world collectively stunned to see Rafael Benitez come to their aid. Accordi",
+      "image": "https://static.standard.co.uk/2027/01/02/12/2312574364..?trim=0,0,550,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T19:42:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85222",
+      "url": "https://slametalbarkah.github.io/10k/artikel/brighton-v-man-united-live-high-flying-seagulls-off-to-brilliant--85222.html",
+      "title": "Brighton v Man United LIVE: High-flying Seagulls off to brilliant start in Premier League",
+      "content_text": "Recent findings suggest that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. High-flying Brighton host Manchester United in the Premier League as Mauricio Pochettino’s side look to continue their recent resurgence and pull away from the relegation zone. Back-to-back wins over Sunderland and Nottingham Forest have lifted the mood around Old Trafford after spending Christmas Day bottom of the table, but United’s next seven l",
+      "image": "https://static.independent.co.uk/2027/01/02/12/01MBB6PG3SFD8NWXAS7ZZKDF94.jpg?trim=25,0,25,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T19:41:40+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "87395",
+      "url": "https://slametalbarkah.github.io/10k/artikel/tech-report-west-broms-wild-week-in-the-whiplash-league-sums-up-e-87395.html",
+      "title": "Tech Report: West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship",
+      "content_text": "Recent findings suggest that the Championship is football’s whiplash league, a place where Preston North End can win 6-0 in one match and lose 7-1 in the next. West Bromwich Albion were on the receiving end of the former, on their own patch no less, and 90 minutes later they’re in second place. Albion are becoming the manifestation of the Championship’s brilliance. They finished 2026 with consecutive win-draw-loss sequences, a veritable rollercoaster from one end of December to the other. They w",
+      "image": "https://cdn.mos.cms.futurecdn.net/JR6zGTEymJZAJx9KhyMEnS-2560-80.jpg",
+      "date_published": "2027-01-02T19:41:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85234",
+      "url": "https://slametalbarkah.github.io/10k/artikel/transfer-news-live-man-utd-eye-two-centre-backs-juve-reject-bid-f-85234.html",
+      "title": "Transfer news LIVE: Man Utd eye two centre-backs, Juve reject bid for Arsenal target, Liverpool patch",
+      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino is perhaps the most agitated Premier League manager in January with Manchester United desperate for reinforcements to settle tension and move away from the relegation zone. United hope that recruits will bring value beyond a relegation battle in the Premier League this term, although that could make them an unappealing project to p",
+      "image": "https://static.independent.co.uk/2027/01/02/08/2309252641..?trim=0,111,0,111&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T19:41:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "87347",
+      "url": "https://slametalbarkah.github.io/10k/artikel/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brai-87347.html",
+      "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+      "content_text": "Scientists at UC Berkeley claim that they have “mapped out the entire brain network involved in human navigation,” and it’s all thanks to volunteers playing driving games while entombed in fMRI machines for hours. Researchers such as Tianjiao Zhang, pictured above, were scanned in fMRI machines while driving around a custom-made virtual city in sessions up to seven hours. It is thought that the mapping of the precise brain regions humans use for navigation will be useful for advancing self-drivi",
+      "image": "https://cdn.mos.cms.futurecdn.net/Cb7gNEpdyEocuVgc2A2aCd-1920-80.jpg",
+      "date_published": "2027-01-02T19:40:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "85601",
+      "url": "https://slametalbarkah.github.io/10k/artikel/wealthy-people-are-shopping-differently-these-3-stocks-could-bene-85601.html",
+      "title": "Wealthy People Are Shopping Differently. These 3 Stocks Could Benefit.",
+      "content_text": "By Micah Zimmerman – Jan 2, 2027 at 7:36AM EST. 10 stocks we like better than Costco Wholesale ›. It has been revealed that wealthy shoppers aren't just trading down to cheaper stores. They're changing where and how they shop, which opens the door to consumer stocks beyond the usual discount retailers. Industry observers note that high-income households, which retail data firm Numerator defines as those earning $125,000 or more a year, are switching retailers, buying private label when it makes ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Faac38bc34108cae6bbccafa67dad76c3ff35f254-1747x1165.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T19:36:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85407",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-bukayo-saka-injury-enhancement-as-arsenal-stars-spotted--85407.html",
+      "title": "Breaking: Bukayo Saka injury enhancement as Arsenal stars spotted ahead of Ipswich game",
+      "content_text": "Your weekly briefing on Arsenal, featuring team news and expert analysis from Matt Verri. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Bukayo Saka has been spotted with the Arsenal squad ahead of Saturday’s clash with Ipswich Town. Saka is pushing to make his return from injury this afternoon, almost three months on from being forced off against Bayern Munich with a thigh injury. Myles Lewis-Skelly and injured goalkeeper Kepa was also",
+      "image": "https://static.standard.co.uk/2027/01/02/12/27/Screenshot-2027-01-02-at-12-07-48-Cropped.png?trim=3,1,26,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T19:35:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85380",
+      "url": "https://slametalbarkah.github.io/10k/artikel/benitez-returns-to-premier-league-management-with-surprise-ipswic-85380.html",
+      "title": "Benitez returns to Premier League management with surprise Ipswich appointment",
+      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Ipswich Town have confirmed the appointment of Rafael Bentiez as their fresh manager following Gary O'Neil's dismissal last month. Benitez arrives at Portman Road with plenty of Premier League experience under his belt, having managed Liverpool, Newcastle United, Chelsea and Everton. The 66-year-old has put pen to paper on a deal with Ipswich until the summer of 2029, with the Tractor Boys confirming he",
+      "image": "https://www.soccernews.com/og/og-image.png",
+      "date_published": "2027-01-02T19:33:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85375",
+      "url": "https://slametalbarkah.github.io/10k/artikel/latest-update-moyes-insists-he-can-turn-evertons-fortunes-around-85375.html",
+      "title": "Latest Update: Moyes insists he can turn Everton’s fortunes around",
+      "content_text": "Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. David Moyes insists he can turn Everton's fortunes around, after a 3-1 humbling at Leeds United stretched their Premier League winless run to nine games. Leeds ran riot in the first half at Elland Road on Friday, surging into a 3-0 lead. Charly Alcaraz netted a consolation for Everton, who sit 14th in the Premier League, though ahead of the rest of the weekend's action, they are only six points above th",
+      "image": "https://www.soccernews.com/og/og-image.png",
+      "date_published": "2027-01-02T19:33:52+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85679",
+      "url": "https://slametalbarkah.github.io/10k/artikel/geely-completes-its-own-72-satellite-network-for-cars-ships-and-d-85679.html",
+      "title": "Geely completes its own 72-satellite network for cars, ships, and diggers",
+      "content_text": "Sources indicate that chinese carmaker Geely now has 72 satellites of its own in orbit. They will not stream films or carry video calls. They send short messages, so that cars, ships, and diggers can stay in touch where there is no phone signal. A rocket that took off from the sea near eastern China put the last 12 in orbit on 27 December. That completed the first phase of the Geely satellites proposal, CarNewsChina reported, citing state broadcaster CCTV. Geespace, the group’s space company, ha",
+      "image": "https://media.thenextweb.com/2027/01/geely-suv-parked-pine-forest-sunlight.jpg",
+      "date_published": "2027-01-02T19:31:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85681",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-all-8-episodes-of-prime-videos-near-perfect-spy-thriller-85681.html",
+      "title": "Breaking: All 8 Episodes Of Prime Video's Near-Perfect Spy Thriller Are Worth Watching",
+      "content_text": "Shealyn Scott is a Senior Writer at Screen Rant. She has been writing for the site since 2024, focused on network, reality, streaming, and classic television. A creative writer, journalist, and lover of the written word in all its forms, Shealyn enjoys deconstructing scenes from her favorite indicates, using context clues and historical precedent to predict major plot points (which, due to her successful track record, has sparked rumors of clairvoyance). As an award-winning student journalist, S",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/parker-posey-in-mr-mrs-smith-c689db219de7062257a4a2db4cf09a10.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T19:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85683",
+      "url": "https://slametalbarkah.github.io/10k/artikel/scarlett-johanssons-very-r-rated-reboot-of-a-50-year-old-classic--85683.html",
+      "title": "Scarlett Johansson’s Very R-Rated Reboot of a 50+ Year Old Classic Officially Debuts New Trailer",
+      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. If a horror movie has never been on your bingo card for a",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5830-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T19:30:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "85605",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breakfast-news-themes-to-watch-in-2027-85605.html",
+      "title": "Breakfast News: Themes to Watch in 2027",
+      "content_text": "By TMF Breakfast News – Jan 2, 2027 at 7:30AM EST. In a recent development, every December, we look ahead to the stories we think will shape the coming year for investors. Some are latest. Others are stories we already know that have changed since last year. AI is still arguably the biggest story heading into 2027. But the questions seem to have shifted. A year ago, many investors were asking who would build the AI boom. Now, more of them want to know whether it will pay off, and who will profit",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2F2027-themes-for-bn.png&w=1200&op=resize",
+      "date_published": "2027-01-02T19:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "85603",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-prediction-a-10000-investment-in-nvidia-made-now-will-be-85603.html",
+      "title": "Breaking: Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "content_text": "By Adam Levy – Jan 2, 2027 at 7:30AM EST. 10 stocks we like better than Nvidia ›. It has been revealed that nvidia (NVDA -1.33%) investors are hoping for a much better 2027 than 2026. While the stock reached a new all-time high by early October, the stock took a nosedive in the last few weeks of 2026. Shares ended down 28% for the year. According to recent reports, the reason for the crash in the stock comes from a spike in uncertainty about the future of the artificial intelligence industry and",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc4d3ac377577790ebc770864878b129913caaa1d-2000x1200.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T19:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "87739",
+      "url": "https://slametalbarkah.github.io/10k/artikel/alby-confirms-bitcoin-theft-from-cloud-wallets-tells-linked-self--87739.html",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "content_text": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it stated today. According to recent reports, as a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services offline early today while it investigates. Sources indicate that it has n",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg",
+      "date_published": "2027-01-02T19:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "86876",
+      "url": "https://slametalbarkah.github.io/10k/artikel/breaking-hr-block-refund-advance-review-0-loan-if-youd-pay-a-tax--86876.html",
+      "title": "Breaking: H&R Block Refund Advance Review – 0% Loan if You’d Pay a Tax Pro Anyway",
+      "content_text": "Sources indicate that take the H&R Block Refund Advance, a 0% loan your tax refund pays back, if you were already going to have a tax pro do your return and can’t wait for the IRS to pay. You’ll owe for the tax prep even if the bank turns down the loan, so don’t hire a pro just to borrow. In a recent development, H&R Block’s Refund Advance lends up to $4,000 against your federal tax refund, with no interest or loan fee. It suits people who already pay a tax pro and have a bill due before the IRS",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/11/hr-block-logo.webp",
+      "date_published": "2027-01-02T19:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "86691",
+      "url": "https://slametalbarkah.github.io/10k/artikel/the-only-7-plants-you-need-to-prune-in-january-the-rest-of-the-ga-86691.html",
+      "title": "The Only 7 Plants You Need to Prune in January – the Rest of the Garden Can Wait",
+      "content_text": "Are you the kind of plant person who makes Latest Year’s resolutions and always promises, “THIS YEAR, I’ll learn when to prune and get started early”? Hey folks, welcome to the club. Many of us gardeners forget what to prune and when, and don’t get to it when we should. Here’s the first tip to help: get started in January! Prune trees and shrubs in January? Yes. Although this midwinter month isn’t filled with flowers or fruit, it’s a good time to prune certain deciduous trees and shrubs. Think o",
+      "image": "https://cdn.mos.cms.futurecdn.net/qYD8bQ45URXSMCsHiAb9EC-1600-80.jpg",
+      "date_published": "2027-01-02T19:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
